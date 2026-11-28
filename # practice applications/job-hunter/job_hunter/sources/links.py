@@ -9,6 +9,7 @@ from __future__ import annotations
 import re
 from urllib.parse import urljoin
 
+import requests
 from bs4 import BeautifulSoup
 
 from .. import http
@@ -48,6 +49,20 @@ def _context(a) -> str:
     return ""
 
 
+def _card_text(a) -> str:
+    """Text of the smallest parent that holds more than just the link (the job's card)."""
+    own = _clean(a.get_text(" "))
+    node = a
+    for _ in range(4):
+        node = node.parent
+        if node is None:
+            break
+        text = _clean(node.get_text(" "))
+        if len(text) > len(own) + 3:
+            return text
+    return own
+
+
 def parse_links(html: str, page_url: str, cfg: dict) -> list[Job]:
     soup = BeautifulSoup(html, "html.parser")
     pattern = re.compile(cfg["link_regex"], re.I)
@@ -59,7 +74,11 @@ def parse_links(html: str, page_url: str, cfg: dict) -> list[Job]:
         title = _caribbeanjobs_title(a) if cfg.get("title_from") == "caribbeanjobs" else _clean(a.get_text(" "))
         if not title or NAV_JUNK.match(title):
             continue
-        ctx = _context(a).replace(title, " ")
+        raw_ctx = _context(a)
+        skip = cfg.get("skip_if_context")
+        if skip and re.search(skip, _card_text(a), re.I):
+            continue
+        ctx = raw_ctx.replace(title, " ")
         ctx = _clean(re.sub(r"\bNot for me\b", " ", ctx, flags=re.I)).strip(" -–|·")
         job = Job(title=title, url=url, company=cfg.get("company", ""), source=cfg["name"],
                   location=ctx[:90])
@@ -89,10 +108,20 @@ def parse_page_watch(html: str, page_url: str, cfg: dict) -> list[Job]:
     return list(jobs.values())
 
 
+def _get(url: str, cfg: dict) -> str:
+    try:
+        return http.get(url).text
+    except requests.HTTPError as e:
+        # CaribbeanJobs employer pages return 404 when the employer has no live adverts.
+        if cfg.get("missing_ok") and e.response is not None and e.response.status_code == 404:
+            return ""
+        raise
+
+
 def fetch_links(cfg: dict) -> list[Job]:
     out: dict[str, Job] = {}
     for url in cfg["urls"]:
-        for j in parse_links(http.get(url).text, url, cfg):
+        for j in parse_links(_get(url, cfg), url, cfg):
             out.setdefault(j.id, j)
     return list(out.values())
 

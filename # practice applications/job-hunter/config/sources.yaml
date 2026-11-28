@@ -24,8 +24,10 @@ sources:
     urls:
       - https://www.caribbeanjobs.com/ShowResults.aspx?Category=3&SortBy=Relevance&rbloc=124&lr=4&PerPage=100
       - https://www.caribbeanjobs.com/Trinidad-and-Tobago/IT-Jobs?PerPage=100
-    link_regex: '^https?://(www\.)?caribbeanjobs\.com/[^/?#]+-Job-\d+\.aspx$'
+      - https://www.caribbeanjobs.com/Trinidad-and-Tobago/Port-of-Spain/IT-Jobs?PerPage=100
+    link_regex: '^https?://(www\.)?caribbeanjobs\.com/([^/?#]+-Job-\d+\.aspx|JobDesc\.aspx\?Id=\d+)$'
     title_from: caribbeanjobs
+    missing_ok: true
 
   - name: First Citizens - ICT
     type: successfactors
@@ -58,7 +60,10 @@ sources:
     search_terms: [Trinidad, Port of Spain]
 
   - name: TransUnion
-    type: workday
+    type: manual            # switch back to "workday" to retry
+    url: https://transunion.wd5.myworkdayjobs.com/en-US/TransUnion?q=Trinidad
+    why: TransUnion's Workday rate-limits GitHub's servers (429) - search "Trinidad"
+    workday_settings: ready
     company: TransUnion
     base_url: https://transunion.wd5.myworkdayjobs.com
     tenant: transunion
@@ -93,7 +98,7 @@ sources:
     type: page_watch
     company: NGC
     location: tt
-    urls: [https://ngc.co.tt/career-opportunities/]
+    urls: [https://ngc.co.tt/career-opportunities/, https://ngc.co.tt/careers/]
 
   - name: Republic Bank (RFHL)
     type: manual
@@ -175,8 +180,335 @@ sources:
     location: tt
     urls: [https://www.central-bank.org.tt/category/careers]
 
+  - name: TTSEC
+    type: page_watch
+    company: TT Securities and Exchange Commission
+    location: tt
+    urls: [https://www.ttsec.org.tt/about-us/careers/vacancies/]
+
   - name: bp Trinidad & Tobago
     type: manual
     company: bp
     url: https://careers.bp.com/search-jobs?location=Trinidad%20and%20Tobago
     why: JavaScript-only search page
+
+  # ---------------- 50 more employers (Nov 28, 2026) ----------------
+  # Energy & industry
+  - name: Atlantic LNG
+    type: page_watch
+    company: Atlantic LNG
+    location: tt
+    urls: ["https://atlanticlng.com/careers/"]
+  - name: Proman (CaribbeanJobs)
+    type: links
+    company: Proman
+    location: tt
+    urls: ["https://www.caribbeanjobs.com/Member.aspx?MID=125"]
+    link_regex: '^https?://(www\.)?caribbeanjobs\.com/([^/?#]+-Job-\d+\.aspx|JobDesc\.aspx\?Id=\d+)$'
+    title_from: caribbeanjobs
+    missing_ok: true
+  - name: Methanex Trinidad
+    type: page_watch
+    company: Methanex
+    location: filter
+    urls: ["https://www.methanex.com/careers", "https://www.methanex.com/trinidad-tobago-internship-and-git-programs/"]
+  - name: EOG Resources
+    type: page_watch
+    company: EOG Resources Trinidad
+    location: filter
+    urls: ["https://eogresources.com/careers/"]
+  - name: Nutrien Trinidad
+    type: manual
+    company: Nutrien
+    url: "https://jobs.nutrien.com/search/?q=Point+Lisas"
+    why: job list loads with JavaScript - search Point Lisas
+  - name: Perenco
+    type: links
+    company: Perenco T&T
+    location: filter
+    urls: ["https://perenco-careers.talent-soft.com"]
+    link_regex: 'talent-soft\.com/job/job-[a-z0-9-]+_\d+\.aspx'
+  - name: Paria Fuel Trading
+    type: manual
+    company: Paria
+    url: "https://www.caribbeanjobs.com/"
+    why: advertises on CaribbeanJobs (already checked daily)
+  - name: Massy Wood
+    type: manual
+    company: Massy Wood
+    url: "https://careers-massywoodltd.icims.com/jobs/search"
+    why: iCIMS blocks automated access (405)
+  - name: National Energy (CaribbeanJobs)
+    type: links
+    company: National Energy
+    location: tt
+    urls: ["https://www.caribbeanjobs.com/Member.aspx?MID=805"]
+    link_regex: '^https?://(www\.)?caribbeanjobs\.com/([^/?#]+-Job-\d+\.aspx|JobDesc\.aspx\?Id=\d+)$'
+    title_from: caribbeanjobs
+    missing_ok: true
+  # Utilities & state bodies
+  - name: T&TEC
+    type: page_watch
+    company: T&TEC
+    location: tt
+    urls: ["https://ttec.co.tt/"]
+  - name: WASA
+    type: page_watch
+    company: WASA
+    location: tt
+    urls: ["https://www.wasa.gov.tt/"]
+  - name: TATT (CaribbeanJobs)
+    type: links
+    company: TATT
+    location: tt
+    urls: ["https://www.caribbeanjobs.com/Member.aspx?MID=208"]
+    link_regex: '^https?://(www\.)?caribbeanjobs\.com/([^/?#]+-Job-\d+\.aspx|JobDesc\.aspx\?Id=\d+)$'
+    title_from: caribbeanjobs
+    missing_ok: true
+  - name: NIB (CaribbeanJobs)
+    type: links
+    company: National Insurance Board
+    location: tt
+    urls: ["https://www.caribbeanjobs.com/Member.aspx?MID=799"]
+    link_regex: '^https?://(www\.)?caribbeanjobs\.com/([^/?#]+-Job-\d+\.aspx|JobDesc\.aspx\?Id=\d+)$'
+    title_from: caribbeanjobs
+    missing_ok: true
+  - name: NLCB (CaribbeanJobs)
+    type: links
+    company: NLCB
+    location: tt
+    urls: ["https://www.caribbeanjobs.com/Member.aspx?MID=3203"]
+    link_regex: '^https?://(www\.)?caribbeanjobs\.com/([^/?#]+-Job-\d+\.aspx|JobDesc\.aspx\?Id=\d+)$'
+    title_from: caribbeanjobs
+    missing_ok: true
+  - name: Airports Authority
+    type: page_watch
+    company: AATT
+    location: tt
+    urls: ["https://tntairports.com/?p=408"]
+  - name: Airports Authority (CaribbeanJobs)
+    type: links
+    company: AATT
+    location: tt
+    urls: ["https://www.caribbeanjobs.com/Member.aspx?MID=2229"]
+    link_regex: '^https?://(www\.)?caribbeanjobs\.com/([^/?#]+-Job-\d+\.aspx|JobDesc\.aspx\?Id=\d+)$'
+    title_from: caribbeanjobs
+    missing_ok: true
+  - name: TT Civil Aviation Authority
+    type: page_watch
+    company: TTCAA
+    location: tt
+    urls: ["https://caa.gov.tt/"]
+  - name: eTeck (CaribbeanJobs)
+    type: links
+    company: eTeck
+    location: tt
+    urls: ["https://www.caribbeanjobs.com/e-TecK-Jobs-162.aspx"]
+    link_regex: '^https?://(www\.)?caribbeanjobs\.com/([^/?#]+-Job-\d+\.aspx|JobDesc\.aspx\?Id=\d+)$'
+    title_from: caribbeanjobs
+    missing_ok: true
+  - name: NIHERST
+    type: page_watch
+    company: NIHERST
+    location: tt
+    urls: ["https://www.niherst.gov.tt/about/careers.html"]
+  - name: Port Authority of T&T
+    type: manual
+    company: Port Authority
+    url: "https://www.patnt.com/"
+    why: site's security certificate fails - or email pattvacancies@patnt.com
+  - name: Tobago House of Assembly
+    type: page_watch
+    company: THA
+    location: tt
+    urls: ["https://www.tha.gov.tt/?p=1784"]
+  # Finance & insurance
+  - name: Citi Trinidad & Tobago
+    type: links
+    company: Citi
+    location: tt
+    urls: ["https://jobs.citi.com/location/trinidad-and-tobago-jobs/287/3573591/2"]
+    link_regex: '^https?://(www\.)?jobs\.citi\.com/job/port-of-spain/[^/]+/287/\d+'
+  - name: TT Stock Exchange
+    type: manual
+    company: TTSE
+    url: "https://www.caribbeanjobs.com/"
+    why: advertises on CaribbeanJobs (already checked daily)
+  - name: TT Mortgage Bank (CaribbeanJobs)
+    type: links
+    company: TT Mortgage Bank
+    location: tt
+    urls: ["https://www.caribbeanjobs.com/Member.aspx?MID=460"]
+    link_regex: '^https?://(www\.)?caribbeanjobs\.com/([^/?#]+-Job-\d+\.aspx|JobDesc\.aspx\?Id=\d+)$'
+    title_from: caribbeanjobs
+    missing_ok: true
+  - name: Eastern Credit Union (CaribbeanJobs)
+    type: links
+    company: Eastern Credit Union
+    location: tt
+    urls: ["https://www.caribbeanjobs.com/Member.aspx?MID=512"]
+    link_regex: '^https?://(www\.)?caribbeanjobs\.com/([^/?#]+-Job-\d+\.aspx|JobDesc\.aspx\?Id=\d+)$'
+    title_from: caribbeanjobs
+    missing_ok: true
+  - name: Beacon Insurance
+    type: manual
+    company: Beacon
+    url: "https://www.caribbeanjobs.com/"
+    why: advertises on CaribbeanJobs (already checked daily)
+  - name: Maritime Financial Group
+    type: manual
+    company: Maritime
+    url: "https://builtin.com/company/maritime-financial-group/jobs"
+    why: listings on Built In
+  - name: IDB Port of Spain
+    type: manual
+    company: IDB
+    url: "https://jobs.iadb.org/search/?q=Port+of+Spain"
+    why: job list loads with JavaScript - search Port of Spain
+  # Tech & telecoms
+  - name: Fujitsu Caribbean (CaribbeanJobs)
+    type: links
+    company: Fujitsu Caribbean
+    location: tt
+    urls: ["https://www.caribbeanjobs.com/Member.aspx?MID=89"]
+    link_regex: '^https?://(www\.)?caribbeanjobs\.com/([^/?#]+-Job-\d+\.aspx|JobDesc\.aspx\?Id=\d+)$'
+    title_from: caribbeanjobs
+    missing_ok: true
+  - name: Fujitsu Caribbean (own site)
+    type: manual
+    company: Fujitsu Caribbean
+    url: "https://www.jobs.global.fujitsu.com/search/?q=Trinidad"
+    why: job list loads with JavaScript - search Trinidad
+  - name: Teleios Systems
+    type: manual
+    company: Teleios Systems
+    url: "https://www.linkedin.com/company/teleios-systems-limited/jobs/"
+    why: no careers page - LinkedIn and job aggregators
+  - name: Amplia (CaribbeanJobs)
+    type: links
+    company: Amplia
+    location: tt
+    urls: ["https://www.caribbeanjobs.com/Member.aspx?MID=2226"]
+    link_regex: '^https?://(www\.)?caribbeanjobs\.com/([^/?#]+-Job-\d+\.aspx|JobDesc\.aspx\?Id=\d+)$'
+    title_from: caribbeanjobs
+    missing_ok: true
+  - name: PBS Technologies (CaribbeanJobs)
+    type: links
+    company: PBS Technologies
+    location: tt
+    urls: ["https://www.caribbeanjobs.com/Member.aspx?MID=136"]
+    link_regex: '^https?://(www\.)?caribbeanjobs\.com/([^/?#]+-Job-\d+\.aspx|JobDesc\.aspx\?Id=\d+)$'
+    title_from: caribbeanjobs
+    missing_ok: true
+  - name: Massy Group
+    type: manual
+    company: Massy
+    url: "https://massygroup.com/careers/"
+    why: posts vacancies on its social media pages
+  # Consulting
+  - name: EY Caribbean
+    type: successfactors
+    company: EY
+    base_url: https://careers.ey.com/ey
+    location: filter
+    query: Port Of Spain
+    max_pages: 4
+  - name: KPMG T&T
+    type: page_watch
+    company: KPMG
+    location: tt
+    urls: ["https://kpmg.com/tt/en/home/careers/career-opportunities-in-kpmg-in-trinidad-and-tobago.html"]
+  - name: PwC T&T
+    type: manual
+    company: PwC (incl. executive search for clients)
+    url: "https://www.pwc.com/tt/en/career/opportunities/experienced-professionals.html"
+    why: blocks GitHub's servers (403)
+  # Regional & international
+  - name: UN ECLAC Caribbean
+    type: manual
+    company: ECLAC
+    url: "https://www.cepal.org/en/about/employment"
+    why: blocks GitHub's servers (403)
+  - name: UN jobs in Port of Spain
+    skip_if_context: "deadline passed|expired"
+    type: links
+    company: (UN agencies)
+    location: tt
+    urls: ["https://untalent.org/jobs/in-anything/contract-all/port-of-spain"]
+    link_regex: '^https?://(www\.)?untalent\.org/jobs/[a-z0-9-]+$'
+  - name: CARPHA
+    type: page_watch
+    company: CARPHA
+    location: tt
+    urls: ["https://www.carpha.org/More/CARPHA-Talent-Acquisition"]
+  - name: CARPHA (CaribbeanJobs)
+    type: links
+    company: CARPHA
+    location: tt
+    urls: ["https://www.caribbeanjobs.com/Member.aspx?MID=1519"]
+    link_regex: '^https?://(www\.)?caribbeanjobs\.com/([^/?#]+-Job-\d+\.aspx|JobDesc\.aspx\?Id=\d+)$'
+    title_from: caribbeanjobs
+    missing_ok: true
+  - name: CARICOM IMPACS
+    type: manual
+    company: CARICOM IMPACS
+    url: "https://caricomimpacs.org/vacancies"
+    why: vacancies page is empty to bots - also careers@carimpacs.org
+  - name: Caribbean Court of Justice (RJLSC)
+    type: page_watch
+    company: CCJ
+    location: tt
+    urls: ["https://rjlsc.org/opportunities-appointments/"]
+  - name: Trade & Investment Promotion Agency
+    type: manual
+    company: TTTIPA
+    url: "https://www.pwc.com/tt/en/career/opportunities/experienced-professionals.html"
+    why: recruits through PwC executive search (checked above)
+  # Government & education
+  - name: Public Service (MPA)
+    type: manual
+    company: Ministry of Public Administration & AI
+    url: "https://www.mpa.gov.tt/node/757"
+    why: site doesn't answer GitHub's servers
+  - name: Ministry of Trade & Industry
+    type: page_watch
+    company: MTI
+    location: tt
+    urls: ["https://tradeind.gov.tt/careers/"]
+  - name: UTT
+    type: manual
+    company: UTT
+    url: "https://utt.edu.tt/vacancies"
+    why: site asks bots not to read it
+  - name: COSTAATT (CaribbeanJobs)
+    type: links
+    company: COSTAATT
+    location: tt
+    urls: ["https://www.caribbeanjobs.com/Member.aspx?MID=201"]
+    link_regex: '^https?://(www\.)?caribbeanjobs\.com/([^/?#]+-Job-\d+\.aspx|JobDesc\.aspx\?Id=\d+)$'
+    title_from: caribbeanjobs
+    missing_ok: true
+  # Private sector & recruiters
+  - name: Prestige Holdings
+    type: manual
+    company: Prestige Holdings
+    url: "https://www.caribbeanjobs.com/"
+    why: advertises on CaribbeanJobs (already checked daily)
+  - name: Energy Chamber job board
+    type: links
+    company: (energy sector)
+    location: tt
+    urls: ["https://energynow.tt/energy-sector-vacancies-current", "https://energynow.tt/energy-sector-vacancies"]
+    link_regex: '^https?://(www\.)?energynow\.tt/energy-sector-vacancies/[a-z0-9-]+$'
+  - name: NES Fircroft (T&T)
+    type: links
+    company: (via NES Fircroft)
+    location: filter
+    urls: ["https://www.nesfircroft.com/regions/recruitment-in-caribbean/trinidad-tobago/"]
+    link_regex: 'nesfircroft\.com/job/[a-z0-9-]+/?$'
+  - name: Airswift (T&T)
+    type: links
+    company: (via Airswift)
+    location: filter
+    urls: ["https://www.airswift.com/about/locations/trinidad-tobago", "https://www.airswift.com/candidates/oil-and-gas-jobs-in-trinidad-and-tobago"]
+    link_regex: 'airswift\.com/jobs/[a-z0-9-]+-\d+$'

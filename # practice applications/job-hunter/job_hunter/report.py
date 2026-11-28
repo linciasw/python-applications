@@ -72,10 +72,8 @@ def digest(new_jobs: list[dict], results: list[SourceResult], manual: list[dict]
         lines += ["", "<details><summary>⚠️ Sources that failed today</summary>", ""]
         lines += [f"- {r.name}: {r.error[:150]}" for r in broken]
         lines += ["", "</details>"]
-    if manual:
-        lines += ["", "<details><summary>Check these by hand</summary>", ""]
-        lines += [f"- [{m['name']}]({m['url']})" for m in manual]
-        lines += ["", "</details>"]
     if repo_url:
         lines += ["", f"Full list: {repo_url}"]
+        if manual:
+            lines.append(f"{len(manual)} sites to check by hand: {repo_url.replace('latest.md', 'sources.md')}")
     return "\n".join(lines) + "\n"
