@@ -131,3 +131,12 @@ def test_word_boundaries_and_remote_regions():
     assert not S.keep(job("Enterprise Banking Lead"), "tt")  # "erp" inside "Enterprise"
     assert not S.keep(job("Software Engineer", "Remote - USA"), "filter")
     assert S.keep(job("Software Engineer", "Remote - Caribbean"), "filter")
+
+
+def test_links_skip_expired():
+    html = """<div><a href="https://untalent.org/jobs/information-systems-officer-12">INFORMATION SYSTEMS OFFICER</a>
+      <span>Deadline passed</span></div>
+      <div><a href="https://untalent.org/jobs/it-assistant-9">IT ASSISTANT</a><span>7 days left</span></div>"""
+    cfg = {"name": "UN", "company": "", "skip_if_context": "deadline passed|expired",
+           "link_regex": r"^https?://(www\.)?untalent\.org/jobs/[a-z0-9-]+$"}
+    assert [j.title for j in links.parse_links(html, "https://untalent.org/", cfg)] == ["IT ASSISTANT"]

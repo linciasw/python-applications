@@ -60,10 +60,15 @@ be read automatically, so open it yourself about once a week.
 
 ## 50 more employers (added Nov 28, 2026)
 
-These are all **Hand** unless marked otherwise. Many of them also advertise on CaribbeanJobs
-or EmployTT, which job-hunter already reads every day, so their adverts often reach you
-automatically anyway. The ones marked *via CaribbeanJobs* have no careers page of their own
-worth checking.
+All 50 are in `config/sources.yaml`, so job-hunter knows about every one of them. Each is
+handled in one of these ways:
+
+- **Read daily:** the careers page, or the employer's CaribbeanJobs page, is checked every
+  morning, and new ICT adverts appear in your digest.
+- **Check by hand:** the site blocks bots or loads jobs with JavaScript. These are listed in
+  [`results/sources.md`](results/sources.md) under "Check these by hand".
+
+`results/sources.md` shows which way each employer is handled and whether it worked today.
 
 ### Energy & industry
 
@@ -155,8 +160,7 @@ worth checking.
 | 49 | NES Fircroft | Contract IT roles in energy (e.g. Systems Support Engineer) | [nesfircroft.com](https://www.nesfircroft.com/regions/recruitment-in-caribbean/trinidad-tobago/) |
 | 50 | Airswift | Port of Spain recruiter for engineering and tech (e.g. Group IT Audit Senior) | [airswift.com](https://www.airswift.com/about/locations/trinidad-tobago) |
 
-### Tried to automate but couldn't
+### Couldn't be read automatically (check by hand)
 
-Nutrien, Fujitsu, EY, IDB, Citi, CARICOM IMPACS, UTT, CARPHA, ECLAC and the Energy Chamber
-board either block GitHub's servers or load their job lists with JavaScript. Check them by
-hand.
+Nutrien, IDB and Fujitsu's own site (Fujitsu's CaribbeanJobs adverts are still read), CARICOM
+IMPACS, UTT, ECLAC, PwC, Massy Wood, the Port Authority and the Public Service portal.
