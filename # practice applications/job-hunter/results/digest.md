@@ -1,7 +1,5 @@
-**1 new ICT job(s) found** on 2026-11-28.
+**0 new ICT job(s) found** on 2026-11-28.
 
-- **[Group IT Audit Senior](https://careers.ansamcal.com/job/Chandernagore-Settlement-Group-IT-Audit-Senior-CHA/1414283300/)** — ANSA McAL Group · CHA, TT  
-  score 6 · resume: *Automation / IT*
 
 <details><summary>⚠️ Sources that failed today</summary>
 

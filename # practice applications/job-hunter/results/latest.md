@@ -20,9 +20,9 @@
   score 6 · resume: *Automation / IT*
 - **[IT Infrastructure & Data Centre Specialists – UNV Talent Pool](https://www.caribbeanjobs.com/IT-Infrastructure-Data-Centre-Specialists-Job-242034.aspx)** — (various) · United Nations Development Programme – United Nations  
   score 6 · resume: *Automation / IT*
-- **[Group IT Audit Senior - ANSA McAL Limited](https://www.caribbeanjobs.com/Group-IT-Audit-Senior-ANSA-Job-242359.aspx)** — (various) · ANSA McAL Group of Companies  
-  score 6 · resume: *Automation / IT*
 - 🆕 **[Group IT Audit Senior](https://careers.ansamcal.com/job/Chandernagore-Settlement-Group-IT-Audit-Senior-CHA/1414283300/)** — ANSA McAL Group · CHA, TT  
+  score 6 · resume: *Automation / IT*
+- **[Group IT Audit Senior - ANSA McAL Limited](https://www.caribbeanjobs.com/Group-IT-Audit-Senior-ANSA-Job-242359.aspx)** — (various) · ANSA McAL Group of Companies  
   score 6 · resume: *Automation / IT*
 - **[System Engineer](https://www.caribbeanjobs.com/System-Engineer-Job-242091.aspx)** — (various) · Voice Outsourcing Ltd (Trinidad & Tobago)  
   score 5 · resume: *Automation / IT*
