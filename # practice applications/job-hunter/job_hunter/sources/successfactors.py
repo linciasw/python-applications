@@ -63,7 +63,7 @@ def fetch(cfg: dict) -> list[Job]:
     loc = quote_plus(cfg.get("location_search", ""))
     q = quote_plus(cfg.get("query", ""))
     out: dict[str, Job] = {}
-    for page in range(MAX_PAGES):
+    for page in range(cfg.get("max_pages", MAX_PAGES)):
         url = (f"{base}/search/?q={q}&locationsearch={loc}&sortColumn=referencedate"
                f"&sortDirection=desc&startrow={page * PAGE_SIZE}")
         jobs, total = parse(http.get(url).text, cfg)
