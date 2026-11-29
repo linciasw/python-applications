@@ -7,7 +7,7 @@ from pathlib import Path
 
 from job_hunter.models import Job
 from job_hunter.scoring import Scorer
-from job_hunter.sources import icims, links, oracle_hcm, successfactors, workday
+from job_hunter.sources import ats, icims, links, oracle_hcm, successfactors, workday
 
 ROOT = Path(__file__).resolve().parent.parent
 PROFILE = yaml.safe_load((ROOT / "config" / "profile.yaml").read_text())
@@ -140,3 +140,64 @@ def test_links_skip_expired():
     cfg = {"name": "UN", "company": "", "skip_if_context": "deadline passed|expired",
            "link_regex": r"^https?://(www\.)?untalent\.org/jobs/[a-z0-9-]+$"}
     assert [j.title for j in links.parse_links(html, "https://untalent.org/", cfg)] == ["IT ASSISTANT"]
+
+
+# ---------- remote job boards (ats.py) ----------
+def cfg_(t):
+    return {"name": t, "company": t, "board": "acme"}
+
+
+def test_ashby_parse_marks_remote():
+    data = {"jobs": [
+        {"title": "Data Engineer", "location": "Latin America", "isRemote": True, "isListed": True,
+         "jobUrl": "https://jobs.ashbyhq.com/acme/1", "publishedAt": "2026-11-20T10:00:00Z",
+         "descriptionPlain": "Python and SQL"},
+        {"title": "Hidden", "isListed": False, "jobUrl": "https://jobs.ashbyhq.com/acme/2"},
+    ]}
+    [j] = ats.parse_ashby(data, cfg_("Ashby"))
+    assert j.location == "Latin America (Remote)" and j.posted == "2026-11-20"
+    assert S.keep(j, "filter")
+
+
+def test_lever_greenhouse_workable_recruitee_breezy_smartrecruiters_parse():
+    [lv] = ats.parse_lever([{"text": "Automation Engineer", "hostedUrl": "https://jobs.lever.co/acme/1",
+                             "workplaceType": "remote", "createdAt": 1764000000000,
+                             "categories": {"location": "Worldwide"}}], cfg_("Lever"))
+    [gh] = ats.parse_greenhouse({"jobs": [{"title": "Data Analyst", "absolute_url": "https://g/1",
+                                           "location": {"name": "Remote - Latin America"},
+                                           "content": "&lt;p&gt;Power BI&lt;/p&gt;"}]}, cfg_("GH"))
+    [wk] = ats.parse_workable({"jobs": [{"title": "Systems Administrator", "url": "https://w/1",
+                                         "city": "", "country": "Brazil", "telecommuting": True}]}, cfg_("W"))
+    [rc] = ats.parse_recruitee({"offers": [{"title": ".NET Developer", "careers_url": "https://r/1",
+                                            "location": "Uruguay", "remote": False}]}, cfg_("R"))
+    [bz] = ats.parse_breezy([{"name": "IT Support Specialist", "url": "https://b/1",
+                              "location": {"name": "Worldwide", "is_remote": True}}], cfg_("B"))
+    [sr] = ats.parse_smartrecruiters({"content": [{"name": "Software Engineer", "id": "99",
+                                                   "location": {"fullLocation": "Americas", "remote": True}}]},
+                                     {**cfg_("S"), "board": "Acme1"})
+    assert lv.location == "Worldwide (Remote)" and S.keep(lv, "filter")
+    assert gh.description == "Power BI" and S.keep(gh, "filter")
+    assert wk.location == "Brazil (Remote)" and not S.keep(wk, "filter")   # Brazil-only remote
+    assert not S.keep(rc, "filter")                                         # office job abroad
+    assert S.keep(bz, "filter")
+    assert sr.url == "https://jobs.smartrecruiters.com/Acme1/99" and S.keep(sr, "filter")
+
+
+def test_remote_allowed_regions_override_blocked_countries():
+    assert S.keep(job("Data Engineer", "EMEA, Americas (Remote)"), "filter")
+    assert not S.keep(job("Data Engineer", "EMEA (Remote)"), "filter")
+    assert S.keep(job("Data Engineer", "Worldwide"), "remote")
+    assert not S.keep(job("Data Engineer", "United States"), "remote")
+
+
+def test_digipreneur_links_keep_distinct_ids():
+    html = """<div><a href="https://digipreneur.network/jobs/field/software-and-it/?dj_id=1#dnj-results">Data Engineer</a>
+    Acme Americas Full Time</div>
+    <div><a href="https://digipreneur.network/jobs/field/software-and-it/?dj_id=2#dnj-results">Software Developer</a>
+    Beta Worldwide Full Time</div>
+    <a href="https://digipreneur.network/jobs/field/software-and-it/?dj_page=2#dnj-results">2</a>"""
+    cfg = {"name": "Digipreneur", "company": "(Digipreneur)",
+           "link_regex": r"^https?://digipreneur\.network/jobs/field/[a-z0-9-]+/\?(?:[^#]*&)?dj_id=\d+"}
+    jobs = links.parse_links(html, "https://digipreneur.network/jobs/field/software-and-it/", cfg)
+    assert [j.title for j in jobs] == ["Data Engineer", "Software Developer"]
+    assert len({j.id for j in jobs}) == 2
