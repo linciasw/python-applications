@@ -13,7 +13,7 @@
 | JMMB | page_watch | 0 | 0 | ✅ |
 | Scotiabank | successfactors | 1 | 0 | ✅ |
 | Central Bank of T&T | page_watch | 0 | 0 | ✅ |
-| TTSEC | page_watch | 1 | 0 | ✅ |
+| TTSEC | page_watch | 0 | 0 | ✅ |
 | Atlantic LNG | page_watch | 1 | 0 | ✅ |
 | Proman (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | Methanex Trinidad | page_watch | 3 | 0 | ✅ |
