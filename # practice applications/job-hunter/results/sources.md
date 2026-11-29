@@ -1,19 +1,19 @@
-# Source status — 2026-11-28
+# Source status — 2026-11-29
 
 | Source | Type | Jobs read | Matches | Status |
 |---|---|---|---|---|
 | CaribbeanJobs - IT (Trinidad) | links | 9 | 7 | ✅ |
 | First Citizens - ICT | successfactors | 0 | 0 | ✅ |
 | ANSA McAL | successfactors | 20 | 2 | ✅ |
-| Digicel | successfactors | 1 | 0 | ✅ |
+| Digicel | successfactors | 10 | 0 | ✅ |
 | Guardian Group | oracle_hcm | 36 | 1 | ✅ |
-| EmployTT (Government) | links | 20 | 2 | ✅ |
+| EmployTT (Government) | links | 16 | 1 | ✅ |
 | JobsTT | links | 10 | 0 | ✅ |
 | NGC | page_watch | 1 | 0 | ✅ |
 | JMMB | page_watch | 0 | 0 | ✅ |
 | Scotiabank | successfactors | 1 | 0 | ✅ |
 | Central Bank of T&T | page_watch | 0 | 0 | ✅ |
-| TTSEC | page_watch | 0 | 0 | ✅ |
+| TTSEC | page_watch | 1 | 0 | ✅ |
 | Atlantic LNG | page_watch | 1 | 0 | ✅ |
 | Proman (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | Methanex Trinidad | page_watch | 3 | 0 | ✅ |
@@ -47,7 +47,7 @@
 | COSTAATT (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | Energy Chamber job board | links | 1 | 0 | ✅ |
 | NES Fircroft (T&T) | links | 0 | 0 | ✅ |
-| Airswift (T&T) | links | 17 | 0 | ✅ |
+| Airswift (T&T) | links | 18 | 0 | ✅ |
 
 ## Check these by hand
 
