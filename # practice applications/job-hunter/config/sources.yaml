@@ -7,11 +7,16 @@
 #   icims           - *.icims.com sites
 #   links           - any page where every job is a link matching `link_regex`
 #   page_watch      - a careers page with no structure; reports new links that look like vacancies
+#   ashby, lever, greenhouse, workable, recruitee, breezy, smartrecruiters
+#                   - hosted job boards (JSON feeds); set `board` to the company's slug from
+#                     its job URL. See job_hunter/sources/ats.py for the URL each one uses.
 #   manual          - can't be read automatically (login, blocked, or needs a browser); listed in the
 #                     digest as "check by hand"
 #
 # location: "tt"     - every job on this source is in Trinidad & Tobago, no filtering needed
 #           "filter" - the source is regional/global; keep only TT (and remote) jobs
+#           "remote" - every job on the source is remote; keep it unless it's tied to a
+#                      country you can't work from (remote_blocked in profile.yaml)
 #
 # enabled: false turns a source off without deleting it.
 
@@ -512,3 +517,56 @@ sources:
     location: filter
     urls: ["https://www.airswift.com/about/locations/trinidad-tobago", "https://www.airswift.com/candidates/oil-and-gas-jobs-in-trinidad-and-tobago"]
     link_regex: 'airswift\.com/jobs/[a-z0-9-]+-\d+$'
+
+  # ---------------- Remote jobs (from digipreneur.network/jobs, Nov 2026) ----------------
+  # Digipreneur is a remote-jobs aggregator (~3,500 live roles). Its Software & IT
+  # pages are checked directly, and each employer it listed is checked at the source.
+  - name: Digipreneur - Software & IT (remote)
+    type: links
+    company: (Digipreneur)
+    location: remote
+    urls:
+      - https://digipreneur.network/jobs/field/software-and-it/
+      - https://digipreneur.network/jobs/field/software-and-it/?dj_page=2
+      - https://digipreneur.network/jobs/field/software-and-it/?dj_page=3
+      - https://digipreneur.network/jobs/field/software-and-it/?dj_page=4
+    link_regex: '^https?://digipreneur\.network/jobs/field/[a-z0-9-]+/\?(?:[^#]*&)?dj_id=\d+'
+
+  - {name: Aleph, type: ashby, board: aleph, company: Aleph, location: filter}
+  - {name: Empirical, type: ashby, board: empirical, company: Empirical, location: filter}
+  - {name: Aptura AI, type: ashby, board: aptura, company: Aptura AI, location: filter}
+  - {name: Polygon Labs, type: ashby, board: polygon-labs, company: Polygon Labs, location: filter}
+  - {name: Winona, type: ashby, board: Winona, company: Winona, location: filter}
+  - {name: RevenueCat, type: ashby, board: revenuecat, company: RevenueCat, location: filter}
+  - {name: Kraken, type: ashby, board: kraken.com, company: Kraken (Payward), location: filter}
+  - {name: Truelogic, type: ashby, board: truelogic, company: Truelogic, location: filter}
+  - {name: Pragmatike, type: ashby, board: pragmatike, company: Pragmatike, location: filter}
+  - {name: WeMatch, type: ashby, board: wematch, company: WeMatch, location: filter}
+  - {name: Wing Assistant, type: lever, board: getwingapp, company: Wing Assistant, location: filter}
+  - {name: Nortal, type: greenhouse, board: nortal, company: Nortal, location: filter}
+  - {name: Gramian Consulting Group, type: workable, board: gramian, company: Gramian Consulting Group, location: filter}
+  - {name: World Business Lenders, type: workable, board: commercial-lending, company: World Business Lenders, location: filter}
+  - {name: Decentralized Masters, type: workable, board: decentralized-masters, company: Decentralized Masters, location: filter}
+  - {name: SupportYourApp, type: workable, board: supportyourapp, company: SupportYourApp, location: filter}
+  - {name: WorkMotion, type: workable, board: workmotion, company: WorkMotion, location: filter}
+  - {name: Novakid School, type: recruitee, board: novakid, base_url: "https://hr.novakidschool.com", company: Novakid School, location: filter}
+  - {name: Somnio Software, type: recruitee, board: somniosoftware, company: Somnio Software, location: filter}
+  - {name: 20four7VA, type: breezy, board: 20four7va, company: 20four7VA, location: filter}
+  - {name: Miratech, type: smartrecruiters, board: Miratech1, company: Miratech, location: filter}
+
+  - name: ModSquad
+    type: manual            # switch back to "workday" to retry; the settings below are ready
+    url: https://modsquad.wd5.myworkdayjobs.com/ModSquad_Contractor?q=Remote
+    why: ModSquad's Workday rate-limits GitHub's servers (429) - search "Remote"
+    company: ModSquad
+    base_url: https://modsquad.wd5.myworkdayjobs.com
+    tenant: modsquad
+    site: ModSquad_Contractor
+    location: filter
+    search_terms: [Remote]
+
+  - name: GOhiring
+    type: manual
+    company: GOhiring
+    url: https://gohiring.com/jobs/
+    why: custom job site with no public feed (found via Digipreneur)

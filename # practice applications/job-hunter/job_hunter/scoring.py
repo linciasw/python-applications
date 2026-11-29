@@ -29,15 +29,19 @@ class Scorer:
         self.allow_remote = loc.get("allow_remote", True)
         self.remote_penalty = loc.get("remote_penalty", -1)
         self.remote_blocked = c(loc["remote_blocked"]) if loc.get("remote_blocked") else None
+        self.remote_allowed = c(loc["remote_allowed"]) if loc.get("remote_allowed") else None
         self.min_score = profile.get("min_score", 5)
 
     def location_ok(self, job: Job, mode: str) -> bool:
-        """mode 'tt': source is local, keep everything. mode 'filter': must be TT or remote."""
+        """mode 'tt': source is local, keep everything. mode 'filter': must be TT or remote.
+        mode 'remote': every job on the source is remote; only the remote_blocked rule applies."""
         text = f"{job.location} {job.title}"
-        job.remote = bool(self.remote_re.search(text))
+        job.remote = mode == "remote" or bool(self.remote_re.search(text))
         if mode == "tt" or self.tt.search(text):
             return True
-        if self.remote_blocked and self.remote_blocked.search(job.location):
+        # "EMEA, Americas" or "Brazil, Colombia, Caribbean" still includes T&T.
+        open_to_tt = bool(self.remote_allowed and self.remote_allowed.search(job.location))
+        if self.remote_blocked and self.remote_blocked.search(job.location) and not open_to_tt:
             return False
         return self.allow_remote and job.remote
 

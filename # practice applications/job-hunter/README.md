@@ -46,7 +46,18 @@ Add an entry to `config/sources.yaml`. Supported platforms:
 | `icims` | `*.icims.com` | Liberty Latin America |
 | `links` | any page where each job is a link with a recognisable URL | CaribbeanJobs, EmployTT, JobsTT |
 | `page_watch` | plain careers page or PDF adverts | NGC, Republic, JMMB |
+| `ashby` | `jobs.ashbyhq.com/{board}/...` | Aleph, RevenueCat, Kraken |
+| `lever` | `jobs.lever.co/{board}/...` | Wing Assistant |
+| `greenhouse` | `job-boards.greenhouse.io/{board}/jobs/...` | Nortal |
+| `workable` | `apply.workable.com/{board}/j/...` (open a `/j/XXXX` short link to see the board) | WorkMotion, SupportYourApp |
+| `recruitee` | `{board}.recruitee.com/o/...` (custom domain: set `base_url`) | Somnio, Novakid |
+| `breezy` | `{board}.breezy.hr/p/...` | 20four7VA |
+| `smartrecruiters` | `jobs.smartrecruiters.com/{board}/...` | Miratech |
 | `manual` | needs a login or a browser | LinkedIn, UWI, Sagicor |
+
+For the hosted boards (`ashby` to `smartrecruiters`), `board` is the company's slug from a job URL,
+e.g. `jobs.ashbyhq.com/revenuecat/5f45...` → `board: revenuecat`. Use `location: filter` so only Trinidad
+jobs and remote jobs you can do from T&T are kept (see `remote_blocked` / `remote_allowed` in `profile.yaml`).
 
 ## Run it yourself
 

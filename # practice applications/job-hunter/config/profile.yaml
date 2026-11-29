@@ -120,6 +120,8 @@ locations:
   remote_penalty: -1
   # Remote jobs tied to one of these places usually need you to live there.
   remote_blocked: "united states|\\busa?\\b|united kingdom|\\buk\\b|canada|india|philippines|australia|germany|ireland|spain|mexico|brazil|south africa|chile|colombia|costa rica|poland|europe|emea|apac"
+  # ...unless the location also names a region that includes T&T.
+  remote_allowed: "worldwide|anywhere|global|americas|latin america|latam|caribbean|north and south america"
 
 # Jobs scoring below this are hidden.
 min_score: 5
