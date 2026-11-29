@@ -27,6 +27,10 @@ jobs:
         working-directory: "# practice applications/job-hunter"
     steps:
       - uses: actions/checkout@v4
+        with:
+          # A run that waited in the queue must start from the newest results,
+          # not the commit that was current when it was triggered.
+          ref: ${{ github.ref }}
 
       - uses: actions/setup-python@v5
         with:
@@ -52,8 +56,15 @@ jobs:
             echo "No changes"
           else
             git commit -m "job-hunter: results for $(TZ=America/Port_of_Spain date +%F)"
-            git pull --rebase
-            git push
+            # If another run saved results meanwhile, this run's results are newer:
+            # keep ours on any clash in data/ or results/, then retry the push.
+            for attempt in 1 2 3; do
+              git pull --rebase -X theirs origin "$GITHUB_REF_NAME" && git push && exit 0
+              git rebase --abort 2>/dev/null || true
+              sleep $((attempt * 10))
+            done
+            echo "::error::Could not save results after 3 tries"
+            exit 1
           fi
 
       - name: Post digest as an issue
