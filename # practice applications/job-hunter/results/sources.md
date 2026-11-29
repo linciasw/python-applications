@@ -9,11 +9,11 @@
 | Guardian Group | oracle_hcm | 36 | 1 | ✅ |
 | EmployTT (Government) | links | 16 | 1 | ✅ |
 | JobsTT | links | 10 | 0 | ✅ |
-| NGC | page_watch | 1 | 0 | ✅ |
+| NGC | page_watch | 5 | 0 | ✅ |
 | JMMB | page_watch | 0 | 0 | ✅ |
 | Scotiabank | successfactors | 1 | 0 | ✅ |
 | Central Bank of T&T | page_watch | 0 | 0 | ✅ |
-| TTSEC | page_watch | 0 | 0 | ✅ |
+| TTSEC | page_watch | 1 | 0 | ✅ |
 | Atlantic LNG | page_watch | 1 | 0 | ✅ |
 | Proman (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | Methanex Trinidad | page_watch | 3 | 0 | ✅ |
@@ -48,6 +48,28 @@
 | Energy Chamber job board | links | 1 | 0 | ✅ |
 | NES Fircroft (T&T) | links | 0 | 0 | ✅ |
 | Airswift (T&T) | links | 18 | 0 | ✅ |
+| Digipreneur - Software & IT (remote) | links | 100 | 53 | ✅ |
+| Aleph | ashby | 17 | 4 | ✅ |
+| Empirical | ashby | 7 | 1 | ✅ |
+| Aptura AI | ashby | 41 | 17 | ✅ |
+| Polygon Labs | ashby | 7 | 0 | ✅ |
+| Winona | ashby | 9 | 0 | ✅ |
+| RevenueCat | ashby | 11 | 4 | ✅ |
+| Kraken | ashby | 95 | 0 | ✅ |
+| Truelogic | ashby | 77 | 54 | ✅ |
+| Pragmatike | ashby | 48 | 4 | ✅ |
+| WeMatch | ashby | 8 | 0 | ✅ |
+| Wing Assistant | lever | 387 | 26 | ✅ |
+| Nortal | greenhouse | 29 | 7 | ✅ |
+| Gramian Consulting Group | workable | 323 | 153 | ✅ |
+| World Business Lenders | workable | 45 | 0 | ✅ |
+| Decentralized Masters | workable | 55 | 2 | ✅ |
+| SupportYourApp | workable | 373 | 96 | ✅ |
+| WorkMotion | workable | 24 | 1 | ✅ |
+| Novakid School | recruitee | 15 | 6 | ✅ |
+| Somnio Software | recruitee | 10 | 6 | ✅ |
+| 20four7VA | breezy | 119 | 6 | ✅ |
+| Miratech | smartrecruiters | 449 | 8 | ✅ |
 
 ## Check these by hand
 
@@ -82,3 +104,5 @@
 - [Public Service (MPA)](https://www.mpa.gov.tt/node/757) — site doesn't answer GitHub's servers
 - [UTT](https://utt.edu.tt/vacancies) — site asks bots not to read it
 - [Prestige Holdings](https://www.caribbeanjobs.com/) — advertises on CaribbeanJobs (already checked daily)
+- [ModSquad](https://modsquad.wd5.myworkdayjobs.com/ModSquad_Contractor?q=Remote) — ModSquad's Workday rate-limits GitHub's servers (429) - search "Remote"
+- [GOhiring](https://gohiring.com/jobs/) — custom job site with no public feed (found via Digipreneur)
