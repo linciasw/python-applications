@@ -555,7 +555,9 @@ sources:
   - {name: Miratech, type: smartrecruiters, board: Miratech1, company: Miratech, location: filter}
 
   - name: ModSquad
-    type: workday
+    type: manual            # switch back to "workday" to retry; the settings below are ready
+    url: https://modsquad.wd5.myworkdayjobs.com/ModSquad_Contractor?q=Remote
+    why: ModSquad's Workday rate-limits GitHub's servers (429) - search "Remote"
     company: ModSquad
     base_url: https://modsquad.wd5.myworkdayjobs.com
     tenant: modsquad
