@@ -59,7 +59,7 @@
 | Truelogic | ashby | 77 | 25 | ✅ |
 | Pragmatike | ashby | 48 | 0 | ✅ |
 | WeMatch | ashby | 8 | 0 | ✅ |
-| Wing Assistant | lever | 387 | 7 | ✅ |
+| Wing Assistant | lever | 386 | 7 | ✅ |
 | Nortal | greenhouse | 28 | 1 | ✅ |
 | Gramian Consulting Group | workable | 301 | 97 | ✅ |
 | World Business Lenders | workable | 45 | 0 | ✅ |
