@@ -20,6 +20,7 @@ class Scorer:
         self.title_rules = [Rule(c(r["pattern"]), r["weight"], r.get("track", ""))
                             for r in profile["title_keywords"]]
         self.exclude = [c(p) for p in profile.get("exclude_title", [])]
+        self.senior = [c(p) for p in profile.get("exclude_seniority", [])]
         self.adjust = [Rule(c(r["pattern"]), r["weight"]) for r in profile.get("title_adjust", [])]
         self.skills = [c(rf"\b(?:{s})\b") for s in profile.get("skills", [])]
         self.max_skill_bonus = profile.get("max_skill_bonus", 6)
@@ -51,6 +52,9 @@ class Scorer:
         hits = [r for r in self.title_rules if r.regex.search(title)]
         if not hits:
             job.score, job.reasons = 0, ["not an ICT title"]
+            return 0
+        if any(x.search(title) for x in self.senior):
+            job.score, job.reasons = 0, ["senior role"]
             return 0
         best = max(hits, key=lambda r: r.weight)
         if any(x.search(title) for x in self.exclude) and best.weight < 8:

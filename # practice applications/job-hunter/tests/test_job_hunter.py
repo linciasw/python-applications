@@ -201,3 +201,16 @@ def test_digipreneur_links_keep_distinct_ids():
     jobs = links.parse_links(html, "https://digipreneur.network/jobs/field/software-and-it/", cfg)
     assert [j.title for j in jobs] == ["Data Engineer", "Software Developer"]
     assert len({j.id for j in jobs}) == 2
+
+
+def test_senior_roles_are_removed():
+    for t in ["Senior Software Engineer", "Sr. Data Analyst", "Group IT Audit Senior", "Tech Lead - Python",
+              "Lead Developer", "Principal Engineer, Data", "Head of Digital Innovation",
+              "Manager, Networks and Infrastructure", "IT Director", "Chief Information Officer",
+              "SENIOR INFORMATION SYSTEMS ASSISTANT", "Staff+ Software Engineer, AI", "Staff Backend Engineer",
+              "IT Solution Architect (Azure)"]:
+        assert not S.keep(job(t), "tt"), t
+    for t in ["Software Engineer II", "Data Analyst", "Systems Business Analyst",
+              "Junior Power Platform Developer", "Information Systems Officer",
+              "Semi Senior Full Stack PHP Developer", "Semi Sr. - QA Engineer (Data)", "Technology Risk Staff"]:
+        assert S.keep(job(t), "tt"), t

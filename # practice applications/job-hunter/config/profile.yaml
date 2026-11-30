@@ -44,13 +44,20 @@ exclude_title:
   - "sales|account executive|accountant|accounting|teller|cashier|driver|technician - (mechanical|electrical)|nurse|chef|cook"
   - "attorney|legal counsel|underwrit|actuar|marketing|communications officer"
 
+# Senior roles are dropped completely, even when the title is a strong ICT match.
+# "Semi-Senior" / "Semi Sr." (a mid-level title common in Latin America) is kept.
+# "Staff" before an engineering title (Staff Software Engineer) is senior; EY's "Technology Risk Staff" is not.
+exclude_seniority:
+  - "(?<!semi[ -])\\bsenior\\b|\\bsnr\\b|(?<!semi[ -])\\bsr\\b\\.?"
+  - "\\bstaff\\+?\\s+(software|backend|back-end|frontend|front-end|full|site|applied|data|machine|ml|ai|platform|security|product|engineer)"
+  - "\\barchitect\\b"
+  - "\\blead\\b|\\bprincipal\\b|\\bhead\\b|\\bdirector\\b|\\bchief\\b|\\bvp\\b|vice president"
+  - "\\bmanager\\b|\\bsupervisor\\b|\\bexecutive\\b"
+
 # Title adjustments (added to the score).
 title_adjust:
-  - {pattern: "\\b(chief|vp|vice president|head of|director)\\b", weight: -4}
-  - {pattern: "\\b(senior manager|general manager)\\b", weight: -3}
   - {pattern: "\\b(intern|internship|trainee|apprentice)\\b", weight: -4}
   - {pattern: "\\bjunior\\b|\\bentry\\b|graduate", weight: -1}
-  - {pattern: "\\b(senior|sr\\.?|ii|iii|lead)\\b", weight: 1}
 
 # If a source gives a job description, each of these skills found adds +1
 # (capped at max_skill_bonus).

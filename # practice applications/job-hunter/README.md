@@ -27,8 +27,10 @@ Each job shows which resume to send: **Software**, **Data** or **Automation / IT
    the resume track.
 2. **Non-ICT titles are dropped** (petroleum engineer, teller, sales and so on) unless a
    strong ICT word is also in the title.
-3. **Adjustments:** director/head/chief −4, intern/trainee −4, senior/lead +1, and +1 per
-   resume skill found in the description, up to +6. Remote-only roles get −1.
+3. **Senior roles are dropped:** Senior/Sr., Lead, Principal, Head, Director, Chief, VP,
+   Manager, Supervisor, Executive, Architect and "Staff ... Engineer". "Semi-Senior" (mid-level) is kept.
+   **Adjustments:** intern/trainee −4, junior −1, and +1 per resume skill found in the
+   description, up to +6. Remote-only roles get −1.
 4. **Location:** sources marked `location: filter` only keep jobs in T&T, or remote ones.
 5. Jobs scoring under `min_score` (5) are hidden.
 
