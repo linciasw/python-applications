@@ -223,6 +223,24 @@
   "track": "data",
   "url": "https://apply.workable.com/j/FC29BAA526"
  },
+ "09062dc4d21f": {
+  "company": "(Digipreneur)",
+  "first_seen": "2026-11-30",
+  "id": "09062dc4d21f",
+  "last_seen": "2026-11-30",
+  "location": "Truelogic Latin America Full Time Via Truelogic \u00b7 Nov 23",
+  "posted": "",
+  "reasons": [
+   "title: QA Engineer",
+   "remote"
+  ],
+  "remote": true,
+  "score": 5,
+  "source": "Digipreneur - Software & IT (remote)",
+  "title": "Semi Sr. - QA Engineer (Data) \u2013 E-Learning",
+  "track": "software",
+  "url": "https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=110499"
+ },
  "0956bf13eb4a": {
   "company": "Gramian Consulting Group",
   "first_seen": "2026-11-29",
@@ -372,6 +390,24 @@
   "title": "Investment Banking AI Research Contributor",
   "track": "data",
   "url": "https://jobs.ashbyhq.com/aptura/1d7aefc9-cd0b-43e5-86d5-158b8902c5d7"
+ },
+ "105c65ac281b": {
+  "company": "20four7VA",
+  "first_seen": "2026-11-30",
+  "id": "105c65ac281b",
+  "last_seen": "2026-11-30",
+  "location": "Worldwide (Remote)",
+  "posted": "2026-11-30",
+  "reasons": [
+   "title: PHP Developer",
+   "remote"
+  ],
+  "remote": true,
+  "score": 10,
+  "source": "20four7VA",
+  "title": "I-CPT-0001 PHP Developer (WordPress)",
+  "track": "software",
+  "url": "https://20four7va.breezy.hr/p/4c7048e8053d-i-cpt-0001-php-developer-wordpress"
  },
  "1175275a2f7f": {
   "company": "(UN agencies)",
@@ -1329,6 +1365,24 @@
   "track": "data",
   "url": "https://jobs.lever.co/getwingapp/c4137004-b057-408e-8397-670551ac78c2"
  },
+ "3ef276bc339c": {
+  "company": "SupportYourApp",
+  "first_seen": "2026-11-30",
+  "id": "3ef276bc339c",
+  "last_seen": "2026-11-30",
+  "location": "Colombo, Sri Lanka (Remote)",
+  "posted": "2026-11-30",
+  "reasons": [
+   "title: Backend Developer",
+   "remote"
+  ],
+  "remote": true,
+  "score": 10,
+  "source": "SupportYourApp",
+  "title": "(Fluent English) L2 Backend Developer and Support Engineer (Remote)",
+  "track": "software",
+  "url": "https://apply.workable.com/j/1C3E8E25DA"
+ },
  "410fa38ff385": {
   "company": "Wing Assistant",
   "first_seen": "2026-11-29",
@@ -1792,6 +1846,23 @@
   "title": "Implementation & Customer Success Manager \u2014 AI Agents",
   "track": "data",
   "url": "https://jobs.lever.co/getwingapp/c9d120cb-421a-4466-8f83-473135532ea6"
+ },
+ "5554bba6bb60": {
+  "company": "Digicel",
+  "first_seen": "2026-11-30",
+  "id": "5554bba6bb60",
+  "last_seen": "2026-11-30",
+  "location": "Port of Spain, TT",
+  "posted": "",
+  "reasons": [
+   "title: AI"
+  ],
+  "remote": false,
+  "score": 8,
+  "source": "Digicel",
+  "title": "AI Coach",
+  "track": "data",
+  "url": "https://careers.digicelgroup.com/job/Port-of-Spain-AI-Coach/1378818757/"
  },
  "55da9b8578c6": {
   "company": "(various)",
@@ -2494,7 +2565,7 @@
   "source": "Digipreneur - Software & IT (remote)",
   "title": "Applied AI Engineer",
   "track": "data",
-  "url": "https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=119926"
+  "url": "https://digipreneur.network/jobs/field/software-and-it/?dj_page=3&dj_id=119926"
  },
  "80d2ac99bd7e": {
   "company": "(Digipreneur)",
@@ -2680,6 +2751,24 @@
   "title": "Venture Capital AI Research Contributor",
   "track": "data",
   "url": "https://jobs.ashbyhq.com/aptura/68ed4627-136f-4350-952f-395e7cd30754"
+ },
+ "8c5531ae0437": {
+  "company": "(Digipreneur)",
+  "first_seen": "2026-11-30",
+  "id": "8c5531ae0437",
+  "last_seen": "2026-11-30",
+  "location": "Truelogic Latin America Full Time Via Truelogic \u00b7 Nov 26",
+  "posted": "",
+  "reasons": [
+   "title: Full-stack Engineer",
+   "remote"
+  ],
+  "remote": true,
+  "score": 10,
+  "source": "Digipreneur - Software & IT (remote)",
+  "title": "Semi-Senior Full-stack Engineer - Technology",
+  "track": "software",
+  "url": "https://digipreneur.network/jobs/field/software-and-it/?dj_id=116209"
  },
  "8ca07910e6a7": {
   "company": "Truelogic",
@@ -3164,6 +3253,42 @@
   "title": "Systems Business Analyst",
   "track": "automation",
   "url": "https://fa-eqnr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1020/job/1951"
+ },
+ "a30badcf8869": {
+  "company": "(Digipreneur)",
+  "first_seen": "2026-11-30",
+  "id": "a30badcf8869",
+  "last_seen": "2026-11-30",
+  "location": "Truelogic Latin America Full Time Via Truelogic \u00b7 Nov 23",
+  "posted": "",
+  "reasons": [
+   "title: QA Engineer",
+   "remote"
+  ],
+  "remote": true,
+  "score": 5,
+  "source": "Digipreneur - Software & IT (remote)",
+  "title": "Jr. Semi Sr. - QA Engineer (Data) \u2013 E-Learning",
+  "track": "software",
+  "url": "https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=110504"
+ },
+ "a48aefaf6685": {
+  "company": "Gramian Consulting Group",
+  "first_seen": "2026-11-30",
+  "id": "a48aefaf6685",
+  "last_seen": "2026-11-30",
+  "location": "France (Remote)",
+  "posted": "2026-11-30",
+  "reasons": [
+   "title: AI",
+   "remote"
+  ],
+  "remote": true,
+  "score": 7,
+  "source": "Gramian Consulting Group",
+  "title": "Physician Clinical AI Evaluator",
+  "track": "data",
+  "url": "https://apply.workable.com/j/C7527F94B0"
  },
  "a49240db6400": {
   "company": "(Digipreneur)",
@@ -4314,6 +4439,24 @@
   "title": "(1620) Semi Senior Full Stack PHP Developer",
   "track": "software",
   "url": "https://job-boards.greenhouse.io/nortal/jobs/5287641007"
+ },
+ "dcdc1a7a1d92": {
+  "company": "(Digipreneur)",
+  "first_seen": "2026-11-30",
+  "id": "dcdc1a7a1d92",
+  "last_seen": "2026-11-30",
+  "location": "CodeRoad Latin America Full Time Via CodeRoad \u00b7 Nov 19",
+  "posted": "",
+  "reasons": [
+   "title: .NET Developer",
+   "remote"
+  ],
+  "remote": true,
+  "score": 10,
+  "source": "Digipreneur - Software & IT (remote)",
+  "title": "Mid-Level Blazor / .NET Developer",
+  "track": "software",
+  "url": "https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=101089"
  },
  "de3b5285974e": {
   "company": "Truelogic",

@@ -1,8 +1,8 @@
 # Open ICT jobs — 2026-11-30
 
-131 matching jobs open right now, best first. 🆕 = first seen today.
+139 matching jobs open right now, best first. 🆕 = first seen today.
 
-## Software (57)
+## Software (63)
 
 - **[(1620) Semi Senior Full Stack PHP Developer](https://job-boards.greenhouse.io/nortal/jobs/5287641007)** — Nortal · Latin America - Remote · 2026-11-06 · remote  
   score 13 · resume: *Software*
@@ -51,6 +51,14 @@
 - **[I-CPT-0002 Java Developer Associate](https://20four7va.breezy.hr/p/a48e79ada2f9-i-cpt-0002-java-developer-associate)** — 20four7VA · Worldwide (Remote) · 2026-07-16 · remote  
   score 10 · resume: *Software*
 - **[(fluent Ukrainian) Full-stack Developer (Future Openings 2026, global)](https://apply.workable.com/j/1AA9E2286D)** — SupportYourApp · Ukraine (Remote) · 2026-06-10 · remote  
+  score 10 · resume: *Software*
+- 🆕 **[Semi-Senior Full-stack Engineer - Technology](https://digipreneur.network/jobs/field/software-and-it/?dj_id=116209)** — (Digipreneur) · Truelogic Latin America Full Time Via Truelogic · Nov 26 · remote  
+  score 10 · resume: *Software*
+- 🆕 **[Mid-Level Blazor / .NET Developer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=101089)** — (Digipreneur) · CodeRoad Latin America Full Time Via CodeRoad · Nov 19 · remote  
+  score 10 · resume: *Software*
+- 🆕 **[(Fluent English) L2 Backend Developer and Support Engineer (Remote)](https://apply.workable.com/j/1C3E8E25DA)** — SupportYourApp · Colombo, Sri Lanka (Remote) · 2026-11-30 · remote  
+  score 10 · resume: *Software*
+- 🆕 **[I-CPT-0001 PHP Developer (WordPress)](https://20four7va.breezy.hr/p/4c7048e8053d-i-cpt-0001-php-developer-wordpress)** — 20four7VA · Worldwide (Remote) · 2026-11-30 · remote  
   score 10 · resume: *Software*
 - **[Odoo Software Engineer](https://jobs.smartrecruiters.com/Miratech1/744000163683069)** — Miratech · Bucharest, Bucharest, Romania (Remote) · 2026-11-25 · remote  
   score 9 · resume: *Software*
@@ -118,8 +126,12 @@
   score 5 · resume: *Software*
 - **[(fluent English) Cyber Threat Intelligence Analyst (remote)](https://apply.workable.com/j/4BA81EB459)** — SupportYourApp · Plovdiv, Bulgaria (Remote) · 2026-11-17 · remote  
   score 5 · resume: *Software*
+- 🆕 **[Jr. Semi Sr. - QA Engineer (Data) – E-Learning](https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=110504)** — (Digipreneur) · Truelogic Latin America Full Time Via Truelogic · Nov 23 · remote  
+  score 5 · resume: *Software*
+- 🆕 **[Semi Sr. - QA Engineer (Data) – E-Learning](https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=110499)** — (Digipreneur) · Truelogic Latin America Full Time Via Truelogic · Nov 23 · remote  
+  score 5 · resume: *Software*
 
-## Data (45)
+## Data (47)
 
 - **[Data Engineer - Open Application](https://jobs.ashbyhq.com/truelogic/89b43c11-b3aa-4e21-be12-6286fab7e0d8)** — Truelogic · LatAm (Remote) · 2025-01-15 · remote  
   score 14 · resume: *Data*
@@ -146,6 +158,8 @@
 - **[Forward Deployed Engineer (AI & Business Transformation) – Technology & Creative Network](https://jobs.ashbyhq.com/truelogic/9190dca8-b204-4aab-9a22-0c56c94473a5)** — Truelogic · São Paulo (Remote) · 2026-10-27 · remote  
   score 8 · resume: *Data*
 - **[Forward Deployed Engineer (AI & Business Transformation) – Technology & Creative Network](https://jobs.ashbyhq.com/truelogic/c40f15d2-7295-43bb-a859-47dfc2e3860b)** — Truelogic · Santo Domingo (Remote) · 2026-10-27 · remote  
+  score 8 · resume: *Data*
+- 🆕 **[AI Coach](https://careers.digicelgroup.com/job/Port-of-Spain-AI-Coach/1378818757/)** — Digicel · Port of Spain, TT  
   score 8 · resume: *Data*
 - **[Social Workers, Coaches - AI Conversation Evaluation](https://apply.workable.com/j/FC29BAA526)** — Gramian Consulting Group · Serbia (Remote) · 2026-11-29 · remote  
   score 7 · resume: *Data*
@@ -179,7 +193,7 @@
   score 7 · resume: *Data*
 - **[Machine Learning Research & Engineering Specialist](https://apply.workable.com/j/3630C28B2A)** — Gramian Consulting Group · United Arab Emirates (Remote) · 2026-10-26 · remote  
   score 7 · resume: *Data*
-- **[Applied AI Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=119926)** — (Digipreneur) · Jobsity Latin America Via Jobsity · Nov 24 · remote  
+- **[Applied AI Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=3&dj_id=119926)** — (Digipreneur) · Jobsity Latin America Via Jobsity · Nov 24 · remote  
   score 7 · resume: *Data*
 - **[Machine Learning Research & Engineering Specialist](https://apply.workable.com/j/8147B966AF)** — Gramian Consulting Group · Japan (Remote) · 2026-10-27 · remote  
   score 7 · resume: *Data*
@@ -206,6 +220,8 @@
 - **[1206 - Mid AI Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=3&dj_id=111202)** — (Digipreneur) · GoFasti Worldwide Full Time Pay listed Via GoFasti · Nov 24 · remote  
   score 7 · resume: *Data*
 - **[S-CPT-0046 AI Search (SO) & Organic Growth Strategist (SEO / AEO / GEO)](https://20four7va.breezy.hr/p/a2be60e388c1-s-cpt-0046-ai-search-so-organic-growth-strategist-seo-aeo-geo)** — 20four7VA · Worldwide (Remote) · 2026-11-10 · remote  
+  score 7 · resume: *Data*
+- 🆕 **[Physician Clinical AI Evaluator](https://apply.workable.com/j/C7527F94B0)** — Gramian Consulting Group · France (Remote) · 2026-11-30 · remote  
   score 7 · resume: *Data*
 - **[CPT-11852 Administrative & Database Support Virtual Assistant](https://20four7va.breezy.hr/p/5b2b70e698fc-cpt-11852-administrative-database-support-virtual-assistant)** — 20four7VA · Worldwide (Remote) · 2026-11-24 · remote  
   score 6 · resume: *Data*
