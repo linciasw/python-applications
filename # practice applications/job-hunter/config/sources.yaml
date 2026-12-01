@@ -10,6 +10,8 @@
 #   ashby, lever, greenhouse, workable, recruitee, breezy, smartrecruiters
 #                   - hosted job boards (JSON feeds); set `board` to the company's slug from
 #                     its job URL. See job_hunter/sources/ats.py for the URL each one uses.
+#   google_jobs     - Google's job search (the Jobs tab), via SerpApi; needs the SERPAPI_KEY
+#                     repo secret. See job_hunter/sources/google_jobs.py
 #   manual          - can't be read automatically (login, blocked, or needs a browser); listed in the
 #                     digest as "check by hand"
 #
@@ -33,6 +35,18 @@ sources:
     link_regex: '^https?://(www\.)?caribbeanjobs\.com/([^/?#]+-Job-\d+\.aspx|JobDesc\.aspx\?Id=\d+)$'
     title_from: caribbeanjobs
     missing_ok: true
+
+  # Google Jobs pulls in adverts from LinkedIn, CaribbeanJobs, employer sites and more.
+  # Each query uses 1 of the 250 free SerpApi searches a month per run.
+  - name: Google Jobs (Trinidad)
+    type: google_jobs
+    company: (Google Jobs)
+    location: filter
+    search_location: Trinidad and Tobago
+    queries:
+      - IT jobs Trinidad
+      - software developer Trinidad
+      - data analyst Trinidad
 
   - name: First Citizens - ICT
     type: successfactors

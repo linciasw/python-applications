@@ -7,7 +7,7 @@ from pathlib import Path
 
 from job_hunter.models import Job
 from job_hunter.scoring import Scorer
-from job_hunter.sources import ats, icims, links, oracle_hcm, successfactors, workday
+from job_hunter.sources import ats, google_jobs, icims, links, oracle_hcm, successfactors, workday
 
 ROOT = Path(__file__).resolve().parent.parent
 PROFILE = yaml.safe_load((ROOT / "config" / "profile.yaml").read_text())
@@ -214,3 +214,33 @@ def test_senior_roles_are_removed():
               "Junior Power Platform Developer", "Information Systems Officer",
               "Semi Senior Full Stack PHP Developer", "Semi Sr. - QA Engineer (Data)", "Technology Risk Staff"]:
         assert S.keep(job(t), "tt"), t
+
+
+# ---------- Google Jobs (SerpApi) ----------
+GOOGLE = {"jobs_results": [
+    {"title": "Junior Software Developer", "company_name": "Massy Technologies",
+     "location": "Port of Spain, Trinidad and Tobago", "description": "Python, SQL and Power BI",
+     "detected_extensions": {"posted_at": "2 days ago"},
+     "apply_options": [{"title": "CaribbeanJobs", "link": "https://www.caribbeanjobs.com/Dev-Job-123.aspx"}],
+     "share_link": "https://www.google.com/search?ibp=htl;jobs#x"},
+    {"title": "Data Analyst", "company_name": "Acme", "location": "Anywhere",
+     "detected_extensions": {"work_from_home": True}, "share_link": "https://www.google.com/search?ibp=htl;jobs#y"},
+    {"title": "No link at all", "company_name": "Nobody"},
+]}
+
+
+def test_google_jobs_parse():
+    cfg = {"name": "Google Jobs (Trinidad)", "company": "(Google Jobs)"}
+    jobs = google_jobs.parse(GOOGLE, cfg)
+    assert [j.title for j in jobs] == ["Junior Software Developer", "Data Analyst"]
+    assert jobs[0].url.startswith("https://www.caribbeanjobs.com/")  # direct link preferred
+    assert jobs[0].company == "Massy Technologies" and jobs[0].posted == "2 days ago"
+    assert "(Remote)" in jobs[1].location
+    assert S.keep(jobs[0], "filter") and S.keep(jobs[1], "filter")
+
+
+def test_google_jobs_without_key_fails_cleanly(monkeypatch):
+    monkeypatch.delenv("SERPAPI_KEY", raising=False)
+    import pytest
+    with pytest.raises(RuntimeError, match="SERPAPI_KEY"):
+        google_jobs.fetch({"name": "g", "queries": ["IT jobs Trinidad"]})
