@@ -15,6 +15,13 @@ title_keywords:
   - {pattern: "application(s)? (developer|engineer|analyst)", weight: 9, track: software}
   - {pattern: "programmer analyst|analyst programmer", weight: 10, track: software}
   - {pattern: "(qa|quality assurance|test|testing) (engineer|analyst|automation)", weight: 6, track: software}
+  # Related titles that are often software jobs under another name (LinkedIn tip, Dec 2026):
+  # Associate Software Developer, Application Developer, QA Automation Engineer and
+  # Junior Data Engineer were already matched by the patterns above.
+  - {pattern: "integration (engineer|developer|specialist)", weight: 7, track: software}
+  - {pattern: "implementation (engineer|specialist|consultant|analyst)", weight: 8, track: software}
+  - {pattern: "(technical )?solutions? engineer", weight: 8, track: software}
+  - {pattern: "software support|application(s)? support|production support|technical support engineer", weight: 7, track: software}
   # --- Data ---
   - {pattern: "data (analyst|analytics|engineer|scientist|science|specialist|officer)", weight: 10, track: data}
   - {pattern: "business intelligence|\\bbi\\b (analyst|developer)|power bi|reporting analyst", weight: 9, track: data}

@@ -244,3 +244,12 @@ def test_google_jobs_without_key_fails_cleanly(monkeypatch):
     import pytest
     with pytest.raises(RuntimeError, match="SERPAPI_KEY"):
         google_jobs.fetch({"name": "g", "queries": ["IT jobs Trinidad"]})
+
+
+def test_related_software_titles_are_kept():
+    for t in ["Associate Software Developer", "Application Developer", "Integration Engineer",
+              "QA Automation Engineer", "Implementation Engineer", "Technical Solutions Engineer",
+              "Software Support Engineer", "Junior Data Engineer"]:
+        j = job(t)
+        assert S.keep(j, "tt"), t
+        assert j.score >= 7, (t, j.score)
