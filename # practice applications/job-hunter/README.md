@@ -55,6 +55,7 @@ Add an entry to `config/sources.yaml`. Supported platforms:
 | `recruitee` | `{board}.recruitee.com/o/...` (custom domain: set `base_url`) | Somnio, Novakid |
 | `breezy` | `{board}.breezy.hr/p/...` | 20four7VA |
 | `smartrecruiters` | `jobs.smartrecruiters.com/{board}/...` | Miratech |
+| `google_jobs` | Google's Jobs tab (via SerpApi, needs the `SERPAPI_KEY` secret) | Google Jobs (Trinidad) |
 | `manual` | needs a login or a browser | LinkedIn, UWI, Sagicor |
 
 For the hosted boards (`ashby` to `smartrecruiters`), `board` is the company's slug from a job URL,

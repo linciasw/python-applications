@@ -44,6 +44,9 @@ jobs:
 
       - name: Check job sites
         # Code pushes are test runs: they check every site but don't save anything.
+        # They also don't get the SerpApi key, so they don't use up Google Jobs searches.
+        env:
+          SERPAPI_KEY: ${{ github.event_name != 'push' && secrets.SERPAPI_KEY || '' }}
         run: python -m job_hunter.main ${{ github.event_name == 'push' && '--dry-run' || '' }}
 
       - name: Save results
