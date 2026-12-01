@@ -1,19 +1,20 @@
-# Source status — 2026-11-30
+# Source status — 2026-12-01
 
 | Source | Type | Jobs read | Matches | Status |
 |---|---|---|---|---|
-| CaribbeanJobs - IT (Trinidad) | links | 8 | 5 | ✅ |
+| CaribbeanJobs - IT (Trinidad) | links | 9 | 6 | ✅ |
+| Google Jobs (Trinidad) | google_jobs | 0 | 0 | ❌ RuntimeError: SERPAPI_KEY not set - add it as a repo secret (test pushes skip this on purpose) |
 | First Citizens - ICT | successfactors | 0 | 0 | ✅ |
-| ANSA McAL | successfactors | 20 | 0 | ✅ |
+| ANSA McAL | successfactors | 20 | 1 | ✅ |
 | Digicel | successfactors | 3 | 1 | ✅ |
-| Guardian Group | oracle_hcm | 37 | 1 | ✅ |
+| Guardian Group | oracle_hcm | 38 | 1 | ✅ |
 | EmployTT (Government) | links | 15 | 1 | ✅ |
 | JobsTT | links | 10 | 0 | ✅ |
 | NGC | page_watch | 5 | 0 | ✅ |
 | JMMB | page_watch | 0 | 0 | ✅ |
 | Scotiabank | successfactors | 2 | 0 | ✅ |
 | Central Bank of T&T | page_watch | 0 | 0 | ✅ |
-| TTSEC | page_watch | 0 | 0 | ❌ ConnectionError: HTTPSConnectionPool(host='www.ttsec.org.tt', port=443): Max retries exceeded with url: /about-us/career |
+| TTSEC | page_watch | 1 | 0 | ✅ |
 | Atlantic LNG | page_watch | 1 | 0 | ✅ |
 | Proman (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | Methanex Trinidad | page_watch | 3 | 0 | ✅ |
@@ -48,28 +49,28 @@
 | Energy Chamber job board | links | 1 | 0 | ✅ |
 | NES Fircroft (T&T) | links | 0 | 0 | ✅ |
 | Airswift (T&T) | links | 18 | 0 | ✅ |
-| Digipreneur - Software & IT (remote) | links | 100 | 20 | ✅ |
+| Digipreneur - Software & IT (remote) | links | 100 | 19 | ✅ |
 | Aleph | ashby | 16 | 2 | ✅ |
 | Empirical | ashby | 7 | 0 | ✅ |
-| Aptura AI | ashby | 41 | 17 | ✅ |
+| Aptura AI | ashby | 47 | 23 | ✅ |
 | Polygon Labs | ashby | 7 | 0 | ✅ |
 | Winona | ashby | 9 | 0 | ✅ |
-| RevenueCat | ashby | 11 | 1 | ✅ |
-| Kraken | ashby | 90 | 0 | ✅ |
-| Truelogic | ashby | 78 | 17 | ✅ |
-| Pragmatike | ashby | 48 | 0 | ✅ |
+| RevenueCat | ashby | 10 | 0 | ✅ |
+| Kraken | ashby | 93 | 0 | ✅ |
+| Truelogic | ashby | 77 | 17 | ✅ |
+| Pragmatike | ashby | 50 | 0 | ✅ |
 | WeMatch | ashby | 8 | 0 | ✅ |
-| Wing Assistant | lever | 387 | 7 | ✅ |
-| Nortal | greenhouse | 27 | 1 | ✅ |
+| Wing Assistant | lever | 389 | 7 | ✅ |
+| Nortal | greenhouse | 24 | 1 | ✅ |
 | Gramian Consulting Group | workable | 266 | 100 | ✅ |
-| World Business Lenders | workable | 45 | 0 | ✅ |
-| Decentralized Masters | workable | 55 | 2 | ✅ |
-| SupportYourApp | workable | 363 | 58 | ✅ |
-| WorkMotion | workable | 25 | 1 | ✅ |
+| World Business Lenders | workable | 44 | 0 | ✅ |
+| Decentralized Masters | workable | 59 | 2 | ✅ |
+| SupportYourApp | workable | 367 | 58 | ✅ |
+| WorkMotion | workable | 16 | 1 | ✅ |
 | Novakid School | recruitee | 15 | 2 | ✅ |
 | Somnio Software | recruitee | 10 | 1 | ✅ |
-| 20four7VA | breezy | 117 | 7 | ✅ |
-| Miratech | smartrecruiters | 457 | 5 | ✅ |
+| 20four7VA | breezy | 116 | 7 | ✅ |
+| Miratech | smartrecruiters | 454 | 5 | ✅ |
 
 ## Check these by hand
 

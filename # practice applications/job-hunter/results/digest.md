@@ -1,25 +1,31 @@
-**8 new ICT job(s) found** on 2026-11-30.
+**11 new ICT job(s) found** on 2026-12-01.
 
-- **[Semi-Senior Full-stack Engineer - Technology](https://digipreneur.network/jobs/field/software-and-it/?dj_id=116209)** — (Digipreneur) · Truelogic Latin America Full Time Via Truelogic · Nov 26 · remote  
-  score 10 · resume: *Software*
-- **[Mid-Level Blazor / .NET Developer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=101089)** — (Digipreneur) · CodeRoad Latin America Full Time Via CodeRoad · Nov 19 · remote  
-  score 10 · resume: *Software*
-- **[(Fluent English) L2 Backend Developer and Support Engineer (Remote)](https://apply.workable.com/j/1C3E8E25DA)** — SupportYourApp · Colombo, Sri Lanka (Remote) · 2026-11-30 · remote  
-  score 10 · resume: *Software*
-- **[I-CPT-0001 PHP Developer (WordPress)](https://20four7va.breezy.hr/p/4c7048e8053d-i-cpt-0001-php-developer-wordpress)** — 20four7VA · Worldwide (Remote) · 2026-11-30 · remote  
-  score 10 · resume: *Software*
-- **[AI Coach](https://careers.digicelgroup.com/job/Port-of-Spain-AI-Coach/1378818757/)** — Digicel · Port of Spain, TT  
+- **[AI Security Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_id=121836)** — (Digipreneur) · Jobsity Latin America Via Jobsity · Nov 30 · remote  
   score 8 · resume: *Data*
-- **[Physician Clinical AI Evaluator](https://apply.workable.com/j/C7527F94B0)** — Gramian Consulting Group · France (Remote) · 2026-11-30 · remote  
+- **[Technical Support Engineer - Oracle Communications](https://digipreneur.network/jobs/field/software-and-it/?dj_id=116484)** — (Digipreneur) · Miratech Worldwide Full Time Via Miratech · Nov 26 · remote  
+  score 7 · resume: *Software*
+- **[Solutions Engineer (Americas)](https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=103467)** — (Digipreneur) · Ondo Finance Americas Hours / timezone: The role requires a strong technical foundation, t · remote  
+  score 7 · resume: *Software*
+- **[Corporate & International Tax AI Research Contributor](https://jobs.ashbyhq.com/aptura/e6b3c8fa-57a6-41e7-80c2-495fd4633e9e)** — Aptura AI · Global (Remote) · 2026-12-01 · remote  
   score 7 · resume: *Data*
-- **[Jr. Semi Sr. - QA Engineer (Data) – E-Learning](https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=110504)** — (Digipreneur) · Truelogic Latin America Full Time Via Truelogic · Nov 23 · remote  
-  score 5 · resume: *Software*
-- **[Semi Sr. - QA Engineer (Data) – E-Learning](https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=110499)** — (Digipreneur) · Truelogic Latin America Full Time Via Truelogic · Nov 23 · remote  
-  score 5 · resume: *Software*
+- **[FP&A AI Research Contributor](https://jobs.ashbyhq.com/aptura/3c43d439-a583-4917-bc05-0b47c30a3a72)** — Aptura AI · Global (Remote) · 2026-12-01 · remote  
+  score 7 · resume: *Data*
+- **[Financial Reporting & Close AI Research Contributor](https://jobs.ashbyhq.com/aptura/fd03614c-fa80-412b-ab01-1feaba0f1f38)** — Aptura AI · Global (Remote) · 2026-12-01 · remote  
+  score 7 · resume: *Data*
+- **[Reconciliation & Transaction Accounting AI Research Contributor](https://jobs.ashbyhq.com/aptura/2f27a99b-e61d-4c93-8880-9da59036e4f7)** — Aptura AI · Global (Remote) · 2026-12-01 · remote  
+  score 7 · resume: *Data*
+- **[Procurement & Payables AI Research Contributor](https://jobs.ashbyhq.com/aptura/ba8ee6d3-4d8d-4128-b39c-040f3d0879e4)** — Aptura AI · Global (Remote) · 2026-12-01 · remote  
+  score 7 · resume: *Data*
+- **[Public Sector Finance & Procurement AI Research Contributor](https://jobs.ashbyhq.com/aptura/d829f1e8-830e-45e7-8624-93ddcf7e635a)** — Aptura AI · Global (Remote) · 2026-12-01 · remote  
+  score 7 · resume: *Data*
+- **[IT SYSTEMS ADMINISTRATOR - ANSA McAL Limited](https://www.caribbeanjobs.com/IT-SYSTEMS-ADMINISTRATOR-ANSA-McAL-Job-242456.aspx)** — (various) · ANSA McAL Group of Companies  
+  score 6 · resume: *Automation / IT*
+- **[IT & Multimedia Technician](https://careers.ansamcal.com/job/Port-of-Spain-IT-&-Multimedia-Technician-Port/1454767200/)** — ANSA McAL Group · Port Of Spain, TT  
+  score 5 · resume: *Automation / IT*
 
 <details><summary>⚠️ Sources that failed today</summary>
 
-- TTSEC: ConnectionError: HTTPSConnectionPool(host='www.ttsec.org.tt', port=443): Max retries exceeded with url: /about-us/careers/vacancies/ (Caused by ReadTi
+- Google Jobs (Trinidad): RuntimeError: SERPAPI_KEY not set - add it as a repo secret (test pushes skip this on purpose)
 
 </details>
 
