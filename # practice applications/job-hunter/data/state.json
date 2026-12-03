@@ -82,7 +82,7 @@
   "company": "(Digipreneur)",
   "first_seen": "2026-11-29",
   "id": "02aaa1c831a3",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Alpaca Americas Via Alpaca \u00b7 Nov 23",
   "posted": "",
   "reasons": [
@@ -100,7 +100,7 @@
   "company": "Truelogic",
   "first_seen": "2026-11-29",
   "id": "05207044b842",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Bogota (Remote)",
   "posted": "2026-10-27",
   "reasons": [
@@ -118,7 +118,7 @@
   "company": "Miratech",
   "first_seen": "2026-11-29",
   "id": "052d9f28e638",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Bucharest, Bucharest, Romania (Remote)",
   "posted": "2026-11-25",
   "reasons": [
@@ -172,7 +172,7 @@
   "company": "(Digipreneur)",
   "first_seen": "2026-12-02",
   "id": "060c60f23bf9",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Nooks Timezone-limited Full Time Hours / timezone: Employer timezone: Pacific Time Zone Vi",
   "posted": "",
   "reasons": [
@@ -190,7 +190,7 @@
   "company": "(Digipreneur)",
   "first_seen": "2026-12-01",
   "id": "0617e13f2eab",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Jobsity Latin America Via Jobsity \u00b7 Nov 30",
   "posted": "",
   "reasons": [
@@ -202,7 +202,7 @@
   "source": "Digipreneur - Software & IT (remote)",
   "title": "AI Security Engineer",
   "track": "data",
-  "url": "https://digipreneur.network/jobs/field/software-and-it/?dj_id=121836"
+  "url": "https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=121836"
  },
  "06582d5e6147": {
   "company": "(Digipreneur)",
@@ -259,6 +259,24 @@
   "track": "data",
   "url": "https://apply.workable.com/j/FC29BAA526"
  },
+ "06fddbd98f87": {
+  "company": "Gramian Consulting Group",
+  "first_seen": "2026-12-03",
+  "id": "06fddbd98f87",
+  "last_seen": "2026-12-03",
+  "location": "France (Remote)",
+  "posted": "2026-12-03",
+  "reasons": [
+   "title: AI",
+   "remote"
+  ],
+  "remote": true,
+  "score": 7,
+  "source": "Gramian Consulting Group",
+  "title": "Medical Oncologist - AI Clinical Reviewer",
+  "track": "data",
+  "url": "https://apply.workable.com/j/A244E271D4"
+ },
  "09062dc4d21f": {
   "company": "(Digipreneur)",
   "first_seen": "2026-11-30",
@@ -281,7 +299,7 @@
   "company": "Gramian Consulting Group",
   "first_seen": "2026-11-29",
   "id": "0956bf13eb4a",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Czechia (Remote)",
   "posted": "2026-11-18",
   "reasons": [
@@ -299,7 +317,7 @@
   "company": "Aptura AI",
   "first_seen": "2026-12-01",
   "id": "09cbd37fe90a",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Global (Remote)",
   "posted": "2026-12-01",
   "reasons": [
@@ -376,7 +394,7 @@
   "company": "Gramian Consulting Group",
   "first_seen": "2026-11-29",
   "id": "0dbb12ca20c7",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Portugal (Remote)",
   "posted": "2026-11-18",
   "reasons": [
@@ -394,7 +412,7 @@
   "company": "Truelogic",
   "first_seen": "2026-11-29",
   "id": "0dd4f5d14d6f",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Bogota (Remote)",
   "posted": "2026-10-01",
   "reasons": [
@@ -431,7 +449,7 @@
   "company": "Aptura AI",
   "first_seen": "2026-11-29",
   "id": "0f21d1f05182",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Global (Remote)",
   "posted": "2026-10-19",
   "reasons": [
@@ -449,7 +467,7 @@
   "company": "Aptura AI",
   "first_seen": "2026-12-01",
   "id": "0f3b73ef122e",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Global (Remote)",
   "posted": "2026-12-01",
   "reasons": [
@@ -467,7 +485,7 @@
   "company": "20four7VA",
   "first_seen": "2026-11-30",
   "id": "105c65ac281b",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Worldwide (Remote)",
   "posted": "2026-11-30",
   "reasons": [
@@ -481,11 +499,29 @@
   "track": "software",
   "url": "https://20four7va.breezy.hr/p/4c7048e8053d-i-cpt-0001-php-developer-wordpress"
  },
+ "10e0302ad6af": {
+  "company": "(Digipreneur)",
+  "first_seen": "2026-12-03",
+  "id": "10e0302ad6af",
+  "last_seen": "2026-12-03",
+  "location": "GoFasti Worldwide Full Time Pay listed Via GoFasti \u00b7 Dec 3",
+  "posted": "",
+  "reasons": [
+   "title: Java Developer",
+   "remote"
+  ],
+  "remote": true,
+  "score": 10,
+  "source": "Digipreneur - Software & IT (remote)",
+  "title": "1214 - AWS Java Developer",
+  "track": "software",
+  "url": "https://digipreneur.network/jobs/field/software-and-it/?dj_id=127460"
+ },
  "1175275a2f7f": {
   "company": "(UN agencies)",
   "first_seen": "2026-11-28",
   "id": "1175275a2f7f",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "FAO - Food and Agriculture Organization of the United Nations Port of Spain ( Trinidad & T",
   "posted": "",
   "reasons": [
@@ -497,6 +533,24 @@
   "title": "IT and Operations Support",
   "track": "automation",
   "url": "https://untalent.org/jobs/it-and-operations-support-1"
+ },
+ "11c55666af82": {
+  "company": "Gramian Consulting Group",
+  "first_seen": "2026-12-03",
+  "id": "11c55666af82",
+  "last_seen": "2026-12-03",
+  "location": "France (Remote)",
+  "posted": "2026-12-03",
+  "reasons": [
+   "title: Software Engineer",
+   "remote"
+  ],
+  "remote": true,
+  "score": 9,
+  "source": "Gramian Consulting Group",
+  "title": "Software Engineer - Technical Document Reviewer",
+  "track": "software",
+  "url": "https://apply.workable.com/j/14EDB3B41E"
  },
  "127f0286f62b": {
   "company": "(UN agencies)",
@@ -520,7 +574,7 @@
   "company": "(Digipreneur)",
   "first_seen": "2026-12-02",
   "id": "12a100bb1bdc",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Miratech Location unverified Full Time Via Miratech \u00b7 Dec 1",
   "posted": "",
   "reasons": [
@@ -534,6 +588,23 @@
   "title": "Junior Data Engineer (Azure Databricks)",
   "track": "data",
   "url": "https://digipreneur.network/jobs/field/software-and-it/?dj_id=124226"
+ },
+ "13999f3193d0": {
+  "company": "ANSA McAL Group",
+  "first_seen": "2026-12-03",
+  "id": "13999f3193d0",
+  "last_seen": "2026-12-03",
+  "location": "Newtown, TT",
+  "posted": "",
+  "reasons": [
+   "title: Systems Administrator"
+  ],
+  "remote": false,
+  "score": 6,
+  "source": "ANSA McAL",
+  "title": "IT Systems Administrator",
+  "track": "automation",
+  "url": "https://careers.ansamcal.com/job/Chandernagore-Settlement-IT-Systems-Administrator-Newt/1415901900/"
  },
  "13b48178b365": {
   "company": "Gramian Consulting Group",
@@ -594,7 +665,7 @@
   "company": "SupportYourApp",
   "first_seen": "2026-11-29",
   "id": "14ffb1c77653",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Cluj-Napoca, Romania (Remote)",
   "posted": "2026-11-24",
   "reasons": [
@@ -612,7 +683,7 @@
   "company": "(various)",
   "first_seen": "2026-11-27",
   "id": "1568b462f303",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Voice Outsourcing Ltd (Trinidad & Tobago)",
   "posted": "",
   "reasons": [
@@ -649,7 +720,7 @@
   "company": "Aptura AI",
   "first_seen": "2026-11-29",
   "id": "173d25806a25",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Global (Remote)",
   "posted": "2026-10-19",
   "reasons": [
@@ -667,7 +738,7 @@
   "company": "Wing Assistant",
   "first_seen": "2026-11-29",
   "id": "17488b59adb8",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Bengaluru (Remote)",
   "posted": "2026-02-23",
   "reasons": [
@@ -703,7 +774,7 @@
   "company": "(Digipreneur)",
   "first_seen": "2026-11-29",
   "id": "1843c2ab8aa6",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Miratech Worldwide Full Time Via Miratech \u00b7 Nov 26",
   "posted": "",
   "reasons": [
@@ -740,7 +811,7 @@
   "company": "Aptura AI",
   "first_seen": "2026-11-29",
   "id": "1a29429482d1",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Global (Remote)",
   "posted": "2026-10-19",
   "reasons": [
@@ -758,7 +829,7 @@
   "company": "Gramian Consulting Group",
   "first_seen": "2026-11-29",
   "id": "1a3e6249b163",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Georgia (Remote)",
   "posted": "2026-11-23",
   "reasons": [
@@ -890,7 +961,7 @@
   "company": "Aptura AI",
   "first_seen": "2026-11-29",
   "id": "20c03553ef3b",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Global (Remote)",
   "posted": "2026-10-19",
   "reasons": [
@@ -962,7 +1033,7 @@
   "company": "Miratech",
   "first_seen": "2026-11-29",
   "id": "248565250289",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Bucharest, Bucharest, Romania (Remote)",
   "posted": "2026-11-24",
   "reasons": [
@@ -1017,7 +1088,7 @@
   "company": "Aptura AI",
   "first_seen": "2026-12-01",
   "id": "286a038436eb",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Global (Remote)",
   "posted": "2026-12-01",
   "reasons": [
@@ -1053,7 +1124,7 @@
   "company": "Aptura AI",
   "first_seen": "2026-11-29",
   "id": "2b13d712516a",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Global (Remote)",
   "posted": "2026-10-19",
   "reasons": [
@@ -1066,6 +1137,24 @@
   "title": "Supply Chain AI Research Contributor",
   "track": "data",
   "url": "https://jobs.ashbyhq.com/aptura/5e296c09-27d9-46d6-afb1-79886c624d65"
+ },
+ "2ba89b3d6cee": {
+  "company": "Gramian Consulting Group",
+  "first_seen": "2026-12-03",
+  "id": "2ba89b3d6cee",
+  "last_seen": "2026-12-03",
+  "location": "Argentina (Remote)",
+  "posted": "2026-12-03",
+  "reasons": [
+   "title: Software Engineer",
+   "remote"
+  ],
+  "remote": true,
+  "score": 9,
+  "source": "Gramian Consulting Group",
+  "title": "Software Engineer - Technical Document Reviewer",
+  "track": "software",
+  "url": "https://apply.workable.com/j/853FDE71AC"
  },
  "2bfa2c098c88": {
   "company": "Truelogic",
@@ -1109,7 +1198,7 @@
   "company": "(Digipreneur)",
   "first_seen": "2026-11-29",
   "id": "2ed2e338e966",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Supabase Worldwide Full Time Via Careers | Supabase \u00b7 Nov 25",
   "posted": "",
   "reasons": [
@@ -1147,7 +1236,7 @@
   "company": "20four7VA",
   "first_seen": "2026-11-29",
   "id": "304ba1338efb",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Worldwide (Remote)",
   "posted": "2026-11-24",
   "reasons": [
@@ -1203,7 +1292,7 @@
   "company": "Aptura AI",
   "first_seen": "2026-11-29",
   "id": "322f80c90457",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Global (Remote)",
   "posted": "2026-10-19",
   "reasons": [
@@ -1221,7 +1310,7 @@
   "company": "SupportYourApp",
   "first_seen": "2026-11-29",
   "id": "34bcbd294013",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Armenia (Remote)",
   "posted": "2026-11-17",
   "reasons": [
@@ -1295,7 +1384,7 @@
   "company": "Wing Assistant",
   "first_seen": "2026-11-29",
   "id": "3608c55f180c",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Belgrade (Remote)",
   "posted": "2025-12-07",
   "reasons": [
@@ -1333,7 +1422,7 @@
   "company": "Gramian Consulting Group",
   "first_seen": "2026-11-29",
   "id": "3801c65d3bb4",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Pakistan (Remote)",
   "posted": "2026-11-18",
   "reasons": [
@@ -1388,7 +1477,7 @@
   "company": "SupportYourApp",
   "first_seen": "2026-11-29",
   "id": "3b019dbad3c9",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Tiran\u00eb, Albania (Remote)",
   "posted": "2026-11-17",
   "reasons": [
@@ -1424,7 +1513,7 @@
   "company": "(Digipreneur)",
   "first_seen": "2026-11-29",
   "id": "3c7f3861c431",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Miratech Worldwide Full Time Via Miratech \u00b7 Nov 24",
   "posted": "",
   "reasons": [
@@ -1442,7 +1531,7 @@
   "company": "Aptura AI",
   "first_seen": "2026-11-29",
   "id": "3d5b26301f5e",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Global (Remote)",
   "posted": "2026-10-19",
   "reasons": [
@@ -1478,7 +1567,7 @@
   "company": "SupportYourApp",
   "first_seen": "2026-11-30",
   "id": "3ef276bc339c",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Colombo, Sri Lanka (Remote)",
   "posted": "2026-11-30",
   "reasons": [
@@ -1514,7 +1603,7 @@
   "company": "(Digipreneur)",
   "first_seen": "2026-11-29",
   "id": "423d9e084da5",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Miratech Worldwide Full Time Via Miratech \u00b7 Nov 26",
   "posted": "",
   "reasons": [
@@ -1532,7 +1621,7 @@
   "company": "Aptura AI",
   "first_seen": "2026-12-01",
   "id": "42fc343f0e5f",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Global (Remote)",
   "posted": "2026-12-01",
   "reasons": [
@@ -1550,7 +1639,7 @@
   "company": "Aptura AI",
   "first_seen": "2026-11-29",
   "id": "4363b8276b88",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Asia (Remote)",
   "posted": "2026-08-14",
   "reasons": [
@@ -1563,6 +1652,24 @@
   "title": "Physician - Clinical AI Expert (Remote)",
   "track": "data",
   "url": "https://jobs.ashbyhq.com/aptura/8abe1637-f88f-41fe-ad7f-eea38683e5be"
+ },
+ "44016ec8f611": {
+  "company": "Gramian Consulting Group",
+  "first_seen": "2026-12-03",
+  "id": "44016ec8f611",
+  "last_seen": "2026-12-03",
+  "location": "Italy (Remote)",
+  "posted": "2026-12-03",
+  "reasons": [
+   "title: AI",
+   "remote"
+  ],
+  "remote": true,
+  "score": 7,
+  "source": "Gramian Consulting Group",
+  "title": "Internal Medicine Physician - AI Clinical Evaluator",
+  "track": "data",
+  "url": "https://apply.workable.com/j/B4CF808A90"
  },
  "44a43dd7b9d4": {
   "company": "Wing Assistant",
@@ -1586,7 +1693,7 @@
   "company": "Wing Assistant",
   "first_seen": "2026-11-29",
   "id": "4546b478f007",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Pakistan (Remote)",
   "posted": "2026-07-23",
   "reasons": [
@@ -1600,11 +1707,29 @@
   "track": "software",
   "url": "https://jobs.lever.co/getwingapp/b2448638-9daf-4174-a2f1-31b965b6623e"
  },
+ "45b048505727": {
+  "company": "Gramian Consulting Group",
+  "first_seen": "2026-12-03",
+  "id": "45b048505727",
+  "last_seen": "2026-12-03",
+  "location": "Pakistan (Remote)",
+  "posted": "2026-12-03",
+  "reasons": [
+   "title: Software Engineer",
+   "remote"
+  ],
+  "remote": true,
+  "score": 9,
+  "source": "Gramian Consulting Group",
+  "title": "Software Engineer - Technical Document Reviewer",
+  "track": "software",
+  "url": "https://apply.workable.com/j/66A98D581A"
+ },
  "461cd4dda412": {
   "company": "(Digipreneur)",
   "first_seen": "2026-11-29",
   "id": "461cd4dda412",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "GoFasti Worldwide Full Time Pay listed Via GoFasti \u00b7 Nov 24",
   "posted": "",
   "reasons": [
@@ -1660,7 +1785,7 @@
   "company": "(Digipreneur)",
   "first_seen": "2026-11-29",
   "id": "46d20b713fb2",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "INFOMEDIJI d.o.o. Worldwide Contract Hours / timezone: Flexible working hours to accommoda",
   "posted": "",
   "reasons": [
@@ -1678,7 +1803,7 @@
   "company": "SupportYourApp",
   "first_seen": "2026-11-29",
   "id": "47f234deb04d",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Slovakia (Remote)",
   "posted": "2026-11-24",
   "reasons": [
@@ -1716,7 +1841,7 @@
   "company": "SupportYourApp",
   "first_seen": "2026-11-29",
   "id": "49da102db30f",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Morocco (Remote)",
   "posted": "2026-11-17",
   "reasons": [
@@ -1791,7 +1916,7 @@
   "company": "Wing Assistant",
   "first_seen": "2026-11-29",
   "id": "50af19400a3b",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Metro Manila (Remote)",
   "posted": "2026-09-17",
   "reasons": [
@@ -1809,7 +1934,7 @@
   "company": "Gramian Consulting Group",
   "first_seen": "2026-11-29",
   "id": "50bfc79db75f",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Nigeria (Remote)",
   "posted": "2026-11-18",
   "reasons": [
@@ -1866,7 +1991,7 @@
   "company": "WorkMotion",
   "first_seen": "2026-11-29",
   "id": "51a700bb60bf",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Egypt (Remote)",
   "posted": "2026-11-19",
   "reasons": [
@@ -1978,7 +2103,7 @@
   "company": "Digicel",
   "first_seen": "2026-11-30",
   "id": "5554bba6bb60",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Port of Spain, TT",
   "posted": "",
   "reasons": [
@@ -1995,7 +2120,7 @@
   "company": "(various)",
   "first_seen": "2026-11-27",
   "id": "55da9b8578c6",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "United Nations Development Programme \u2013 United Nations",
   "posted": "",
   "reasons": [
@@ -2012,7 +2137,7 @@
   "company": "Aptura AI",
   "first_seen": "2026-11-29",
   "id": "560320344329",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Global (Remote)",
   "posted": "2026-10-19",
   "reasons": [
@@ -2068,7 +2193,7 @@
   "company": "Wing Assistant",
   "first_seen": "2026-11-29",
   "id": "597809183c79",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Zagreb (Remote)",
   "posted": "2025-12-07",
   "reasons": [
@@ -2087,7 +2212,7 @@
   "company": "(UN agencies)",
   "first_seen": "2026-11-28",
   "id": "5a2cfc86bcdf",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "UNCTAD - United Nations Conference on Trade and Development Port of Spain ( Trinidad & Tob",
   "posted": "",
   "reasons": [
@@ -2104,7 +2229,7 @@
   "company": "(Digipreneur)",
   "first_seen": "2026-12-01",
   "id": "5c94620bdb12",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Miratech Worldwide Full Time Via Miratech \u00b7 Nov 26",
   "posted": "",
   "reasons": [
@@ -2122,7 +2247,7 @@
   "company": "Miratech",
   "first_seen": "2026-11-29",
   "id": "5d3b31ce8186",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Lviv, , Ukraine (Remote)",
   "posted": "2026-10-29",
   "reasons": [
@@ -2140,7 +2265,7 @@
   "company": "Truelogic",
   "first_seen": "2026-11-29",
   "id": "5f81d60647a1",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "LatAm (Remote)",
   "posted": "2025-01-15",
   "reasons": [
@@ -2178,7 +2303,7 @@
   "company": "Miratech",
   "first_seen": "2026-11-29",
   "id": "5ff4973d7b34",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Kyiv, , Ukraine (Remote)",
   "posted": "2026-10-29",
   "reasons": [
@@ -2214,7 +2339,7 @@
   "company": "Gramian Consulting Group",
   "first_seen": "2026-11-29",
   "id": "625be16d6efc",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Romania (Remote)",
   "posted": "2026-11-28",
   "reasons": [
@@ -2345,7 +2470,7 @@
   "company": "(various)",
   "first_seen": "2026-12-01",
   "id": "68396ca602aa",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "ANSA McAL Group of Companies",
   "posted": "",
   "reasons": [
@@ -2376,6 +2501,24 @@
   "title": "Senior Business Analyst (Insurance AI Transformation)",
   "track": "data",
   "url": "https://apply.workable.com/j/094DBF553A"
+ },
+ "69f73d07fc2e": {
+  "company": "(Digipreneur)",
+  "first_seen": "2026-12-03",
+  "id": "69f73d07fc2e",
+  "last_seen": "2026-12-03",
+  "location": "Jibble Group Timezone-limited Hours / timezone: Located within UTC Via Jibble Group \u00b7 Dec ",
+  "posted": "",
+  "reasons": [
+   "title: Site Reliability",
+   "remote"
+  ],
+  "remote": true,
+  "score": 8,
+  "source": "Digipreneur - Software & IT (remote)",
+  "title": "Site Reliability Engineer (DevOps)",
+  "track": "automation",
+  "url": "https://digipreneur.network/jobs/field/software-and-it/?dj_id=127583"
  },
  "6a83cc99ebb9": {
   "company": "Gramian Consulting Group",
@@ -2456,7 +2599,7 @@
   "company": "Truelogic",
   "first_seen": "2026-11-29",
   "id": "6f17fe74cfd3",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "LatAm (Remote)",
   "posted": "2026-10-01",
   "reasons": [
@@ -2475,7 +2618,7 @@
   "company": "Somnio Software",
   "first_seen": "2026-11-29",
   "id": "6ff76ac4fb7b",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Remote job",
   "posted": "2026-10-30",
   "reasons": [
@@ -2493,7 +2636,7 @@
   "company": "Aleph",
   "first_seen": "2026-11-29",
   "id": "710effd375b7",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Americas (Remote)",
   "posted": "2026-09-05",
   "reasons": [
@@ -2531,7 +2674,7 @@
   "company": "Gramian Consulting Group",
   "first_seen": "2026-11-29",
   "id": "725b8cac6e79",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Morocco (Remote)",
   "posted": "2026-11-18",
   "reasons": [
@@ -2549,7 +2692,7 @@
   "company": "Aptura AI",
   "first_seen": "2026-11-29",
   "id": "769b59adabec",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Global (Remote)",
   "posted": "2026-10-19",
   "reasons": [
@@ -2585,7 +2728,7 @@
   "company": "SupportYourApp",
   "first_seen": "2026-11-29",
   "id": "78c4de7004b6",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Ukraine (Remote)",
   "posted": "2026-06-10",
   "reasons": [
@@ -2618,11 +2761,29 @@
   "track": "software",
   "url": "https://jobs.ashbyhq.com/truelogic/465c35dc-1296-4d20-b26e-94b5f2fbc8fc"
  },
+ "7954a435eae3": {
+  "company": "Gramian Consulting Group",
+  "first_seen": "2026-12-03",
+  "id": "7954a435eae3",
+  "last_seen": "2026-12-03",
+  "location": "France (Remote)",
+  "posted": "2026-12-03",
+  "reasons": [
+   "title: AI",
+   "remote"
+  ],
+  "remote": true,
+  "score": 7,
+  "source": "Gramian Consulting Group",
+  "title": "Internal Medicine Physician - AI Clinical Evaluator",
+  "track": "data",
+  "url": "https://apply.workable.com/j/9114789D8D"
+ },
  "7aa528e1e858": {
   "company": "Gramian Consulting Group",
   "first_seen": "2026-11-29",
   "id": "7aa528e1e858",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Pakistan (Remote)",
   "posted": "2026-11-18",
   "reasons": [
@@ -2658,7 +2819,7 @@
   "company": "Gramian Consulting Group",
   "first_seen": "2026-11-29",
   "id": "7e2e98306f8d",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "New Zealand (Remote)",
   "posted": "2026-11-18",
   "reasons": [
@@ -2671,6 +2832,24 @@
   "title": "Software Engineers & Code Owners - AI Code Licensing Program",
   "track": "software",
   "url": "https://apply.workable.com/j/9A7CCE7868"
+ },
+ "7e4a079958f3": {
+  "company": "Gramian Consulting Group",
+  "first_seen": "2026-12-03",
+  "id": "7e4a079958f3",
+  "last_seen": "2026-12-03",
+  "location": "Italy (Remote)",
+  "posted": "2026-12-03",
+  "reasons": [
+   "title: AI",
+   "remote"
+  ],
+  "remote": true,
+  "score": 7,
+  "source": "Gramian Consulting Group",
+  "title": "Physician Clinical AI Evaluator",
+  "track": "data",
+  "url": "https://apply.workable.com/j/D74D90A60C"
  },
  "7f3ea107298d": {
   "company": "Truelogic",
@@ -2715,7 +2894,7 @@
   "company": "(Digipreneur)",
   "first_seen": "2026-12-02",
   "id": "8026c0ac91bb",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Miratech Location unverified Full Time Via Miratech \u00b7 Dec 1",
   "posted": "",
   "reasons": [
@@ -2733,7 +2912,7 @@
   "company": "(Digipreneur)",
   "first_seen": "2026-11-29",
   "id": "80ba05842f3c",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Jobsity Latin America Via Jobsity \u00b7 Nov 24",
   "posted": "",
   "reasons": [
@@ -2770,7 +2949,7 @@
   "company": "Truelogic",
   "first_seen": "2026-11-29",
   "id": "81ff55138abe",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Santo Domingo (Remote)",
   "posted": "2026-10-01",
   "reasons": [
@@ -2789,7 +2968,7 @@
   "company": "SupportYourApp",
   "first_seen": "2026-11-29",
   "id": "833059166762",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Budapest, Hungary (Remote)",
   "posted": "2026-11-24",
   "reasons": [
@@ -2826,7 +3005,7 @@
   "company": "ANSA McAL Group",
   "first_seen": "2026-12-01",
   "id": "84babea91404",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Port Of Spain, TT",
   "posted": "",
   "reasons": [
@@ -2843,7 +3022,7 @@
   "company": "Gramian Consulting Group",
   "first_seen": "2026-11-29",
   "id": "861cbaeff13a",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Argentina (Remote)",
   "posted": "2026-11-18",
   "reasons": [
@@ -2899,7 +3078,7 @@
   "company": "Gramian Consulting Group",
   "first_seen": "2026-11-29",
   "id": "8bc7eaf20a06",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Bangladesh (Remote)",
   "posted": "2026-11-18",
   "reasons": [
@@ -2935,7 +3114,7 @@
   "company": "Aptura AI",
   "first_seen": "2026-11-29",
   "id": "8c24dc12a6b7",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Global (Remote)",
   "posted": "2026-10-19",
   "reasons": [
@@ -2971,7 +3150,7 @@
   "company": "Truelogic",
   "first_seen": "2026-11-29",
   "id": "8ca07910e6a7",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Peru (Remote)",
   "posted": "2026-10-27",
   "reasons": [
@@ -3067,7 +3246,7 @@
   "company": "Gramian Consulting Group",
   "first_seen": "2026-11-29",
   "id": "8f61a1e58444",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Indonesia (Remote)",
   "posted": "2026-11-18",
   "reasons": [
@@ -3104,7 +3283,7 @@
   "company": "Gramian Consulting Group",
   "first_seen": "2026-11-29",
   "id": "912cd5f7748c",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "United Arab Emirates (Remote)",
   "posted": "2026-11-18",
   "reasons": [
@@ -3232,11 +3411,30 @@
   "track": "data",
   "url": "https://jobs.lever.co/getwingapp/85347724-1480-463d-8391-0f91d39fc1fe"
  },
+ "974453fa9d7e": {
+  "company": "RevenueCat",
+  "first_seen": "2026-12-03",
+  "id": "974453fa9d7e",
+  "last_seen": "2026-12-03",
+  "location": "EMEA, Americas (EST only), APAC (Remote)",
+  "posted": "2026-12-02",
+  "reasons": [
+   "title: Site Reliability",
+   "+2 skills",
+   "remote"
+  ],
+  "remote": true,
+  "score": 10,
+  "source": "RevenueCat",
+  "title": "Site Reliability Engineer - SWE",
+  "track": "automation",
+  "url": "https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6"
+ },
  "97b889b0cb14": {
   "company": "Truelogic",
   "first_seen": "2026-11-29",
   "id": "97b889b0cb14",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Panama (Remote)",
   "posted": "2026-10-27",
   "reasons": [
@@ -3273,7 +3471,7 @@
   "company": "Aleph",
   "first_seen": "2026-11-29",
   "id": "99d50fa99718",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Americas (Remote)",
   "posted": "2025-07-16",
   "reasons": [
@@ -3292,7 +3490,7 @@
   "company": "Decentralized Masters",
   "first_seen": "2026-11-29",
   "id": "9a2ed3296843",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Buenos Aires, Argentina (Remote)",
   "posted": "2026-11-16",
   "reasons": [
@@ -3305,6 +3503,24 @@
   "title": "CRM Coordinator",
   "track": "automation",
   "url": "https://apply.workable.com/j/EBFB85D66B"
+ },
+ "9b070fbbcc32": {
+  "company": "Gramian Consulting Group",
+  "first_seen": "2026-12-03",
+  "id": "9b070fbbcc32",
+  "last_seen": "2026-12-03",
+  "location": "Argentina (Remote)",
+  "posted": "2026-12-03",
+  "reasons": [
+   "title: AI",
+   "remote"
+  ],
+  "remote": true,
+  "score": 7,
+  "source": "Gramian Consulting Group",
+  "title": "OB/GYN Physician - Clinical AI Reviewer",
+  "track": "data",
+  "url": "https://apply.workable.com/j/7B2888D00A"
  },
  "9b2cf26cc381": {
   "company": "(Digipreneur)",
@@ -3347,7 +3563,7 @@
   "company": "Truelogic",
   "first_seen": "2026-11-29",
   "id": "9b587ad211e8",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "LatAm (Remote)",
   "posted": "2026-10-26",
   "reasons": [
@@ -3366,7 +3582,7 @@
   "company": "Truelogic",
   "first_seen": "2026-11-29",
   "id": "9bb1cbedae11",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Panama, Peru (Remote)",
   "posted": "2026-10-27",
   "reasons": [
@@ -3438,7 +3654,7 @@
   "company": "Guardian Group",
   "first_seen": "2026-11-27",
   "id": "a2f2702e0f63",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Trinidad and Tobago",
   "posted": "2026-08-25",
   "reasons": [
@@ -3473,7 +3689,7 @@
   "company": "Gramian Consulting Group",
   "first_seen": "2026-11-30",
   "id": "a48aefaf6685",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "France (Remote)",
   "posted": "2026-11-30",
   "reasons": [
@@ -3510,7 +3726,7 @@
   "company": "Aptura AI",
   "first_seen": "2026-11-29",
   "id": "a509c1e8d39c",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Global (Remote)",
   "posted": "2026-10-19",
   "reasons": [
@@ -3547,7 +3763,7 @@
   "company": "(various)",
   "first_seen": "2026-11-27",
   "id": "a672cd33fcf3",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "United Nations Development Programme \u2013 United Nations",
   "posted": "",
   "reasons": [
@@ -3564,7 +3780,7 @@
   "company": "Aptura AI",
   "first_seen": "2026-11-29",
   "id": "a681938fe2cd",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Global (Remote)",
   "posted": "2026-11-27",
   "reasons": [
@@ -3619,7 +3835,7 @@
   "company": "Aptura AI",
   "first_seen": "2026-11-29",
   "id": "a8662d9a8eba",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Global (Remote)",
   "posted": "2026-10-19",
   "reasons": [
@@ -3637,7 +3853,7 @@
   "company": "Truelogic",
   "first_seen": "2026-11-29",
   "id": "a876119e51ab",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "S\u00e3o Paulo (Remote)",
   "posted": "2026-10-01",
   "reasons": [
@@ -3656,7 +3872,7 @@
   "company": "Truelogic",
   "first_seen": "2026-11-29",
   "id": "aa72fc6f55bf",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "LatAm (Remote)",
   "posted": "2026-11-20",
   "reasons": [
@@ -3676,7 +3892,7 @@
   "company": "Truelogic",
   "first_seen": "2026-11-29",
   "id": "aaa8404b44ad",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "LatAm (Remote)",
   "posted": "2025-01-15",
   "reasons": [
@@ -3695,7 +3911,7 @@
   "company": "(various)",
   "first_seen": "2026-11-27",
   "id": "ab414b2c1a49",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "United Nations Development Programme \u2013 United Nations",
   "posted": "",
   "reasons": [
@@ -3731,7 +3947,7 @@
   "company": "Gramian Consulting Group",
   "first_seen": "2026-11-29",
   "id": "acd26a791250",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Switzerland (Remote)",
   "posted": "2026-11-18",
   "reasons": [
@@ -3749,7 +3965,7 @@
   "company": "Truelogic",
   "first_seen": "2026-11-29",
   "id": "ae646152290f",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "LatAm (Remote)",
   "posted": "2026-11-24",
   "reasons": [
@@ -3805,7 +4021,7 @@
   "company": "Gramian Consulting Group",
   "first_seen": "2026-11-29",
   "id": "b0f605ca38ed",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Ukraine (Remote)",
   "posted": "2026-11-18",
   "reasons": [
@@ -3842,7 +4058,7 @@
   "company": "Aptura AI",
   "first_seen": "2026-11-29",
   "id": "b2a9439bc333",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Global (Remote)",
   "posted": "2026-10-19",
   "reasons": [
@@ -3880,7 +4096,7 @@
   "company": "Gramian Consulting Group",
   "first_seen": "2026-11-29",
   "id": "b50d5bb4d385",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "France (Remote)",
   "posted": "2026-11-18",
   "reasons": [
@@ -3898,7 +4114,7 @@
   "company": "(Digipreneur)",
   "first_seen": "2026-12-02",
   "id": "b57904041f2e",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Supabase Worldwide Full Time Via Careers | Supabase \u00b7 Dec 1",
   "posted": "",
   "reasons": [
@@ -3912,11 +4128,29 @@
   "track": "software",
   "url": "https://digipreneur.network/jobs/field/software-and-it/?dj_id=124459"
  },
+ "b585555efc4e": {
+  "company": "Gramian Consulting Group",
+  "first_seen": "2026-12-03",
+  "id": "b585555efc4e",
+  "last_seen": "2026-12-03",
+  "location": "Italy (Remote)",
+  "posted": "2026-12-03",
+  "reasons": [
+   "title: AI",
+   "remote"
+  ],
+  "remote": true,
+  "score": 7,
+  "source": "Gramian Consulting Group",
+  "title": "Medical Oncologist - AI Clinical Reviewer",
+  "track": "data",
+  "url": "https://apply.workable.com/j/3FDCA162AC"
+ },
  "b59953d6d128": {
   "company": "Aptura AI",
   "first_seen": "2026-12-01",
   "id": "b59953d6d128",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Global (Remote)",
   "posted": "2026-12-01",
   "reasons": [
@@ -3934,7 +4168,7 @@
   "company": "Truelogic",
   "first_seen": "2026-11-29",
   "id": "b5f7b42397e6",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "LatAm (Remote)",
   "posted": "2026-10-27",
   "reasons": [
@@ -4027,7 +4261,7 @@
   "company": "Wing Assistant",
   "first_seen": "2026-11-29",
   "id": "b904ab5555ee",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Belgrade (Remote)",
   "posted": "2025-12-07",
   "reasons": [
@@ -4066,7 +4300,7 @@
   "company": "SupportYourApp",
   "first_seen": "2026-11-29",
   "id": "bae84d63c2a5",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Ukraine (Remote)",
   "posted": "2026-07-17",
   "reasons": [
@@ -4084,7 +4318,7 @@
   "company": "Wing Assistant",
   "first_seen": "2026-11-29",
   "id": "bca3d1001c04",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Buenos Aires (Remote)",
   "posted": "2025-12-07",
   "reasons": [
@@ -4123,7 +4357,7 @@
   "company": "Aptura AI",
   "first_seen": "2026-11-29",
   "id": "bf79797eaa06",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Global (Remote)",
   "posted": "2026-11-15",
   "reasons": [
@@ -4141,7 +4375,7 @@
   "company": "Gramian Consulting Group",
   "first_seen": "2026-11-29",
   "id": "c00577981c38",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Czechia (Remote)",
   "posted": "2026-10-30",
   "reasons": [
@@ -4178,7 +4412,7 @@
   "company": "20four7VA",
   "first_seen": "2026-11-29",
   "id": "c0839d1555e7",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Worldwide (Remote)",
   "posted": "2026-11-10",
   "reasons": [
@@ -4292,7 +4526,7 @@
   "company": "Truelogic",
   "first_seen": "2026-11-29",
   "id": "c6c72b8723aa",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "S\u00e3o Paulo (Remote)",
   "posted": "2026-10-27",
   "reasons": [
@@ -4310,7 +4544,7 @@
   "company": "(UN agencies)",
   "first_seen": "2026-11-28",
   "id": "c6db9c8615e2",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "UNCTAD - United Nations Conference on Trade and Development Port of Spain ( Trinidad & Tob",
   "posted": "",
   "reasons": [
@@ -4323,11 +4557,29 @@
   "track": "automation",
   "url": "https://untalent.org/jobs/information-systems-assistant-306"
  },
+ "c7892a963cc2": {
+  "company": "Gramian Consulting Group",
+  "first_seen": "2026-12-03",
+  "id": "c7892a963cc2",
+  "last_seen": "2026-12-03",
+  "location": "France (Remote)",
+  "posted": "2026-12-03",
+  "reasons": [
+   "title: AI",
+   "remote"
+  ],
+  "remote": true,
+  "score": 7,
+  "source": "Gramian Consulting Group",
+  "title": "OB/GYN Physician - Clinical AI Reviewer",
+  "track": "data",
+  "url": "https://apply.workable.com/j/98695844FE"
+ },
  "c80b6f872bfc": {
   "company": "Miratech",
   "first_seen": "2026-11-29",
   "id": "c80b6f872bfc",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Ivano-Frankivsk, , Ukraine (Remote)",
   "posted": "2026-10-29",
   "reasons": [
@@ -4345,7 +4597,7 @@
   "company": "Truelogic",
   "first_seen": "2026-11-29",
   "id": "c8ef8ff02a66",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Santo Domingo (Remote)",
   "posted": "2026-10-27",
   "reasons": [
@@ -4398,7 +4650,7 @@
   "company": "(Digipreneur)",
   "first_seen": "2026-12-01",
   "id": "ca4897cdf410",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Ondo Finance Americas Hours / timezone: The role requires a strong technical foundation, t",
   "posted": "",
   "reasons": [
@@ -4416,7 +4668,7 @@
   "company": "Novakid School",
   "first_seen": "2026-11-29",
   "id": "cc1fe37aabf8",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Remote job",
   "posted": "2026-11-11",
   "reasons": [
@@ -4435,7 +4687,7 @@
   "company": "Novakid School",
   "first_seen": "2026-11-29",
   "id": "ccb8d2771632",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Remote job",
   "posted": "2026-10-22",
   "reasons": [
@@ -4566,7 +4818,7 @@
   "company": "SupportYourApp",
   "first_seen": "2026-11-29",
   "id": "d4e0d9fce9be",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Belgrade, Serbia (Remote)",
   "posted": "2026-11-17",
   "reasons": [
@@ -4584,7 +4836,7 @@
   "company": "20four7VA",
   "first_seen": "2026-11-29",
   "id": "d5b1ee611065",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Worldwide (Remote)",
   "posted": "2026-11-13",
   "reasons": [
@@ -4602,7 +4854,7 @@
   "company": "Aptura AI",
   "first_seen": "2026-12-01",
   "id": "d82364a6aca2",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Global (Remote)",
   "posted": "2026-12-01",
   "reasons": [
@@ -4620,7 +4872,7 @@
   "company": "(Digipreneur)",
   "first_seen": "2026-11-29",
   "id": "d82c5f73f362",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Nortal Latin America Via Nortal \u00b7 Nov 24",
   "posted": "",
   "reasons": [
@@ -4632,7 +4884,7 @@
   "source": "Digipreneur - Software & IT (remote)",
   "title": "(EG0081) AEM Developer / Consultant and Trainer",
   "track": "software",
-  "url": "https://digipreneur.network/jobs/field/software-and-it/?dj_page=3&dj_id=112451"
+  "url": "https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=112451"
  },
  "d8479f28f757": {
   "company": "Gramian Consulting Group",
@@ -4694,7 +4946,7 @@
   "company": "Nortal",
   "first_seen": "2026-11-29",
   "id": "dc5c98bcf4fe",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Latin America - Remote",
   "posted": "2026-11-06",
   "reasons": [
@@ -4751,7 +5003,7 @@
   "company": "20four7VA",
   "first_seen": "2026-11-29",
   "id": "e1e8c3035eff",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Worldwide (Remote)",
   "posted": "2026-10-21",
   "reasons": [
@@ -4789,7 +5041,7 @@
   "company": "Truelogic",
   "first_seen": "2026-11-29",
   "id": "e377ae9372c2",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "LatAm (Remote)",
   "posted": "2025-01-15",
   "reasons": [
@@ -4884,7 +5136,7 @@
   "company": "Aptura AI",
   "first_seen": "2026-11-29",
   "id": "e85cdf9cb449",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Global (Remote)",
   "posted": "2026-10-19",
   "reasons": [
@@ -4922,7 +5174,7 @@
   "company": "Gramian Consulting Group",
   "first_seen": "2026-11-29",
   "id": "eaba4f71ef03",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Peru (Remote)",
   "posted": "2026-11-18",
   "reasons": [
@@ -4940,7 +5192,7 @@
   "company": "20four7VA",
   "first_seen": "2026-11-29",
   "id": "ecc281c97299",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Worldwide (Remote)",
   "posted": "2026-07-16",
   "reasons": [
@@ -5071,7 +5323,7 @@
   "company": "(Digipreneur)",
   "first_seen": "2026-11-29",
   "id": "fbc34953ea22",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Chess.com Worldwide Full Time Via Chess.com \u00b7 Nov 23",
   "posted": "",
   "reasons": [
@@ -5146,7 +5398,7 @@
   "company": "SupportYourApp",
   "first_seen": "2026-11-29",
   "id": "feac98c491d2",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Plovdiv, Bulgaria (Remote)",
   "posted": "2026-11-17",
   "reasons": [
@@ -5201,7 +5453,7 @@
   "company": "20four7VA",
   "first_seen": "2026-11-29",
   "id": "ffe684867a2c",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-03",
   "location": "Worldwide (Remote)",
   "posted": "2026-11-10",
   "reasons": [

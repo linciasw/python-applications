@@ -1,14 +1,14 @@
-# Source status — 2026-12-02
+# Source status — 2026-12-03
 
 | Source | Type | Jobs read | Matches | Status |
 |---|---|---|---|---|
-| CaribbeanJobs - IT (Trinidad) | links | 9 | 6 | ✅ |
+| CaribbeanJobs - IT (Trinidad) | links | 12 | 5 | ✅ |
 | Google Jobs (Trinidad) | google_jobs | 0 | 0 | ❌ RuntimeError: SERPAPI_KEY not set - add it as a repo secret (test pushes skip this on purpose) |
 | First Citizens - ICT | successfactors | 0 | 0 | ✅ |
-| ANSA McAL | successfactors | 20 | 1 | ✅ |
+| ANSA McAL | successfactors | 20 | 2 | ✅ |
 | Digicel | successfactors | 3 | 1 | ✅ |
-| Guardian Group | oracle_hcm | 38 | 1 | ✅ |
-| EmployTT (Government) | links | 6 | 0 | ✅ |
+| Guardian Group | oracle_hcm | 41 | 1 | ✅ |
+| EmployTT (Government) | links | 7 | 0 | ✅ |
 | JobsTT | links | 10 | 0 | ✅ |
 | NGC | page_watch | 5 | 0 | ✅ |
 | JMMB | page_watch | 0 | 0 | ✅ |
@@ -40,7 +40,7 @@
 | PBS Technologies (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | EY Caribbean | successfactors | 100 | 0 | ✅ |
 | KPMG T&T | page_watch | 3 | 0 | ✅ |
-| UN jobs in Port of Spain | links | 0 | 0 | ❌ ConnectionError: HTTPSConnectionPool(host='untalent.org', port=443): Max retries exceeded with url: /jobs/in-anything/co |
+| UN jobs in Port of Spain | links | 30 | 4 | ✅ |
 | CARPHA | page_watch | 0 | 0 | ✅ |
 | CARPHA (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | Caribbean Court of Justice (RJLSC) | page_watch | 0 | 0 | ✅ |
@@ -48,29 +48,29 @@
 | COSTAATT (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | Energy Chamber job board | links | 1 | 0 | ✅ |
 | NES Fircroft (T&T) | links | 0 | 0 | ✅ |
-| Airswift (T&T) | links | 18 | 0 | ✅ |
-| Digipreneur - Software & IT (remote) | links | 100 | 21 | ✅ |
-| Aleph | ashby | 16 | 2 | ✅ |
+| Airswift (T&T) | links | 19 | 0 | ✅ |
+| Digipreneur - Software & IT (remote) | links | 100 | 23 | ✅ |
+| Aleph | ashby | 17 | 2 | ✅ |
 | Empirical | ashby | 7 | 0 | ✅ |
 | Aptura AI | ashby | 47 | 23 | ✅ |
 | Polygon Labs | ashby | 7 | 0 | ✅ |
-| Winona | ashby | 9 | 0 | ✅ |
-| RevenueCat | ashby | 10 | 0 | ✅ |
-| Kraken | ashby | 91 | 0 | ✅ |
-| Truelogic | ashby | 77 | 17 | ✅ |
-| Pragmatike | ashby | 56 | 0 | ✅ |
+| Winona | ashby | 8 | 0 | ✅ |
+| RevenueCat | ashby | 10 | 1 | ✅ |
+| Kraken | ashby | 46 | 0 | ✅ |
+| Truelogic | ashby | 85 | 17 | ✅ |
+| Pragmatike | ashby | 63 | 0 | ✅ |
 | WeMatch | ashby | 8 | 0 | ✅ |
-| Wing Assistant | lever | 388 | 7 | ✅ |
+| Wing Assistant | lever | 390 | 7 | ✅ |
 | Nortal | greenhouse | 24 | 1 | ✅ |
-| Gramian Consulting Group | workable | 266 | 100 | ✅ |
+| Gramian Consulting Group | workable | 257 | 100 | ✅ |
 | World Business Lenders | workable | 45 | 0 | ✅ |
 | Decentralized Masters | workable | 59 | 2 | ✅ |
-| SupportYourApp | workable | 372 | 58 | ✅ |
-| WorkMotion | workable | 16 | 1 | ✅ |
+| SupportYourApp | workable | 415 | 53 | ✅ |
+| WorkMotion | workable | 30 | 1 | ✅ |
 | Novakid School | recruitee | 15 | 2 | ✅ |
 | Somnio Software | recruitee | 10 | 1 | ✅ |
-| 20four7VA | breezy | 116 | 7 | ✅ |
-| Miratech | smartrecruiters | 447 | 5 | ✅ |
+| 20four7VA | breezy | 112 | 7 | ✅ |
+| Miratech | smartrecruiters | 442 | 5 | ✅ |
 
 ## Check these by hand
 
