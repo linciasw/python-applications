@@ -1,33 +1,21 @@
-**14 new ICT job(s) found** on 2026-12-03.
+**8 new ICT job(s) found** on 2026-12-04.
 
-- **[1214 - AWS Java Developer](https://digipreneur.network/jobs/field/software-and-it/?dj_id=127460)** — (Digipreneur) · GoFasti Worldwide Full Time Pay listed Via GoFasti · Dec 3 · remote  
-  score 10 · resume: *Software*
-- **[Site Reliability Engineer - SWE](https://jobs.ashbyhq.com/revenuecat/06c9f91e-095a-461a-9144-8c3f2217edf6)** — RevenueCat · EMEA, Americas (EST only), APAC (Remote) · 2026-12-02 · remote  
-  score 10 · resume: *Automation / IT*
-- **[Software Engineer - Technical Document Reviewer](https://apply.workable.com/j/14EDB3B41E)** — Gramian Consulting Group · France (Remote) · 2026-12-03 · remote  
-  score 9 · resume: *Software*
-- **[Software Engineer - Technical Document Reviewer](https://apply.workable.com/j/853FDE71AC)** — Gramian Consulting Group · Argentina (Remote) · 2026-12-03 · remote  
-  score 9 · resume: *Software*
-- **[Software Engineer - Technical Document Reviewer](https://apply.workable.com/j/66A98D581A)** — Gramian Consulting Group · Pakistan (Remote) · 2026-12-03 · remote  
-  score 9 · resume: *Software*
-- **[Site Reliability Engineer (DevOps)](https://digipreneur.network/jobs/field/software-and-it/?dj_id=127583)** — (Digipreneur) · Jibble Group Timezone-limited Hours / timezone: Located within UTC Via Jibble Group · Dec  · remote  
-  score 8 · resume: *Automation / IT*
-- **[Internal Medicine Physician - AI Clinical Evaluator](https://apply.workable.com/j/9114789D8D)** — Gramian Consulting Group · France (Remote) · 2026-12-03 · remote  
-  score 7 · resume: *Data*
-- **[Internal Medicine Physician - AI Clinical Evaluator](https://apply.workable.com/j/B4CF808A90)** — Gramian Consulting Group · Italy (Remote) · 2026-12-03 · remote  
-  score 7 · resume: *Data*
-- **[Medical Oncologist - AI Clinical Reviewer](https://apply.workable.com/j/A244E271D4)** — Gramian Consulting Group · France (Remote) · 2026-12-03 · remote  
-  score 7 · resume: *Data*
-- **[Medical Oncologist - AI Clinical Reviewer](https://apply.workable.com/j/3FDCA162AC)** — Gramian Consulting Group · Italy (Remote) · 2026-12-03 · remote  
-  score 7 · resume: *Data*
-- **[OB/GYN Physician - Clinical AI Reviewer](https://apply.workable.com/j/98695844FE)** — Gramian Consulting Group · France (Remote) · 2026-12-03 · remote  
-  score 7 · resume: *Data*
-- **[OB/GYN Physician - Clinical AI Reviewer](https://apply.workable.com/j/7B2888D00A)** — Gramian Consulting Group · Argentina (Remote) · 2026-12-03 · remote  
-  score 7 · resume: *Data*
-- **[Physician Clinical AI Evaluator](https://apply.workable.com/j/D74D90A60C)** — Gramian Consulting Group · Italy (Remote) · 2026-12-03 · remote  
-  score 7 · resume: *Data*
-- **[IT Systems Administrator](https://careers.ansamcal.com/job/Chandernagore-Settlement-IT-Systems-Administrator-Newt/1415901900/)** — ANSA McAL Group · Newtown, TT  
-  score 6 · resume: *Automation / IT*
+- **[Data Science Expert - Analytical Review](https://apply.workable.com/j/91A9724176)** — Gramian Consulting Group · Pakistan (Remote) · 2026-12-03 · remote  
+  score 9 · resume: *Data*
+- **[Data Science Expert - Analytical Review](https://apply.workable.com/j/8CC0C074DE)** — Gramian Consulting Group · Switzerland (Remote) · 2026-12-03 · remote  
+  score 9 · resume: *Data*
+- **[Data Science Expert - Analytical Review](https://apply.workable.com/j/0EF682462B)** — Gramian Consulting Group · Argentina (Remote) · 2026-12-03 · remote  
+  score 9 · resume: *Data*
+- **[Technical Localization Tester (AI/ML & Cybersecurity) – Website UAT](https://digipreneur.network/jobs/field/software-and-it/?dj_id=129228)** — (Digipreneur) · Lilt Worldwide Contract Via Lilt · Dec 3 · remote  
+  score 8 · resume: *Data*
+- **[Technical Reviewer (AI/ML & Cybersecurity) – Website Localization | Multiple Languages](https://digipreneur.network/jobs/field/software-and-it/?dj_id=129224)** — (Digipreneur) · Lilt Worldwide Contract Via Lilt · Dec 1 · remote  
+  score 8 · resume: *Data*
+- **[Technology Transactions Lawyer - AI Contract Evaluation](https://apply.workable.com/j/309FB29C17)** — Gramian Consulting Group · Switzerland (Remote) · 2026-12-03 · remote  
+  score 8 · resume: *Data*
+- **[Security Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_id=129418)** — (Digipreneur) · Wynd Labs Worldwide Full Time Hours / timezone: Please note: This role requires a schedule · remote  
+  score 5 · resume: *Software*
+- **[Offensive Security Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_id=129022)** — (Digipreneur) · Eneba Worldwide Full Time Via Eneba · Dec 3 · remote  
+  score 5 · resume: *Software*
 
 <details><summary>⚠️ Sources that failed today</summary>
 
