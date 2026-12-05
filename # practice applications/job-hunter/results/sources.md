@@ -18,7 +18,7 @@
 | Atlantic LNG | page_watch | 1 | 0 | ✅ |
 | Proman (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | Methanex Trinidad | page_watch | 3 | 0 | ✅ |
-| EOG Resources | page_watch | 0 | 0 | ❌ HTTPError: 403 Client Error: Forbidden for url: https://www.eogresources.com/careers/ |
+| EOG Resources | page_watch | 3 | 0 | ✅ |
 | Perenco | links | 0 | 0 | ✅ |
 | National Energy (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | T&TEC | page_watch | 0 | 0 | ✅ |
@@ -49,7 +49,7 @@
 | Energy Chamber job board | links | 1 | 0 | ✅ |
 | NES Fircroft (T&T) | links | 0 | 0 | ✅ |
 | Airswift (T&T) | links | 19 | 0 | ✅ |
-| Digipreneur - Software & IT (remote) | links | 100 | 26 | ✅ |
+| Digipreneur - Software & IT (remote) | links | 100 | 25 | ✅ |
 | Aleph | ashby | 19 | 2 | ✅ |
 | Empirical | ashby | 7 | 0 | ✅ |
 | Aptura AI | ashby | 48 | 23 | ✅ |
@@ -62,10 +62,10 @@
 | WeMatch | ashby | 8 | 0 | ✅ |
 | Wing Assistant | lever | 390 | 7 | ✅ |
 | Nortal | greenhouse | 25 | 1 | ✅ |
-| Gramian Consulting Group | workable | 288 | 110 | ✅ |
+| Gramian Consulting Group | workable | 290 | 110 | ✅ |
 | World Business Lenders | workable | 42 | 0 | ✅ |
 | Decentralized Masters | workable | 60 | 2 | ✅ |
-| SupportYourApp | workable | 441 | 35 | ✅ |
+| SupportYourApp | workable | 435 | 35 | ✅ |
 | WorkMotion | workable | 30 | 1 | ✅ |
 | Novakid School | recruitee | 13 | 2 | ✅ |
 | Somnio Software | recruitee | 10 | 1 | ✅ |

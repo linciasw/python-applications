@@ -46,11 +46,11 @@
   score 10 · resume: *Software*
 - **[Software Engineers & Code Owners - AI Code Licensing Program](https://apply.workable.com/j/1FD376043A)** — Gramian Consulting Group · France (Remote) · 2026-11-18 · remote  
   score 10 · resume: *Software*
+- 🆕 **[Front-End Engineer (Mid Level) – Digital Agency | Bogota, Colombia](https://jobs.ashbyhq.com/truelogic/13a4ab1d-c3d1-4585-b3d0-4dd40823e5b7)** — Truelogic · Bogota (Remote) · 2026-12-04 · remote  
+  score 10 · resume: *Software*
 - **[Software Engineers & Code Owners - AI Code Licensing Program](https://apply.workable.com/j/DECFAF2579)** — Gramian Consulting Group · Peru (Remote) · 2026-11-18 · remote  
   score 10 · resume: *Software*
 - **[I-CPT-0002 Java Developer Associate](https://20four7va.breezy.hr/p/a48e79ada2f9-i-cpt-0002-java-developer-associate)** — 20four7VA · Worldwide (Remote) · 2026-07-16 · remote  
-  score 10 · resume: *Software*
-- 🆕 **[Front-End Engineer (Mid Level) – Digital Agency | Bogota, Colombia](https://jobs.ashbyhq.com/truelogic/13a4ab1d-c3d1-4585-b3d0-4dd40823e5b7)** — Truelogic · Bogota (Remote) · 2026-12-04 · remote  
   score 10 · resume: *Software*
 - **[Odoo Software Engineer](https://jobs.smartrecruiters.com/Miratech1/744000163683069)** — Miratech · Bucharest, Bucharest, Romania (Remote) · 2026-11-25 · remote  
   score 9 · resume: *Software*
@@ -78,11 +78,11 @@
   score 9 · resume: *Software*
 - **[Implementation Engineer - Technology Industry](https://jobs.ashbyhq.com/truelogic/41f36397-4ff2-4635-ae47-16b7750a0025)** — Truelogic · São Paulo (Remote) · 2026-10-01 · remote  
   score 9 · resume: *Software*
+- 🆕 **[AI Automation Developer (E-commerce)](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=133535)** — (Digipreneur) · There is Talent Latin America Hours / timezone: Schedule: Full-Time, 8:00 AM – 5:00 PM PST · remote  
+  score 9 · resume: *Software*
 - **[Software Engineer - Pipelines](https://digipreneur.network/jobs/field/software-and-it/?dj_id=124459)** — (Digipreneur) · Supabase Worldwide Full Time Via Careers | Supabase · Dec 1 · remote  
   score 9 · resume: *Software*
 - **[Odoo Software Engineer](https://jobs.smartrecruiters.com/Miratech1/744000158511135)** — Miratech · Ivano-Frankivsk, , Ukraine (Remote) · 2026-10-29 · remote  
-  score 9 · resume: *Software*
-- 🆕 **[AI Automation Developer (E-commerce)](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=133535)** — (Digipreneur) · There is Talent Latin America Hours / timezone: Schedule: Full-Time, 8:00 AM – 5:00 PM PST · remote  
   score 9 · resume: *Software*
 - **[Salesforce Developer](https://apply.workable.com/j/9D41783697)** — WorkMotion · Egypt (Remote) · 2026-11-19 · remote  
   score 8 · resume: *Software*
@@ -90,7 +90,7 @@
   score 8 · resume: *Software*
 - **[Technical Support Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_id=125531)** — (Digipreneur) · Nooks Timezone-limited Full Time Hours / timezone: Employer timezone: Pacific Time Zone Vi · remote  
   score 7 · resume: *Software*
-- **[Technical Support Engineer - Oracle Communications](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=116484)** — (Digipreneur) · Miratech Worldwide Full Time Via Miratech · Nov 26 · remote  
+- **[Technical Support Engineer - Oracle Communications](https://digipreneur.network/jobs/field/software-and-it/?dj_page=3&dj_id=116484)** — (Digipreneur) · Miratech Worldwide Full Time Via Miratech · Nov 26 · remote  
   score 7 · resume: *Software*
 - **[Data Integration Engineer (Databricks / Python / SQL)](https://apply.workable.com/j/C68471DD76)** — Gramian Consulting Group · Czechia (Remote) · 2026-10-30 · remote  
   score 7 · resume: *Software*
@@ -123,7 +123,7 @@
 
 - **[Data Engineer - Open Application](https://jobs.ashbyhq.com/truelogic/89b43c11-b3aa-4e21-be12-6286fab7e0d8)** — Truelogic · LatAm (Remote) · 2025-01-15 · remote  
   score 14 · resume: *Data*
-- **[Junior Data Engineer (Azure Databricks)](https://digipreneur.network/jobs/field/software-and-it/?dj_id=124226)** — (Digipreneur) · Miratech Location unverified Full Time Via Miratech · Dec 1 · remote  
+- **[Junior Data Engineer (Azure Databricks)](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=124226)** — (Digipreneur) · Miratech Location unverified Full Time Via Miratech · Dec 1 · remote  
   score 9 · resume: *Data*
 - **[Data Science Expert - Analytical Review](https://apply.workable.com/j/91A9724176)** — Gramian Consulting Group · Pakistan (Remote) · 2026-12-03 · remote  
   score 9 · resume: *Data*
@@ -189,7 +189,7 @@
   score 7 · resume: *Data*
 - **[Physician Clinical AI Evaluator](https://apply.workable.com/j/D74D90A60C)** — Gramian Consulting Group · Italy (Remote) · 2026-12-03 · remote  
   score 7 · resume: *Data*
-- **[Applied AI Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=3&dj_id=119926)** — (Digipreneur) · Jobsity Latin America Via Jobsity · Nov 24 · remote  
+- **[Applied AI Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=119926)** — (Digipreneur) · Jobsity Latin America Via Jobsity · Nov 24 · remote  
   score 7 · resume: *Data*
 - **[Venture Capital AI Research Contributor](https://jobs.ashbyhq.com/aptura/68ed4627-136f-4350-952f-395e7cd30754)** — Aptura AI · Global (Remote) · 2026-10-19 · remote  
   score 7 · resume: *Data*
@@ -264,6 +264,8 @@
   score 5 · resume: *Automation / IT*
 - **[Genesys Cloud Consultant](https://digipreneur.network/jobs/field/software-and-it/?dj_page=3&dj_id=116487)** — (Digipreneur) · Miratech Worldwide Full Time Via Miratech · Nov 26 · remote  
   score 5 · resume: *Automation / IT*
+- 🆕 **[IT Support Specialist](https://digipreneur.network/jobs/field/software-and-it/?dj_id=132136)** — (Digipreneur) · Carrot Worldwide Full Time Pay listed Via Carrot · Dec 4 · remote  
+  score 5 · resume: *Automation / IT*
 - **[INFORMATION SYSTEMS OFFICER](https://untalent.org/jobs/information-systems-officer-386)** — (UN agencies) · UNCTAD - United Nations Conference on Trade and Development Port of Spain ( Trinidad & Tob  
   score 5 · resume: *Automation / IT*
 - **[IT & Multimedia Technician](https://careers.ansamcal.com/job/Port-of-Spain-IT-&-Multimedia-Technician-Port/1454767200/)** — ANSA McAL Group · Port Of Spain, TT  
@@ -275,6 +277,4 @@
 - **[INFORMATION SYSTEMS ASSISTANT](https://untalent.org/jobs/information-systems-assistant-306)** — (UN agencies) · UNCTAD - United Nations Conference on Trade and Development Port of Spain ( Trinidad & Tob  
   score 5 · resume: *Automation / IT*
 - **[T-CPT-11717 IT Support Engineer Virtual Assistant](https://20four7va.breezy.hr/p/b060a1f462c2-t-cpt-11717-it-support-engineer-virtual-assistant)** — 20four7VA · Worldwide (Remote) · 2026-11-13 · remote  
-  score 5 · resume: *Automation / IT*
-- 🆕 **[IT Support Specialist](https://digipreneur.network/jobs/field/software-and-it/?dj_id=132136)** — (Digipreneur) · Carrot Worldwide Full Time Pay listed Via Carrot · Dec 4 · remote  
   score 5 · resume: *Automation / IT*
