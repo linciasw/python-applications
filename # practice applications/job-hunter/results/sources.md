@@ -1,24 +1,24 @@
-# Source status — 2026-12-04
+# Source status — 2026-12-05
 
 | Source | Type | Jobs read | Matches | Status |
 |---|---|---|---|---|
-| CaribbeanJobs - IT (Trinidad) | links | 12 | 5 | ✅ |
+| CaribbeanJobs - IT (Trinidad) | links | 12 | 4 | ✅ |
 | Google Jobs (Trinidad) | google_jobs | 0 | 0 | ❌ RuntimeError: SERPAPI_KEY not set - add it as a repo secret (test pushes skip this on purpose) |
 | First Citizens - ICT | successfactors | 0 | 0 | ✅ |
 | ANSA McAL | successfactors | 20 | 1 | ✅ |
 | Digicel | successfactors | 3 | 1 | ✅ |
 | Guardian Group | oracle_hcm | 32 | 0 | ✅ |
-| EmployTT (Government) | links | 8 | 0 | ✅ |
+| EmployTT (Government) | links | 7 | 0 | ✅ |
 | JobsTT | links | 10 | 0 | ✅ |
 | NGC | page_watch | 5 | 0 | ✅ |
 | JMMB | page_watch | 0 | 0 | ✅ |
-| Scotiabank | successfactors | 2 | 0 | ✅ |
+| Scotiabank | successfactors | 1 | 0 | ✅ |
 | Central Bank of T&T | page_watch | 0 | 0 | ✅ |
 | TTSEC | page_watch | 1 | 0 | ✅ |
 | Atlantic LNG | page_watch | 1 | 0 | ✅ |
 | Proman (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | Methanex Trinidad | page_watch | 3 | 0 | ✅ |
-| EOG Resources | page_watch | 3 | 0 | ✅ |
+| EOG Resources | page_watch | 0 | 0 | ❌ HTTPError: 403 Client Error: Forbidden for url: https://www.eogresources.com/careers/ |
 | Perenco | links | 0 | 0 | ✅ |
 | National Energy (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | T&TEC | page_watch | 0 | 0 | ✅ |
@@ -26,7 +26,7 @@
 | TATT (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | NIB (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | NLCB (CaribbeanJobs) | links | 0 | 0 | ✅ |
-| Airports Authority | page_watch | 6 | 0 | ✅ |
+| Airports Authority | page_watch | 0 | 0 | ✅ |
 | Airports Authority (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | TT Civil Aviation Authority | page_watch | 0 | 0 | ✅ |
 | eTeck (CaribbeanJobs) | links | 0 | 0 | ✅ |
@@ -48,8 +48,8 @@
 | COSTAATT (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | Energy Chamber job board | links | 1 | 0 | ✅ |
 | NES Fircroft (T&T) | links | 0 | 0 | ✅ |
-| Airswift (T&T) | links | 18 | 0 | ✅ |
-| Digipreneur - Software & IT (remote) | links | 100 | 23 | ✅ |
+| Airswift (T&T) | links | 19 | 0 | ✅ |
+| Digipreneur - Software & IT (remote) | links | 100 | 26 | ✅ |
 | Aleph | ashby | 19 | 2 | ✅ |
 | Empirical | ashby | 7 | 0 | ✅ |
 | Aptura AI | ashby | 48 | 23 | ✅ |
@@ -57,7 +57,7 @@
 | Winona | ashby | 9 | 0 | ✅ |
 | RevenueCat | ashby | 10 | 1 | ✅ |
 | Kraken | ashby | 46 | 0 | ✅ |
-| Truelogic | ashby | 69 | 10 | ✅ |
+| Truelogic | ashby | 72 | 11 | ✅ |
 | Pragmatike | ashby | 63 | 0 | ✅ |
 | WeMatch | ashby | 8 | 0 | ✅ |
 | Wing Assistant | lever | 390 | 7 | ✅ |
@@ -65,9 +65,9 @@
 | Gramian Consulting Group | workable | 288 | 110 | ✅ |
 | World Business Lenders | workable | 42 | 0 | ✅ |
 | Decentralized Masters | workable | 60 | 2 | ✅ |
-| SupportYourApp | workable | 423 | 35 | ✅ |
+| SupportYourApp | workable | 441 | 35 | ✅ |
 | WorkMotion | workable | 30 | 1 | ✅ |
-| Novakid School | recruitee | 14 | 2 | ✅ |
+| Novakid School | recruitee | 13 | 2 | ✅ |
 | Somnio Software | recruitee | 10 | 1 | ✅ |
 | 20four7VA | breezy | 114 | 7 | ✅ |
 | Miratech | smartrecruiters | 425 | 5 | ✅ |

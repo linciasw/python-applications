@@ -1,25 +1,16 @@
-**8 new ICT job(s) found** on 2026-12-04.
+**3 new ICT job(s) found** on 2026-12-05.
 
-- **[Data Science Expert - Analytical Review](https://apply.workable.com/j/91A9724176)** — Gramian Consulting Group · Pakistan (Remote) · 2026-12-03 · remote  
-  score 9 · resume: *Data*
-- **[Data Science Expert - Analytical Review](https://apply.workable.com/j/8CC0C074DE)** — Gramian Consulting Group · Switzerland (Remote) · 2026-12-03 · remote  
-  score 9 · resume: *Data*
-- **[Data Science Expert - Analytical Review](https://apply.workable.com/j/0EF682462B)** — Gramian Consulting Group · Argentina (Remote) · 2026-12-03 · remote  
-  score 9 · resume: *Data*
-- **[Technical Localization Tester (AI/ML & Cybersecurity) – Website UAT](https://digipreneur.network/jobs/field/software-and-it/?dj_id=129228)** — (Digipreneur) · Lilt Worldwide Contract Via Lilt · Dec 3 · remote  
-  score 8 · resume: *Data*
-- **[Technical Reviewer (AI/ML & Cybersecurity) – Website Localization | Multiple Languages](https://digipreneur.network/jobs/field/software-and-it/?dj_id=129224)** — (Digipreneur) · Lilt Worldwide Contract Via Lilt · Dec 1 · remote  
-  score 8 · resume: *Data*
-- **[Technology Transactions Lawyer - AI Contract Evaluation](https://apply.workable.com/j/309FB29C17)** — Gramian Consulting Group · Switzerland (Remote) · 2026-12-03 · remote  
-  score 8 · resume: *Data*
-- **[Security Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_id=129418)** — (Digipreneur) · Wynd Labs Worldwide Full Time Hours / timezone: Please note: This role requires a schedule · remote  
-  score 5 · resume: *Software*
-- **[Offensive Security Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_id=129022)** — (Digipreneur) · Eneba Worldwide Full Time Via Eneba · Dec 3 · remote  
-  score 5 · resume: *Software*
+- **[Front-End Engineer (Mid Level) – Digital Agency | Bogota, Colombia](https://jobs.ashbyhq.com/truelogic/13a4ab1d-c3d1-4585-b3d0-4dd40823e5b7)** — Truelogic · Bogota (Remote) · 2026-12-04 · remote  
+  score 10 · resume: *Software*
+- **[AI Automation Developer (E-commerce)](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=133535)** — (Digipreneur) · There is Talent Latin America Hours / timezone: Schedule: Full-Time, 8:00 AM – 5:00 PM PST · remote  
+  score 9 · resume: *Software*
+- **[IT Support Specialist](https://digipreneur.network/jobs/field/software-and-it/?dj_id=132136)** — (Digipreneur) · Carrot Worldwide Full Time Pay listed Via Carrot · Dec 4 · remote  
+  score 5 · resume: *Automation / IT*
 
 <details><summary>⚠️ Sources that failed today</summary>
 
 - Google Jobs (Trinidad): RuntimeError: SERPAPI_KEY not set - add it as a repo secret (test pushes skip this on purpose)
+- EOG Resources: HTTPError: 403 Client Error: Forbidden for url: https://www.eogresources.com/careers/
 
 </details>
 
