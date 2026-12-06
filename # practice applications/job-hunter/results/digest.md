@@ -4,6 +4,7 @@
 <details><summary>⚠️ Sources that failed today</summary>
 
 - Google Jobs (Trinidad): RuntimeError: SERPAPI_KEY not set - add it as a repo secret (test pushes skip this on purpose)
+- WASA: ConnectionError: HTTPSConnectionPool(host='www.wasa.gov.tt', port=443): Max retries exceeded with url: / (Caused by ProtocolError('Connection aborted.
 
 </details>
 

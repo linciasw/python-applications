@@ -22,7 +22,7 @@
 | Perenco | links | 0 | 0 | ✅ |
 | National Energy (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | T&TEC | page_watch | 0 | 0 | ✅ |
-| WASA | page_watch | 1 | 0 | ✅ |
+| WASA | page_watch | 0 | 0 | ❌ ConnectionError: HTTPSConnectionPool(host='www.wasa.gov.tt', port=443): Max retries exceeded with url: / (Caused by Prot |
 | TATT (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | NIB (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | NLCB (CaribbeanJobs) | links | 0 | 0 | ✅ |
@@ -62,7 +62,7 @@
 | WeMatch | ashby | 8 | 0 | ✅ |
 | Wing Assistant | lever | 390 | 7 | ✅ |
 | Nortal | greenhouse | 24 | 1 | ✅ |
-| Gramian Consulting Group | workable | 233 | 101 | ✅ |
+| Gramian Consulting Group | workable | 236 | 101 | ✅ |
 | World Business Lenders | workable | 42 | 0 | ✅ |
 | Decentralized Masters | workable | 60 | 2 | ✅ |
 | SupportYourApp | workable | 441 | 35 | ✅ |
