@@ -1,4 +1,4 @@
-# Source status — 2026-12-05
+# Source status — 2026-12-06
 
 | Source | Type | Jobs read | Matches | Status |
 |---|---|---|---|---|
@@ -49,7 +49,7 @@
 | Energy Chamber job board | links | 1 | 0 | ✅ |
 | NES Fircroft (T&T) | links | 0 | 0 | ✅ |
 | Airswift (T&T) | links | 19 | 0 | ✅ |
-| Digipreneur - Software & IT (remote) | links | 100 | 25 | ✅ |
+| Digipreneur - Software & IT (remote) | links | 100 | 26 | ✅ |
 | Aleph | ashby | 19 | 2 | ✅ |
 | Empirical | ashby | 7 | 0 | ✅ |
 | Aptura AI | ashby | 48 | 23 | ✅ |
@@ -61,11 +61,11 @@
 | Pragmatike | ashby | 63 | 0 | ✅ |
 | WeMatch | ashby | 8 | 0 | ✅ |
 | Wing Assistant | lever | 390 | 7 | ✅ |
-| Nortal | greenhouse | 25 | 1 | ✅ |
-| Gramian Consulting Group | workable | 290 | 110 | ✅ |
+| Nortal | greenhouse | 24 | 1 | ✅ |
+| Gramian Consulting Group | workable | 233 | 101 | ✅ |
 | World Business Lenders | workable | 42 | 0 | ✅ |
 | Decentralized Masters | workable | 60 | 2 | ✅ |
-| SupportYourApp | workable | 435 | 35 | ✅ |
+| SupportYourApp | workable | 441 | 35 | ✅ |
 | WorkMotion | workable | 30 | 1 | ✅ |
 | Novakid School | recruitee | 13 | 2 | ✅ |
 | Somnio Software | recruitee | 10 | 1 | ✅ |
