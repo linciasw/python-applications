@@ -1,8 +1,8 @@
-# Source status — 2026-12-06
+# Source status — 2026-12-07
 
 | Source | Type | Jobs read | Matches | Status |
 |---|---|---|---|---|
-| CaribbeanJobs - IT (Trinidad) | links | 12 | 4 | ✅ |
+| CaribbeanJobs - IT (Trinidad) | links | 10 | 4 | ✅ |
 | Google Jobs (Trinidad) | google_jobs | 0 | 0 | ❌ RuntimeError: SERPAPI_KEY not set - add it as a repo secret (test pushes skip this on purpose) |
 | First Citizens - ICT | successfactors | 0 | 0 | ✅ |
 | ANSA McAL | successfactors | 20 | 1 | ✅ |
@@ -22,7 +22,7 @@
 | Perenco | links | 0 | 0 | ✅ |
 | National Energy (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | T&TEC | page_watch | 0 | 0 | ✅ |
-| WASA | page_watch | 0 | 0 | ❌ ConnectionError: HTTPSConnectionPool(host='www.wasa.gov.tt', port=443): Max retries exceeded with url: / (Caused by Prot |
+| WASA | page_watch | 1 | 0 | ✅ |
 | TATT (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | NIB (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | NLCB (CaribbeanJobs) | links | 0 | 0 | ✅ |
@@ -48,29 +48,29 @@
 | COSTAATT (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | Energy Chamber job board | links | 1 | 0 | ✅ |
 | NES Fircroft (T&T) | links | 0 | 0 | ✅ |
-| Airswift (T&T) | links | 19 | 0 | ✅ |
-| Digipreneur - Software & IT (remote) | links | 100 | 26 | ✅ |
+| Airswift (T&T) | links | 17 | 0 | ✅ |
+| Digipreneur - Software & IT (remote) | links | 100 | 27 | ✅ |
 | Aleph | ashby | 19 | 2 | ✅ |
 | Empirical | ashby | 7 | 0 | ✅ |
-| Aptura AI | ashby | 48 | 23 | ✅ |
+| Aptura AI | ashby | 47 | 23 | ✅ |
 | Polygon Labs | ashby | 7 | 0 | ✅ |
 | Winona | ashby | 9 | 0 | ✅ |
-| RevenueCat | ashby | 10 | 1 | ✅ |
-| Kraken | ashby | 46 | 0 | ✅ |
-| Truelogic | ashby | 72 | 11 | ✅ |
-| Pragmatike | ashby | 63 | 0 | ✅ |
-| WeMatch | ashby | 8 | 0 | ✅ |
-| Wing Assistant | lever | 390 | 7 | ✅ |
+| RevenueCat | ashby | 9 | 1 | ✅ |
+| Kraken | ashby | 47 | 0 | ✅ |
+| Truelogic | ashby | 73 | 10 | ✅ |
+| Pragmatike | ashby | 61 | 0 | ✅ |
+| WeMatch | ashby | 9 | 0 | ✅ |
+| Wing Assistant | lever | 392 | 7 | ✅ |
 | Nortal | greenhouse | 24 | 1 | ✅ |
-| Gramian Consulting Group | workable | 236 | 101 | ✅ |
-| World Business Lenders | workable | 42 | 0 | ✅ |
+| Gramian Consulting Group | workable | 221 | 96 | ✅ |
+| World Business Lenders | workable | 40 | 0 | ✅ |
 | Decentralized Masters | workable | 60 | 2 | ✅ |
-| SupportYourApp | workable | 441 | 35 | ✅ |
-| WorkMotion | workable | 30 | 1 | ✅ |
-| Novakid School | recruitee | 13 | 2 | ✅ |
+| SupportYourApp | workable | 402 | 35 | ✅ |
+| WorkMotion | workable | 20 | 1 | ✅ |
+| Novakid School | recruitee | 14 | 2 | ✅ |
 | Somnio Software | recruitee | 10 | 1 | ✅ |
-| 20four7VA | breezy | 114 | 7 | ✅ |
-| Miratech | smartrecruiters | 425 | 5 | ✅ |
+| 20four7VA | breezy | 111 | 7 | ✅ |
+| Miratech | smartrecruiters | 422 | 5 | ✅ |
 
 ## Check these by hand
 
