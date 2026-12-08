@@ -1,4 +1,4 @@
-# Source status — 2026-12-07
+# Source status — 2026-12-08
 
 | Source | Type | Jobs read | Matches | Status |
 |---|---|---|---|---|
@@ -8,7 +8,7 @@
 | ANSA McAL | successfactors | 20 | 1 | ✅ |
 | Digicel | successfactors | 3 | 1 | ✅ |
 | Guardian Group | oracle_hcm | 32 | 0 | ✅ |
-| EmployTT (Government) | links | 7 | 0 | ✅ |
+| EmployTT (Government) | links | 8 | 0 | ✅ |
 | JobsTT | links | 10 | 0 | ✅ |
 | NGC | page_watch | 5 | 0 | ✅ |
 | JMMB | page_watch | 0 | 0 | ✅ |
@@ -49,28 +49,28 @@
 | Energy Chamber job board | links | 1 | 0 | ✅ |
 | NES Fircroft (T&T) | links | 0 | 0 | ✅ |
 | Airswift (T&T) | links | 17 | 0 | ✅ |
-| Digipreneur - Software & IT (remote) | links | 100 | 27 | ✅ |
+| Digipreneur - Software & IT (remote) | links | 100 | 26 | ✅ |
 | Aleph | ashby | 19 | 2 | ✅ |
 | Empirical | ashby | 7 | 0 | ✅ |
 | Aptura AI | ashby | 47 | 23 | ✅ |
 | Polygon Labs | ashby | 7 | 0 | ✅ |
 | Winona | ashby | 9 | 0 | ✅ |
 | RevenueCat | ashby | 9 | 1 | ✅ |
-| Kraken | ashby | 47 | 0 | ✅ |
-| Truelogic | ashby | 73 | 10 | ✅ |
-| Pragmatike | ashby | 61 | 0 | ✅ |
+| Kraken | ashby | 49 | 0 | ✅ |
+| Truelogic | ashby | 72 | 10 | ✅ |
+| Pragmatike | ashby | 63 | 0 | ✅ |
 | WeMatch | ashby | 9 | 0 | ✅ |
-| Wing Assistant | lever | 392 | 7 | ✅ |
+| Wing Assistant | lever | 393 | 7 | ✅ |
 | Nortal | greenhouse | 24 | 1 | ✅ |
 | Gramian Consulting Group | workable | 221 | 96 | ✅ |
 | World Business Lenders | workable | 40 | 0 | ✅ |
 | Decentralized Masters | workable | 60 | 2 | ✅ |
-| SupportYourApp | workable | 402 | 35 | ✅ |
-| WorkMotion | workable | 20 | 1 | ✅ |
+| SupportYourApp | workable | 404 | 41 | ✅ |
+| WorkMotion | workable | 18 | 1 | ✅ |
 | Novakid School | recruitee | 14 | 2 | ✅ |
 | Somnio Software | recruitee | 10 | 1 | ✅ |
 | 20four7VA | breezy | 111 | 7 | ✅ |
-| Miratech | smartrecruiters | 422 | 5 | ✅ |
+| Miratech | smartrecruiters | 424 | 5 | ✅ |
 
 ## Check these by hand
 
