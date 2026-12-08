@@ -1,6 +1,6 @@
 # Open ICT jobs — 2026-12-08
 
-131 matching jobs open right now, best first. 🆕 = first seen today.
+134 matching jobs open right now, best first. 🆕 = first seen today.
 
 ## Software (57)
 
@@ -119,7 +119,7 @@
 - **[(fluent English) Cyber Threat Intelligence Analyst (remote)](https://apply.workable.com/j/4BA81EB459)** — SupportYourApp · Plovdiv, Bulgaria (Remote) · 2026-11-17 · remote  
   score 5 · resume: *Software*
 
-## Data (50)
+## Data (51)
 
 - **[Data Engineer - Open Application](https://jobs.ashbyhq.com/truelogic/89b43c11-b3aa-4e21-be12-6286fab7e0d8)** — Truelogic · LatAm (Remote) · 2025-01-15 · remote  
   score 14 · resume: *Data*
@@ -132,6 +132,8 @@
 - **[Analytics Engineer](https://jobs.ashbyhq.com/aleph/a0c00505-eb26-4f61-ab30-062ff38cfef4)** — Aleph · Americas (Remote) · 2026-09-05 · remote  
   score 9 · resume: *Data*
 - **[Data Science Expert - Analytical Review](https://apply.workable.com/j/8CC0C074DE)** — Gramian Consulting Group · Switzerland (Remote) · 2026-12-03 · remote  
+  score 9 · resume: *Data*
+- 🆕 **[Business Intelligence Analyst](https://www.caribbeanjobs.com/Business-Intelligence-Analyst-Job-242756.aspx)** — (various) · Bermudez Group Limited  
   score 9 · resume: *Data*
 - **[AI Security Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=121836)** — (Digipreneur) · Jobsity Latin America Via Jobsity · Nov 30 · remote  
   score 8 · resume: *Data*
@@ -222,7 +224,7 @@
 - **[Data Engineer Trainee](https://jobs.smartrecruiters.com/Miratech1/744000163505442)** — Miratech · Bucharest, Bucharest, Romania (Remote) · 2026-11-24 · remote  
   score 5 · resume: *Data*
 
-## Automation / IT (24)
+## Automation / IT (26)
 
 - **[Quality Engineer (Automation JS/TS) - Software Industry](https://jobs.ashbyhq.com/truelogic/b3d374c7-13df-4212-97b2-1d68ba3172e9)** — Truelogic · LatAm (Remote) · 2026-11-24 · remote  
   score 12 · resume: *Automation / IT*
@@ -250,6 +252,8 @@
   score 8 · resume: *Automation / IT*
 - **[Site Reliability Engineer [IC3]](https://digipreneur.network/jobs/field/software-and-it/?dj_id=139193)** — (Digipreneur) · Sourcegraph Timezone-limited Hours / timezone: ET Via Sourcegraph · Dec 7 · remote  
   score 8 · resume: *Automation / IT*
+- 🆕 **[Quality Engineer (Automation JS/TS) - Software Industry](https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=112582)** — (Digipreneur) · Truelogic Latin America Full Time Via Truelogic · Nov 24 · remote  
+  score 8 · resume: *Automation / IT*
 - **[IT Infrastructure & Data Centre Specialists – UNV Talent Pool](https://www.caribbeanjobs.com/IT-Infrastructure-Data-Centre-Specialists-Job-242034.aspx)** — (various) · United Nations Development Programme – United Nations  
   score 6 · resume: *Automation / IT*
 - **[IT and Operations Support](https://untalent.org/jobs/it-and-operations-support-1)** — (UN agencies) · FAO - Food and Agriculture Organization of the United Nations Port of Spain ( Trinidad & T  
@@ -271,4 +275,6 @@
 - **[INFORMATION SYSTEMS ASSISTANT](https://untalent.org/jobs/information-systems-assistant-306)** — (UN agencies) · UNCTAD - United Nations Conference on Trade and Development Port of Spain ( Trinidad & Tob  
   score 5 · resume: *Automation / IT*
 - **[T-CPT-11717 IT Support Engineer Virtual Assistant](https://20four7va.breezy.hr/p/b060a1f462c2-t-cpt-11717-it-support-engineer-virtual-assistant)** — 20four7VA · Worldwide (Remote) · 2026-11-13 · remote  
+  score 5 · resume: *Automation / IT*
+- 🆕 **[IT Support Level 1 & Client Intake Specialist](https://digipreneur.network/jobs/field/software-and-it/?dj_id=141315)** — (Digipreneur) · Freelance Latin America Venezuela, Bolivarian Republic of, Colombia +4 more Full Time Hour · remote  
   score 5 · resume: *Automation / IT*

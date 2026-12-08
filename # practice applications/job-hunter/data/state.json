@@ -58,6 +58,24 @@
   "track": "software",
   "url": "https://jobs.ashbyhq.com/truelogic/dcfd3433-e2fd-4064-8e3f-7fc57c5b0611"
  },
+ "00e931714b6f": {
+  "company": "(Digipreneur)",
+  "first_seen": "2026-12-08",
+  "id": "00e931714b6f",
+  "last_seen": "2026-12-08",
+  "location": "Freelance Latin America Venezuela, Bolivarian Republic of, Colombia +4 more Full Time Hour",
+  "posted": "",
+  "reasons": [
+   "title: IT",
+   "remote"
+  ],
+  "remote": true,
+  "score": 5,
+  "source": "Digipreneur - Software & IT (remote)",
+  "title": "IT Support Level 1 & Client Intake Specialist",
+  "track": "automation",
+  "url": "https://digipreneur.network/jobs/field/software-and-it/?dj_id=141315"
+ },
  "01c7a91d8965": {
   "company": "Nortal",
   "first_seen": "2026-11-29",
@@ -1119,6 +1137,23 @@
   "title": "Financial Reporting & Close AI Research Contributor",
   "track": "data",
   "url": "https://jobs.ashbyhq.com/aptura/fd03614c-fa80-412b-ab01-1feaba0f1f38"
+ },
+ "292dcd3e11bd": {
+  "company": "(various)",
+  "first_seen": "2026-12-08",
+  "id": "292dcd3e11bd",
+  "last_seen": "2026-12-08",
+  "location": "Bermudez Group Limited",
+  "posted": "",
+  "reasons": [
+   "title: Business Intelligence"
+  ],
+  "remote": false,
+  "score": 9,
+  "source": "CaribbeanJobs - IT (Trinidad)",
+  "title": "Business Intelligence Analyst",
+  "track": "data",
+  "url": "https://www.caribbeanjobs.com/Business-Intelligence-Analyst-Job-242756.aspx"
  },
  "29d0abe0582e": {
   "company": "Gramian Consulting Group",
@@ -5496,6 +5531,24 @@
   "title": "Implementation & Customer Success Manager \u2014 AI Agents",
   "track": "data",
   "url": "https://jobs.lever.co/getwingapp/c3bbbf52-73bf-4ffd-b1bb-2df957e59722"
+ },
+ "f37f39e902df": {
+  "company": "(Digipreneur)",
+  "first_seen": "2026-12-08",
+  "id": "f37f39e902df",
+  "last_seen": "2026-12-08",
+  "location": "Truelogic Latin America Full Time Via Truelogic \u00b7 Nov 24",
+  "posted": "",
+  "reasons": [
+   "title: Automation",
+   "remote"
+  ],
+  "remote": true,
+  "score": 8,
+  "source": "Digipreneur - Software & IT (remote)",
+  "title": "Quality Engineer (Automation JS/TS) - Software Industry",
+  "track": "automation",
+  "url": "https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=112582"
  },
  "f3aee626b220": {
   "company": "(Digipreneur)",
