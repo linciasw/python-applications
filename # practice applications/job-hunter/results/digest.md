@@ -1,11 +1,9 @@
-**3 new ICT job(s) found** on 2026-12-08.
+**2 new ICT job(s) found** on 2026-12-09.
 
-- **[Business Intelligence Analyst](https://www.caribbeanjobs.com/Business-Intelligence-Analyst-Job-242756.aspx)** — (various) · Bermudez Group Limited  
-  score 9 · resume: *Data*
-- **[Quality Engineer (Automation JS/TS) - Software Industry](https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=112582)** — (Digipreneur) · Truelogic Latin America Full Time Via Truelogic · Nov 24 · remote  
-  score 8 · resume: *Automation / IT*
-- **[IT Support Level 1 & Client Intake Specialist](https://digipreneur.network/jobs/field/software-and-it/?dj_id=141315)** — (Digipreneur) · Freelance Latin America Venezuela, Bolivarian Republic of, Colombia +4 more Full Time Hour · remote  
-  score 5 · resume: *Automation / IT*
+- **[Software Engineer – Agentic SDLC](https://digipreneur.network/jobs/field/software-and-it/?dj_id=141631)** — (Digipreneur) · Jobsity Latin America Via Jobsity · Dec 7 · remote  
+  score 9 · resume: *Software*
+- **[Renal Ultrasound Specialist - Medical AI Evaluation](https://apply.workable.com/j/045F6695DB)** — Gramian Consulting Group · Italy (Remote) · 2026-12-09 · remote  
+  score 7 · resume: *Data*
 
 <details><summary>⚠️ Sources that failed today</summary>
 

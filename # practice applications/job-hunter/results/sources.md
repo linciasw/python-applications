@@ -1,18 +1,18 @@
-# Source status — 2026-12-08
+# Source status — 2026-12-09
 
 | Source | Type | Jobs read | Matches | Status |
 |---|---|---|---|---|
-| CaribbeanJobs - IT (Trinidad) | links | 11 | 5 | ✅ |
+| CaribbeanJobs - IT (Trinidad) | links | 12 | 5 | ✅ |
 | Google Jobs (Trinidad) | google_jobs | 0 | 0 | ❌ RuntimeError: SERPAPI_KEY not set - add it as a repo secret (test pushes skip this on purpose) |
 | First Citizens - ICT | successfactors | 0 | 0 | ✅ |
 | ANSA McAL | successfactors | 20 | 1 | ✅ |
 | Digicel | successfactors | 3 | 1 | ✅ |
 | Guardian Group | oracle_hcm | 33 | 0 | ✅ |
-| EmployTT (Government) | links | 8 | 0 | ✅ |
+| EmployTT (Government) | links | 10 | 0 | ✅ |
 | JobsTT | links | 10 | 0 | ✅ |
 | NGC | page_watch | 5 | 0 | ✅ |
 | JMMB | page_watch | 0 | 0 | ✅ |
-| Scotiabank | successfactors | 1 | 0 | ✅ |
+| Scotiabank | successfactors | 0 | 0 | ✅ |
 | Central Bank of T&T | page_watch | 0 | 0 | ✅ |
 | TTSEC | page_watch | 1 | 0 | ✅ |
 | Atlantic LNG | page_watch | 1 | 0 | ✅ |
@@ -54,23 +54,23 @@
 | Empirical | ashby | 7 | 0 | ✅ |
 | Aptura AI | ashby | 47 | 23 | ✅ |
 | Polygon Labs | ashby | 7 | 0 | ✅ |
-| Winona | ashby | 9 | 0 | ✅ |
+| Winona | ashby | 8 | 0 | ✅ |
 | RevenueCat | ashby | 9 | 1 | ✅ |
-| Kraken | ashby | 49 | 0 | ✅ |
-| Truelogic | ashby | 70 | 9 | ✅ |
-| Pragmatike | ashby | 65 | 0 | ✅ |
+| Kraken | ashby | 46 | 0 | ✅ |
+| Truelogic | ashby | 66 | 10 | ✅ |
+| Pragmatike | ashby | 68 | 0 | ✅ |
 | WeMatch | ashby | 9 | 0 | ✅ |
-| Wing Assistant | lever | 393 | 7 | ✅ |
-| Nortal | greenhouse | 23 | 1 | ✅ |
-| Gramian Consulting Group | workable | 221 | 96 | ✅ |
+| Wing Assistant | lever | 414 | 7 | ✅ |
+| Nortal | greenhouse | 26 | 1 | ✅ |
+| Gramian Consulting Group | workable | 227 | 97 | ✅ |
 | World Business Lenders | workable | 40 | 0 | ✅ |
-| Decentralized Masters | workable | 60 | 2 | ✅ |
-| SupportYourApp | workable | 398 | 41 | ✅ |
+| Decentralized Masters | workable | 55 | 2 | ✅ |
+| SupportYourApp | workable | 415 | 49 | ✅ |
 | WorkMotion | workable | 18 | 1 | ✅ |
-| Novakid School | recruitee | 14 | 2 | ✅ |
+| Novakid School | recruitee | 15 | 2 | ✅ |
 | Somnio Software | recruitee | 10 | 1 | ✅ |
-| 20four7VA | breezy | 109 | 7 | ✅ |
-| Miratech | smartrecruiters | 426 | 5 | ✅ |
+| 20four7VA | breezy | 109 | 6 | ✅ |
+| Miratech | smartrecruiters | 424 | 5 | ✅ |
 
 ## Check these by hand
 
