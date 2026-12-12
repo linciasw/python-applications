@@ -1,4 +1,4 @@
-# Source status — 2026-12-11
+# Source status — 2026-12-12
 
 | Source | Type | Jobs read | Matches | Status |
 |---|---|---|---|---|
@@ -8,7 +8,7 @@
 | ANSA McAL | successfactors | 20 | 1 | ✅ |
 | Digicel | successfactors | 3 | 1 | ✅ |
 | Guardian Group | oracle_hcm | 33 | 0 | ✅ |
-| EmployTT (Government) | links | 11 | 0 | ✅ |
+| EmployTT (Government) | links | 10 | 0 | ✅ |
 | JobsTT | links | 10 | 0 | ✅ |
 | NGC | page_watch | 5 | 0 | ✅ |
 | JMMB | page_watch | 0 | 0 | ✅ |
@@ -46,7 +46,7 @@
 | Caribbean Court of Justice (RJLSC) | page_watch | 0 | 0 | ✅ |
 | Ministry of Trade & Industry | page_watch | 13 | 0 | ✅ |
 | COSTAATT (CaribbeanJobs) | links | 0 | 0 | ✅ |
-| Energy Chamber job board | links | 1 | 0 | ✅ |
+| Energy Chamber job board | links | 0 | 0 | ✅ |
 | NES Fircroft (T&T) | links | 0 | 0 | ✅ |
 | Airswift (T&T) | links | 17 | 0 | ✅ |
 | Digipreneur - Software & IT (remote) | links | 100 | 24 | ✅ |

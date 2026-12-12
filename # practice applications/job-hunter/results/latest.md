@@ -1,8 +1,8 @@
-# Open ICT jobs — 2026-12-11
+# Open ICT jobs — 2026-12-12
 
 120 matching jobs open right now, best first. 🆕 = first seen today.
 
-## Software (55)
+## Software (54)
 
 - **[Junior Back-End Engineer - Management Solutions (LATAM)](https://jobs.ashbyhq.com/truelogic/06d0e38f-ae47-4e98-a821-69cd591c2719)** — Truelogic · LatAm (Remote) · 2026-12-10 · remote  
   score 14 · resume: *Software*
@@ -60,6 +60,8 @@
   score 9 · resume: *Software*
 - **[Implementation Engineer - Technology Industry](https://jobs.ashbyhq.com/truelogic/7d8d373d-9fc8-4e94-bac0-450bbdf5cdfb)** — Truelogic · Bogota (Remote) · 2026-10-01 · remote  
   score 9 · resume: *Software*
+- **[Power Platform Developer - Remote LATAM](https://digipreneur.network/jobs/field/software-and-it/?dj_page=3&dj_id=150061)** — (Digipreneur) · Switch Software Latin America Via Switch Software · Dec 8 · remote  
+  score 9 · resume: *Software*
 - **[Odoo Software Engineer](https://jobs.smartrecruiters.com/Miratech1/744000158513079)** — Miratech · Lviv, , Ukraine (Remote) · 2026-10-29 · remote  
   score 9 · resume: *Software*
 - **[Odoo Software Engineer](https://jobs.smartrecruiters.com/Miratech1/744000158513146)** — Miratech · Kyiv, , Ukraine (Remote) · 2026-10-29 · remote  
@@ -72,21 +74,17 @@
   score 9 · resume: *Software*
 - **[Software Engineer – Agentic SDLC](https://digipreneur.network/jobs/field/software-and-it/?dj_page=3&dj_id=141631)** — (Digipreneur) · Jobsity Latin America Via Jobsity · Dec 7 · remote  
   score 9 · resume: *Software*
+- **[Software Engineer, ChessKid](https://digipreneur.network/jobs/field/software-and-it/?dj_id=154907)** — (Digipreneur) · Chess.com Worldwide Full Time Via Chess.com · Dec 11 · remote  
+  score 9 · resume: *Software*
 - **[Implementation Engineer - Technology Industry](https://jobs.ashbyhq.com/truelogic/41f36397-4ff2-4635-ae47-16b7750a0025)** — Truelogic · São Paulo (Remote) · 2026-10-01 · remote  
   score 9 · resume: *Software*
 - **[Odoo Software Engineer](https://jobs.smartrecruiters.com/Miratech1/744000158511135)** — Miratech · Ivano-Frankivsk, , Ukraine (Remote) · 2026-10-29 · remote  
   score 9 · resume: *Software*
-- 🆕 **[Software Engineer, ChessKid](https://digipreneur.network/jobs/field/software-and-it/?dj_id=154907)** — (Digipreneur) · Chess.com Worldwide Full Time Via Chess.com · Dec 11 · remote  
-  score 9 · resume: *Software*
-- 🆕 **[Power Platform Developer - Remote LATAM](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=150061)** — (Digipreneur) · Switch Software Latin America Via Switch Software · Dec 8 · remote  
-  score 9 · resume: *Software*
+- **[Guidewire Developer /Remote LATAM](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=150059)** — (Digipreneur) · Switch Software Latin America Via Switch Software · Dec 8 · remote  
+  score 8 · resume: *Software*
 - **[Internal Developer Experience Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=148264)** — (Digipreneur) · ElevenLabs Worldwide Full Time Hours / timezone: - Comfortable owning ambiguous problems e · remote  
   score 8 · resume: *Software*
-- 🆕 **[Guidewire Developer /Remote LATAM](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=150059)** — (Digipreneur) · Switch Software Latin America Via Switch Software · Dec 8 · remote  
-  score 8 · resume: *Software*
-- **[Technical Support Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=125531)** — (Digipreneur) · Nooks Timezone-limited Full Time Hours / timezone: Employer timezone: Pacific Time Zone Vi · remote  
-  score 7 · resume: *Software*
-- 🆕 **[Solutions Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=3&dj_id=150057)** — (Digipreneur) · TensorPass Worldwide Full Time Via TensorPass · Dec 6 · remote  
+- **[Solutions Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=3&dj_id=150057)** — (Digipreneur) · TensorPass Worldwide Full Time Via TensorPass · Dec 6 · remote  
   score 7 · resume: *Software*
 - **[Security Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=129418)** — (Digipreneur) · Wynd Labs Worldwide Full Time Hours / timezone: Please note: This role requires a work sch · remote  
   score 5 · resume: *Software*
@@ -104,18 +102,18 @@
   score 5 · resume: *Software*
 - **[(fluent English) Cyber Threat Intelligence Analyst (remote)](https://apply.workable.com/j/7BB443E843)** — SupportYourApp · Morocco (Remote) · 2026-11-17 · remote  
   score 5 · resume: *Software*
+- **[Security Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=3&dj_id=150121)** — (Digipreneur) · TensorPass Worldwide Full Time Via TensorPass · Dec 6 · remote  
+  score 5 · resume: *Software*
 - **[(fluent English) Cyber Threat Intelligence Analyst (remote)](https://apply.workable.com/j/81D8EECEB1)** — SupportYourApp · Belgrade, Serbia (Remote) · 2026-11-17 · remote  
   score 5 · resume: *Software*
 - **[Application Security Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=145235)** — (Digipreneur) · Jeeves Latin America Full Time Via Jeeves · Dec 9 · remote  
   score 5 · resume: *Software*
 - **[(fluent English) Cyber Threat Intelligence Analyst (remote)](https://apply.workable.com/j/4BA81EB459)** — SupportYourApp · Plovdiv, Bulgaria (Remote) · 2026-11-17 · remote  
   score 5 · resume: *Software*
-- 🆕 **[[8SO] Security Engineer – Identity Security](https://digipreneur.network/jobs/field/software-and-it/?dj_id=152887)** — (Digipreneur) · Software Mind Latin America Full Time Via Software Mind · Dec 10 · remote  
-  score 5 · resume: *Software*
-- 🆕 **[Security Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=3&dj_id=150121)** — (Digipreneur) · TensorPass Worldwide Full Time Via TensorPass · Dec 6 · remote  
+- 🆕 **[[8SO] Security Engineer – Identity Security](https://digipreneur.network/jobs/field/software-and-it/?dj_id=155650)** — (Digipreneur) · Software Mind Latin America Full Time Hours / timezone: Time Zones: US Central & MountainT · remote  
   score 5 · resume: *Software*
 
-## Data (40)
+## Data (41)
 
 - **[Data Engineer - Open Application](https://jobs.ashbyhq.com/truelogic/89b43c11-b3aa-4e21-be12-6286fab7e0d8)** — Truelogic · LatAm (Remote) · 2025-01-15 · remote  
   score 14 · resume: *Data*
@@ -123,17 +121,19 @@
   score 9 · resume: *Data*
 - **[AI & Digital Transformation Specialists – UNV Talent Pool](https://www.caribbeanjobs.com/AI-Digital-Transformation-Specialists-UNV-Job-242033.aspx)** — (various) · United Nations Development Programme – United Nations  
   score 9 · resume: *Data*
+- **[Forward Deployed Engineer - Conversational AI & Fintech](https://jobs.ashbyhq.com/truelogic/47d1cb21-51a6-4859-a8f3-f91e7fdea29f)** — Truelogic · Bogota (Remote) · 2026-12-11 · remote  
+  score 9 · resume: *Data*
 - **[Analytics Engineer](https://jobs.ashbyhq.com/aleph/a0c00505-eb26-4f61-ab30-062ff38cfef4)** — Aleph · Americas (Remote) · 2026-09-05 · remote  
   score 9 · resume: *Data*
-- 🆕 **[Forward Deployed Engineer - Conversational AI & Fintech](https://jobs.ashbyhq.com/truelogic/47d1cb21-51a6-4859-a8f3-f91e7fdea29f)** — Truelogic · Bogota (Remote) · 2026-12-11 · remote  
-  score 9 · resume: *Data*
-- 🆕 **[Forward Deployed Engineer - Conversational AI & Fintech](https://jobs.ashbyhq.com/truelogic/5b1160a4-8dae-4f7c-8f5a-7f7b8a2dbb7d)** — Truelogic · Peru (Remote) · 2026-12-11 · remote  
+- **[Forward Deployed Engineer - Conversational AI & Fintech](https://jobs.ashbyhq.com/truelogic/5b1160a4-8dae-4f7c-8f5a-7f7b8a2dbb7d)** — Truelogic · Peru (Remote) · 2026-12-11 · remote  
   score 9 · resume: *Data*
 - **[Marketing Analytics AI Research Contributor](https://jobs.ashbyhq.com/aptura/2accfded-9a2d-4850-b267-917c81f9d523)** — Aptura AI · Global (Remote) · 2026-10-19 · remote  
   score 8 · resume: *Data*
 - **[AI Coach](https://careers.digicelgroup.com/job/Port-of-Spain-AI-Coach/1378818757/)** — Digicel · Port of Spain, TT  
   score 8 · resume: *Data*
 - **[Technical Localization Tester (AI/ML & Cybersecurity) – Website UAT](https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=129228)** — (Digipreneur) · Lilt Worldwide Contract Via Lilt · Dec 3 · remote  
+  score 8 · resume: *Data*
+- 🆕 **[Member of Technical Staff, ML Infrastructure](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=156513)** — (Digipreneur) · Rime Worldwide Full Time Via Rime · Dec 9 · remote  
   score 8 · resume: *Data*
 - **[Medical Oncologist - AI Clinical Reviewer](https://apply.workable.com/j/A244E271D4)** — Gramian Consulting Group · France (Remote) · 2026-12-03 · remote  
   score 7 · resume: *Data*
@@ -226,9 +226,9 @@
   score 8 · resume: *Automation / IT*
 - **[(1648) Staff Cloud Network Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_id=147298)** — (Digipreneur) · Nortal Latin America Via Nortal · Dec 10 · remote  
   score 6 · resume: *Automation / IT*
-- **[IT Infrastructure & Data Centre Specialists – UNV Talent Pool](https://www.caribbeanjobs.com/IT-Infrastructure-Data-Centre-Specialists-Job-242034.aspx)** — (various) · United Nations Development Programme – United Nations  
+- **[DevSecOps / Cloud Security Engineer – Remote LATAM](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=150060)** — (Digipreneur) · Switch Software Latin America Via Switch Software · Dec 8 · remote  
   score 6 · resume: *Automation / IT*
-- 🆕 **[DevSecOps / Cloud Security Engineer – Remote LATAM](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=150060)** — (Digipreneur) · Switch Software Latin America Via Switch Software · Dec 8 · remote  
+- **[IT Infrastructure & Data Centre Specialists – UNV Talent Pool](https://www.caribbeanjobs.com/IT-Infrastructure-Data-Centre-Specialists-Job-242034.aspx)** — (various) · United Nations Development Programme – United Nations  
   score 6 · resume: *Automation / IT*
 - **[IT Support Level 1 & Client Intake Specialist](https://digipreneur.network/jobs/field/software-and-it/?dj_page=3&dj_id=141315)** — (Digipreneur) · Freelance Latin America Venezuela, Bolivarian Republic of, Colombia +4 more Full Time Hour · remote  
   score 5 · resume: *Automation / IT*
@@ -236,7 +236,11 @@
   score 5 · resume: *Automation / IT*
 - **[System Engineer](https://www.caribbeanjobs.com/System-Engineer-Job-242091.aspx)** — (various) · Voice Outsourcing Ltd (Trinidad & Tobago)  
   score 5 · resume: *Automation / IT*
+- **[Information Technology Specialist (2 year Contract)](https://www.caribbeanjobs.com/Information-Technology-Specialist-2-year-Job-242934.aspx)** — (various) · Not disclosed Updated 11/12/2026 Mt.Hope/Curepe / Port-of-Spain / San Juan/Barataria Infor  
+  score 5 · resume: *Automation / IT*
 - **[IT Support Specialist](https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=132136)** — (Digipreneur) · Carrot Worldwide Full Time Pay listed Via Carrot · Dec 4 · remote  
+  score 5 · resume: *Automation / IT*
+- **[Azure Incident Response Room Builder (Contract paid per room - Full remote)](https://digipreneur.network/jobs/field/software-and-it/?dj_id=153935)** — (Digipreneur) · TryHackMe Worldwide Pay listed Via TryHackMe · Dec 11 · remote  
   score 5 · resume: *Automation / IT*
 - **[INFORMATION SYSTEMS OFFICER](https://untalent.org/jobs/information-systems-officer-386)** — (UN agencies) · UNCTAD - United Nations Conference on Trade and Development Port of Spain ( Trinidad & Tob  
   score 5 · resume: *Automation / IT*
@@ -245,8 +249,4 @@
 - **[T-CPT-11757 Web & IT Systems Administrator Virtual Assistant](https://20four7va.breezy.hr/p/53860fbb8fa5-t-cpt-11757-web-it-systems-administrator-virtual-assistant)** — 20four7VA · Worldwide (Remote) · 2026-11-10 · remote  
   score 5 · resume: *Automation / IT*
 - **[INFORMATION SYSTEMS ASSISTANT](https://untalent.org/jobs/information-systems-assistant-306)** — (UN agencies) · UNCTAD - United Nations Conference on Trade and Development Port of Spain ( Trinidad & Tob  
-  score 5 · resume: *Automation / IT*
-- 🆕 **[Information Technology Specialist (2 year Contract)](https://www.caribbeanjobs.com/Information-Technology-Specialist-2-year-Job-242934.aspx)** — (various) · Not disclosed Updated 11/12/2026 Mt.Hope/Curepe / Port-of-Spain / San Juan/Barataria Infor  
-  score 5 · resume: *Automation / IT*
-- 🆕 **[Azure Incident Response Room Builder (Contract paid per room - Full remote)](https://digipreneur.network/jobs/field/software-and-it/?dj_id=153935)** — (Digipreneur) · TryHackMe Worldwide Pay listed Via TryHackMe · Dec 11 · remote  
   score 5 · resume: *Automation / IT*
