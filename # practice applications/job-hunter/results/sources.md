@@ -1,18 +1,18 @@
-# Source status — 2026-12-10
+# Source status — 2026-12-11
 
 | Source | Type | Jobs read | Matches | Status |
 |---|---|---|---|---|
-| CaribbeanJobs - IT (Trinidad) | links | 14 | 5 | ✅ |
+| CaribbeanJobs - IT (Trinidad) | links | 14 | 6 | ✅ |
 | Google Jobs (Trinidad) | google_jobs | 0 | 0 | ❌ RuntimeError: SERPAPI_KEY not set - add it as a repo secret (test pushes skip this on purpose) |
 | First Citizens - ICT | successfactors | 0 | 0 | ✅ |
 | ANSA McAL | successfactors | 20 | 1 | ✅ |
 | Digicel | successfactors | 3 | 1 | ✅ |
 | Guardian Group | oracle_hcm | 33 | 0 | ✅ |
-| EmployTT (Government) | links | 8 | 0 | ✅ |
+| EmployTT (Government) | links | 11 | 0 | ✅ |
 | JobsTT | links | 10 | 0 | ✅ |
 | NGC | page_watch | 5 | 0 | ✅ |
 | JMMB | page_watch | 0 | 0 | ✅ |
-| Scotiabank | successfactors | 0 | 0 | ✅ |
+| Scotiabank | successfactors | 1 | 0 | ✅ |
 | Central Bank of T&T | page_watch | 0 | 0 | ✅ |
 | TTSEC | page_watch | 1 | 0 | ✅ |
 | Atlantic LNG | page_watch | 1 | 0 | ✅ |
@@ -49,28 +49,28 @@
 | Energy Chamber job board | links | 1 | 0 | ✅ |
 | NES Fircroft (T&T) | links | 0 | 0 | ✅ |
 | Airswift (T&T) | links | 17 | 0 | ✅ |
-| Digipreneur - Software & IT (remote) | links | 100 | 27 | ✅ |
-| Aleph | ashby | 21 | 2 | ✅ |
+| Digipreneur - Software & IT (remote) | links | 100 | 24 | ✅ |
+| Aleph | ashby | 22 | 2 | ✅ |
 | Empirical | ashby | 8 | 0 | ✅ |
 | Aptura AI | ashby | 47 | 23 | ✅ |
 | Polygon Labs | ashby | 7 | 0 | ✅ |
 | Winona | ashby | 8 | 0 | ✅ |
 | RevenueCat | ashby | 8 | 1 | ✅ |
 | Kraken | ashby | 46 | 0 | ✅ |
-| Truelogic | ashby | 72 | 14 | ✅ |
+| Truelogic | ashby | 87 | 15 | ✅ |
 | Pragmatike | ashby | 70 | 0 | ✅ |
 | WeMatch | ashby | 9 | 0 | ✅ |
 | Wing Assistant | lever | 413 | 7 | ✅ |
 | Nortal | greenhouse | 26 | 0 | ✅ |
 | Gramian Consulting Group | workable | 125 | 66 | ✅ |
 | World Business Lenders | workable | 41 | 0 | ✅ |
-| Decentralized Masters | workable | 55 | 2 | ✅ |
-| SupportYourApp | workable | 446 | 49 | ✅ |
-| WorkMotion | workable | 18 | 1 | ✅ |
-| Novakid School | recruitee | 16 | 2 | ✅ |
+| Decentralized Masters | workable | 49 | 0 | ✅ |
+| SupportYourApp | workable | 472 | 47 | ✅ |
+| WorkMotion | workable | 18 | 0 | ✅ |
+| Novakid School | recruitee | 17 | 2 | ✅ |
 | Somnio Software | recruitee | 10 | 1 | ✅ |
-| 20four7VA | breezy | 108 | 6 | ✅ |
-| Miratech | smartrecruiters | 410 | 5 | ✅ |
+| 20four7VA | breezy | 107 | 6 | ✅ |
+| Miratech | smartrecruiters | 406 | 5 | ✅ |
 
 ## Check these by hand
 
