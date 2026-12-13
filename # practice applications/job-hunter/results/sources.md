@@ -14,7 +14,7 @@
 | JMMB | page_watch | 0 | 0 | ✅ |
 | Scotiabank | successfactors | 1 | 0 | ✅ |
 | Central Bank of T&T | page_watch | 0 | 0 | ✅ |
-| TTSEC | page_watch | 1 | 0 | ✅ |
+| TTSEC | page_watch | 0 | 0 | ✅ |
 | Atlantic LNG | page_watch | 1 | 0 | ✅ |
 | Proman (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | Methanex Trinidad | page_watch | 3 | 0 | ✅ |
@@ -49,7 +49,7 @@
 | Energy Chamber job board | links | 0 | 0 | ✅ |
 | NES Fircroft (T&T) | links | 0 | 0 | ✅ |
 | Airswift (T&T) | links | 17 | 0 | ✅ |
-| Digipreneur - Software & IT (remote) | links | 100 | 24 | ✅ |
+| Digipreneur - Software & IT (remote) | links | 100 | 23 | ✅ |
 | Aleph | ashby | 22 | 2 | ✅ |
 | Empirical | ashby | 8 | 0 | ✅ |
 | Aptura AI | ashby | 47 | 23 | ✅ |
@@ -65,7 +65,7 @@
 | Gramian Consulting Group | workable | 125 | 66 | ✅ |
 | World Business Lenders | workable | 41 | 0 | ✅ |
 | Decentralized Masters | workable | 49 | 0 | ✅ |
-| SupportYourApp | workable | 472 | 47 | ✅ |
+| SupportYourApp | workable | 466 | 47 | ✅ |
 | WorkMotion | workable | 18 | 0 | ✅ |
 | Novakid School | recruitee | 17 | 2 | ✅ |
 | Somnio Software | recruitee | 10 | 1 | ✅ |

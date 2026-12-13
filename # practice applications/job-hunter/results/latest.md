@@ -94,6 +94,8 @@
   score 5 · resume: *Software*
 - **[Offensive Security Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=129022)** — (Digipreneur) · Eneba Worldwide Full Time Via Eneba · Dec 3 · remote  
   score 5 · resume: *Software*
+- 🆕 **[[8SO] Security Engineer – Identity Security](https://digipreneur.network/jobs/field/software-and-it/?dj_id=155650)** — (Digipreneur) · Software Mind Latin America Full Time Hours / timezone: Time Zones: US Central & MountainT · remote  
+  score 5 · resume: *Software*
 - **[(fluent English) Cyber Threat Intelligence Analyst (remote)](https://apply.workable.com/j/F67C3994FD)** — SupportYourApp · Tiranë, Albania (Remote) · 2026-11-17 · remote  
   score 5 · resume: *Software*
 - **[QA Engineer (Freelance - 40 hrs/wk)](https://jobs.lever.co/getwingapp/b2448638-9daf-4174-a2f1-31b965b6623e)** — Wing Assistant · Pakistan (Remote) · 2026-07-23 · remote  
@@ -109,8 +111,6 @@
 - **[Application Security Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=145235)** — (Digipreneur) · Jeeves Latin America Full Time Via Jeeves · Dec 9 · remote  
   score 5 · resume: *Software*
 - **[(fluent English) Cyber Threat Intelligence Analyst (remote)](https://apply.workable.com/j/4BA81EB459)** — SupportYourApp · Plovdiv, Bulgaria (Remote) · 2026-11-17 · remote  
-  score 5 · resume: *Software*
-- 🆕 **[[8SO] Security Engineer – Identity Security](https://digipreneur.network/jobs/field/software-and-it/?dj_id=155650)** — (Digipreneur) · Software Mind Latin America Full Time Hours / timezone: Time Zones: US Central & MountainT · remote  
   score 5 · resume: *Software*
 
 ## Data (41)
@@ -131,9 +131,9 @@
   score 8 · resume: *Data*
 - **[AI Coach](https://careers.digicelgroup.com/job/Port-of-Spain-AI-Coach/1378818757/)** — Digicel · Port of Spain, TT  
   score 8 · resume: *Data*
-- **[Technical Localization Tester (AI/ML & Cybersecurity) – Website UAT](https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=129228)** — (Digipreneur) · Lilt Worldwide Contract Via Lilt · Dec 3 · remote  
-  score 8 · resume: *Data*
 - 🆕 **[Member of Technical Staff, ML Infrastructure](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=156513)** — (Digipreneur) · Rime Worldwide Full Time Via Rime · Dec 9 · remote  
+  score 8 · resume: *Data*
+- **[Technical Localization Tester (AI/ML & Cybersecurity) – Website UAT](https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=129228)** — (Digipreneur) · Lilt Worldwide Contract Via Lilt · Dec 3 · remote  
   score 8 · resume: *Data*
 - **[Medical Oncologist - AI Clinical Reviewer](https://apply.workable.com/j/A244E271D4)** — Gramian Consulting Group · France (Remote) · 2026-12-03 · remote  
   score 7 · resume: *Data*
