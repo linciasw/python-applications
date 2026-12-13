@@ -1,4 +1,4 @@
-# Source status — 2026-12-12
+# Source status — 2026-12-13
 
 | Source | Type | Jobs read | Matches | Status |
 |---|---|---|---|---|
@@ -8,13 +8,13 @@
 | ANSA McAL | successfactors | 20 | 1 | ✅ |
 | Digicel | successfactors | 3 | 1 | ✅ |
 | Guardian Group | oracle_hcm | 33 | 0 | ✅ |
-| EmployTT (Government) | links | 10 | 0 | ✅ |
+| EmployTT (Government) | links | 7 | 0 | ✅ |
 | JobsTT | links | 10 | 0 | ✅ |
 | NGC | page_watch | 5 | 0 | ✅ |
 | JMMB | page_watch | 0 | 0 | ✅ |
 | Scotiabank | successfactors | 1 | 0 | ✅ |
 | Central Bank of T&T | page_watch | 0 | 0 | ✅ |
-| TTSEC | page_watch | 0 | 0 | ✅ |
+| TTSEC | page_watch | 1 | 0 | ✅ |
 | Atlantic LNG | page_watch | 1 | 0 | ✅ |
 | Proman (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | Methanex Trinidad | page_watch | 3 | 0 | ✅ |
@@ -48,8 +48,8 @@
 | COSTAATT (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | Energy Chamber job board | links | 0 | 0 | ✅ |
 | NES Fircroft (T&T) | links | 0 | 0 | ✅ |
-| Airswift (T&T) | links | 17 | 0 | ✅ |
-| Digipreneur - Software & IT (remote) | links | 100 | 23 | ✅ |
+| Airswift (T&T) | links | 16 | 0 | ✅ |
+| Digipreneur - Software & IT (remote) | links | 100 | 33 | ✅ |
 | Aleph | ashby | 22 | 2 | ✅ |
 | Empirical | ashby | 8 | 0 | ✅ |
 | Aptura AI | ashby | 47 | 23 | ✅ |
@@ -66,7 +66,7 @@
 | World Business Lenders | workable | 41 | 0 | ✅ |
 | Decentralized Masters | workable | 49 | 0 | ✅ |
 | SupportYourApp | workable | 466 | 47 | ✅ |
-| WorkMotion | workable | 18 | 0 | ✅ |
+| WorkMotion | workable | 43 | 3 | ✅ |
 | Novakid School | recruitee | 17 | 2 | ✅ |
 | Somnio Software | recruitee | 10 | 1 | ✅ |
 | 20four7VA | breezy | 107 | 6 | ✅ |
