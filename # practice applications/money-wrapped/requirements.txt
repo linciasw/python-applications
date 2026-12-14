@@ -1,0 +1,2 @@
+# Used by Render (or any host): installs this project with web + AI extras.
+.[web,ai]

@@ -1,0 +1,26 @@
+# Rough reference prices in TTD for "what if" comparisons.
+# These are fun estimates, not quotes. Update them yourself now and then.
+- name: "a return flight to Miami"
+  price: 3500
+- name: "a weekend in Tobago"
+  price: 2500
+- name: "a new mid-range phone"
+  price: 4500
+- name: "a Carnival costume"
+  price: 5000
+- name: "a year of Netflix"
+  price: 1300
+- name: "a PS5"
+  price: 4200
+- name: "150 doubles"
+  price: 1050
+- name: "a return flight to New York"
+  price: 5500
+- name: "a fete-ticket package for Carnival week"
+  price: 2800
+- name: "a new laptop"
+  price: 7500
+- name: "a 7-day cruise for two"
+  price: 18000
+- name: "a used car"
+  price: 60000

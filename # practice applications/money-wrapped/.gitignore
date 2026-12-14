@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Secrets
+.env
+
+# PRIVATE DATA: real statements never leave your machine
+data/private/
+# statement PDFs anywhere under data/ (docs/ PDFs are fine to commit)
+data/**/*.pdf
+
+# Local caches (AI answers etc.)
+cache/
+
+# Editors / OS
+.vscode/
+.DS_Store

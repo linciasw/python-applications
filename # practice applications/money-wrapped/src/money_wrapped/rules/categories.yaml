@@ -1,0 +1,26 @@
+# Category -> keywords. A keyword matches if it appears in the friendly
+# merchant name OR the cleaned description (case-insensitive).
+# Rules are checked top to bottom; the first match wins, so put more
+# specific categories first. Category names must match models.Category.
+
+Income: ["SALARY", "PAYROLL", "DIRECT DEPOSIT", "PENSION", "DIVIDEND", "INTEREST PAID"]
+Transfers: ["TRANSFER", "TFR", "STANDING ORDER SAVINGS", "TO SAVINGS", "FROM SAVINGS", "WIPAY", "ENDCASH"]
+Fees: ["SERVICE CHARGE", "FEE", "COMMISSION", "OVERDRAFT INTEREST"]
+Cash: ["ATM", "CASH WITHDRAWAL", "CASH ADVANCE"]
+Subscriptions: ["NETFLIX", "SPOTIFY", "APPLE", "DISNEY+", "YOUTUBE", "AMAZON PRIME", "CHATGPT",
+                "CLAUDE", "PLAYSTATION", "XBOX", "ICLOUD", "GOOGLE STORAGE", "CANVA", "ADOBE"]
+Bills & Utilities: ["T&TEC", "WASA", "FLOW", "DIGICEL", "BMOBILE", "RENT", "INSURANCE", "MORTGAGE",
+                    "LOAN PAYMENT", "AMPLIA"]
+Doubles & Street Food: ["DOUBLES", "ROTI", "BAKE AND SHARK", "CORN SOUP", "PHOLOURIE"]
+Groceries: ["MASSY STORES", "PRICESMART", "XTRA FOODS", "JTA", "HI-LO", "PENNYWISE", "SUPERMARKET",
+            "GROCERY", "PARKING LOT MARKET"]
+Health & Pharmacy: ["PHARMACY", "SUPERPHARM", "CLINIC", "HOSPITAL", "MEDICAL", "DENTAL", "LAB"]
+Eating Out: ["KFC", "ROYAL CASTLE", "PIZZA", "TGI FRIDAYS", "PASSAGE TO ASIA", "SUBWAY", "STARBUCKS",
+             "RESTAURANT", "BAR", "GRILL", "CAFE", "BURGER", "CHICKEN", "WINGS", "SUSHI", "UBER EATS",
+             "FOODDROP", "BOOKIT"]
+Fuel: ["NP SERVICE", "UNIPET", "PETROLEUM", "GAS STATION", "FUEL"]
+Transport: ["TTRS", "UBER", "TAXI", "PARKING", "PTSC", "WATER TAXI", "TOLL"]
+Entertainment: ["MOVIETOWNE", "CINEMA", "CINEMAS", "CARIBBEAN CINEMAS", "TRIBE", "FETE", "ISLAND E TICKET", "TICKET", "CONCERT",
+                "BOWLING", "STEAM GAMES"]
+Shopping: ["COURTS", "PAYLESS", "SHEIN", "AMAZON", "TEMU", "ALIEXPRESS", "EBAY", "TRUE VALUE",
+           "SINGER", "MALL", "BOUTIQUE", "STORE"]
