@@ -65,7 +65,7 @@
 | Gramian Consulting Group | workable | 125 | 66 | ✅ |
 | World Business Lenders | workable | 41 | 0 | ✅ |
 | Decentralized Masters | workable | 49 | 0 | ✅ |
-| SupportYourApp | workable | 466 | 47 | ✅ |
+| SupportYourApp | workable | 461 | 47 | ✅ |
 | WorkMotion | workable | 43 | 3 | ✅ |
 | Novakid School | recruitee | 17 | 2 | ✅ |
 | Somnio Software | recruitee | 10 | 1 | ✅ |
