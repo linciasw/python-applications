@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Money Wrapped</title>
+  <meta name="description" content="Spotify Wrapped for your bank statement. Your year in money, told with jokes and real charts. Nothing is stored.">
+  <meta name="theme-color" content="#1B1446">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧾</text></svg>">
+  <link rel="preload" href="/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ============ LANDING ============ -->
+  <main id="main">
+    <section id="landing" class="view night" aria-labelledby="hero-title">
+      <header class="brand">Money Wrapped</header>
+
+      <div class="hero">
+        <div class="hero-copy">
+          <h1 id="hero-title">Your bank saw everything you did this year.</h1>
+          <p class="lede">Upload your statement and get the story back: your spending personality, your most loyal spot, your wildest day, and the charts behind it all.</p>
+
+          <form id="upload-form" class="drop" novalidate>
+            <input id="file" type="file" accept=".csv,text/csv" hidden>
+            <label for="file" class="drop-zone" id="drop-zone">
+              <span class="drop-title">Drop your statement CSV here</span>
+              <span class="drop-sub" id="file-name">or tap to choose a file</span>
+            </label>
+            <label class="ai-toggle" id="ai-toggle" hidden>
+              <input type="checkbox" id="use-ai">
+              Use AI for shops the rules don't recognise (sends shop names only)
+            </label>
+            <div class="actions">
+              <button type="submit" class="btn btn-hot" id="wrap-btn" disabled>Wrap my year</button>
+              <button type="button" class="btn btn-ghost" id="sample-btn">Try a sample year</button>
+            </div>
+            <p class="error" id="upload-error" role="alert" hidden></p>
+          </form>
+
+          <p class="privacy">Your statement is read in memory and thrown away when the page has your results. No accounts, no database, nothing saved.</p>
+          <details class="howto">
+            <summary>How do I get a CSV from my bank?</summary>
+            <p>Log in to online banking, open your account history, choose a date range (a full year works best), then look for <strong>Export</strong> or <strong>Download</strong> and pick <strong>CSV</strong>. PDF statements aren't supported yet.</p>
+          </details>
+        </div>
+
+        <div class="receipt-slot" aria-hidden="true">
+          <div class="receipt" id="hero-receipt">
+            <p class="r-head">MONEY WRAPPED<br>STATEMENT OF YOUR YEAR</p>
+            <p class="r-rule">--------------------------------</p>
+            <p class="r-row"><span>DOUBLES (x194)</span><span>4,176.00</span></p>
+            <p class="r-row"><span>"QUICK" PRICESMART RUN</span><span>612.40</span></p>
+            <p class="r-row"><span>NETFLIX, AGAIN</span><span>108.35</span></p>
+            <p class="r-row"><span>FETE WEEK, NO REGRETS</span><span>4,452.00</span></p>
+            <p class="r-row"><span>SUBSCRIPTIONS FORGOTTEN</span><span>3</span></p>
+            <p class="r-rule">--------------------------------</p>
+            <p class="r-row r-total"><span>PERSONALITY</span><span>WEEKEND<br>WARRIOR</span></p>
+            <p class="r-rule">--------------------------------</p>
+            <p class="r-foot">THANK YOU FOR SPENDING<br>COME AGAIN NEXT FRIDAY</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LOADING ============ -->
+    <section id="loading" class="view night center" hidden aria-live="polite">
+      <div class="printing" aria-hidden="true"><div class="paper"></div></div>
+      <p class="loading-text">Printing your year…</p>
+    </section>
+
+    <!-- ============ STORY ============ -->
+    <section id="story" class="view story" hidden aria-roledescription="carousel" aria-label="Your Money Wrapped story">
+      <div class="progress" id="progress"></div>
+      <button class="story-close" id="story-close" aria-label="Close story">✕</button>
+      <article class="slide" id="slide" aria-live="polite"></article>
+      <button class="tap tap-prev" id="tap-prev" aria-label="Previous slide"></button>
+      <button class="tap tap-next" id="tap-next" aria-label="Next slide"></button>
+      <div class="story-end" id="story-end" hidden>
+        <div class="card-preview">
+          <img id="card-img" alt="Your shareable Money Wrapped card">
+        </div>
+        <div class="theme-pick" role="radiogroup" aria-label="Card colours" id="theme-pick"></div>
+        <div class="end-actions">
+          <a class="btn btn-hot" id="card-download" download="money-wrapped.png">Download card</a>
+          <button class="btn btn-ghost" data-go="nerd">See the numbers</button>
+          <button class="btn btn-ghost" data-go="roast">Roast me</button>
+        </div>
+      </div>
+      <p class="sample-flag" id="sample-flag" hidden>Sample data from a made-up person</p>
+    </section>
+
+    <!-- ============ NERD MODE ============ -->
+    <section id="nerd" class="view paper" hidden aria-labelledby="nerd-title">
+      <nav class="topbar">
+        <button class="link" data-go="story">Back to the story</button>
+        <button class="link" data-go="roast">Roast me</button>
+        <button class="link" data-go="landing">Start over</button>
+      </nav>
+      <header class="statement-head">
+        <h2 id="nerd-title">The numbers</h2>
+        <p id="nerd-period"></p>
+      </header>
+
+      <div class="totals" id="totals"></div>
+
+      <div class="tabs" role="tablist" aria-label="Nerd Mode sections">
+        <button role="tab" aria-selected="true" aria-controls="tab-flow" id="t-flow">Money flow</button>
+        <button role="tab" aria-selected="false" aria-controls="tab-time" id="t-time">Time patterns</button>
+        <button role="tab" aria-selected="false" aria-controls="tab-recurring" id="t-recurring">Recurring &amp; odd</button>
+        <button role="tab" aria-selected="false" aria-controls="tab-data" id="t-data">Transactions</button>
+      </div>
+
+      <div role="tabpanel" id="tab-flow" aria-labelledby="t-flow">
+        <div class="chart" id="c-sankey"></div>
+        <div class="chart" id="c-categories"></div>
+        <div class="chart" id="c-drift"></div>
+      </div>
+      <div role="tabpanel" id="tab-time" aria-labelledby="t-time" hidden>
+        <div class="chart" id="c-heatmap"></div>
+        <div class="chart" id="c-weekday"></div>
+        <div class="chart" id="c-payday"></div>
+        <div class="chart" id="c-monthly"></div>
+        <div class="chart" id="c-balance"></div>
+        <p class="note" id="burn-rate"></p>
+      </div>
+      <div role="tabpanel" id="tab-recurring" aria-labelledby="t-recurring" hidden>
+        <h3>Subscriptions</h3>
+        <div class="table-wrap" id="subs-table"></div>
+        <h3>Every recurring payment</h3>
+        <div class="table-wrap" id="recurring-table"></div>
+        <h3>Charges that broke the pattern</h3>
+        <div class="table-wrap" id="anomaly-table"></div>
+      </div>
+      <div role="tabpanel" id="tab-data" aria-labelledby="t-data" hidden>
+        <p class="note" id="coverage"></p>
+        <div class="data-tools">
+          <label class="search">
+            <span class="visually-hidden">Search transactions</span>
+            <input type="search" id="txn-search" placeholder="Search shops or categories">
+          </label>
+          <button class="btn btn-ink" id="csv-download">Download cleaned CSV</button>
+        </div>
+        <div class="table-wrap tall" id="txn-table"></div>
+        <details class="note" id="parse-errors" hidden><summary></summary><ul></ul></details>
+      </div>
+    </section>
+
+    <!-- ============ ROAST ============ -->
+    <section id="roast" class="view night" hidden aria-labelledby="roast-title">
+      <nav class="topbar">
+        <button class="link" data-go="story">Back to the story</button>
+        <button class="link" data-go="nerd">See the numbers</button>
+        <button class="link" data-go="landing">Start over</button>
+      </nav>
+      <div class="roast-wrap">
+        <h2 id="roast-title">Roast my spending</h2>
+        <p class="lede">Jokes about your habits. Never about your income, debt, or you as a person.</p>
+        <div class="tones" role="radiogroup" aria-label="How spicy">
+          <button role="radio" aria-checked="false" data-tone="gentle">Gentle</button>
+          <button role="radio" aria-checked="true" data-tone="honest">Honest</button>
+          <button role="radio" aria-checked="false" data-tone="savage">Savage</button>
+        </div>
+        <label class="ai-toggle" id="roast-ai-toggle" hidden>
+          <input type="checkbox" id="roast-ai"> Write a fresh one with AI (sends personality, top shops and category percentages only)
+        </label>
+        <button class="btn btn-hot" id="roast-btn">Roast me</button>
+        <div class="roast-card" id="roast-card" hidden aria-live="polite">
+          <div id="roast-lines"></div>
+          <p class="roast-kind" id="roast-compliment"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Plotly is served by our own server (from the Python plotly package): no third-party requests. -->
+  <script src="/vendor/plotly.min.js" defer></script>
+  <script src="/app.js" defer></script>
+</body>
+</html>

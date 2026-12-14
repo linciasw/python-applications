@@ -1,0 +1,28 @@
+name: money-wrapped tests
+
+on:
+  push:
+    paths:
+      - "# practice applications/money-wrapped/**"
+      - ".github/workflows/money-wrapped-tests.yml"
+  pull_request:
+    paths:
+      - "# practice applications/money-wrapped/**"
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: "# practice applications/money-wrapped"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install -e ".[dev,web]"
+      - name: Test
+        run: pytest -q

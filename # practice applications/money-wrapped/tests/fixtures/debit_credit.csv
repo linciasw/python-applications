@@ -1,0 +1,10 @@
+Account Statement - TEST
+Account: ****1234
+
+Transaction Date,Description,Debit,Credit,Balance
+02/03/2026,POS 4471 MASSY STR #12,"1,250.00",,"8,750.00"
+05/03/2026,SALARY ACME TRADING LTD,,"14,500.00","23,250.00"
+13/03/2026,NETFLIX.COM,98.50,,"23,151.50"
+not a date,junk row,1.00,,
+14/03/2026,BAD AMOUNT ROW,abc,,
+Closing Balance,,,,"23,151.50"

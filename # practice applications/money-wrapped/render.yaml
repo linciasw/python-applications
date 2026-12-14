@@ -1,0 +1,18 @@
+# Deploy on Render (https://render.com): New > Blueprint > pick this repo.
+# Render looks for render.yaml at the repo root, so when deploying, copy this file
+# to the root of python-applications (rootDir below already points at this folder).
+services:
+  - type: web
+    name: money-wrapped
+    runtime: python
+    rootDir: "# practice applications/money-wrapped"   # the app lives in this subfolder
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn money_wrapped.api:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      # Optional: add ANTHROPIC_API_KEY in the Render dashboard to turn on AI features.
+      - key: ANTHROPIC_API_KEY
+        sync: false
