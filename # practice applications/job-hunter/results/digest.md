@@ -1,25 +1,19 @@
-**10 new ICT job(s) found** on 2026-12-16.
+**7 new ICT job(s) found** on 2026-12-16.
 
-- **[[8SN] Software Engineer HRSD L3 Support](https://digipreneur.network/jobs/field/software-and-it/?dj_id=162750)** — (Digipreneur) · Software Mind Full Time Pay not disclosed 3–5 years Skills · JavaScript Hours / timezone:  · remote  
+- **[PHP Developer (Flex-Time) (Remote/Global)](https://digipreneur.network/jobs/field/software-and-it/?dj_page=3&dj_id=73883)** — (Digipreneur) · Motu Novu $35-$50/hour Paid Flexible hours Skills · PHP · HTML · CSS Via Motu Novu LLC · D · remote  
+  score 10 · resume: *Software*
+- **[Front-End Developer (Flex-Time) (Remote/Global)](https://digipreneur.network/jobs/field/software-and-it/?dj_page=3&dj_id=73928)** — (Digipreneur) · Motu Novu $35-$50/hour Paid Flexible hours Skills · React · PHP · TypeScript Via Motu Novu · remote  
+  score 10 · resume: *Software*
+- **[[8SN] Software Engineer HRSD L3 Support](https://digipreneur.network/jobs/field/software-and-it/?dj_id=163420)** — (Digipreneur) · Software Mind Full Time Pay not disclosed 3–5 years Skills · JavaScript Hours / timezone:  · remote  
   score 9 · resume: *Software*
-- **[Software Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_id=162903)** — (Digipreneur) · Aspenview Technology Partners Pay not disclosed Skills · Microsoft Azure · AWS Via Aspenvi · remote  
+- **[Full-Stack Engineer (React and Python)](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=163197)** — (Digipreneur) · Miratech Full Time Paid 6–10 years Skills · React · Python · AWS Via Miratech · Dec 15 · remote  
   score 9 · resume: *Software*
-- **[Frontend Engineer (React+TypeScript)](https://digipreneur.network/jobs/field/software-and-it/?dj_id=162737)** — (Digipreneur) · Jobsity Pay not disclosed 3–5 years Skills · React · TypeScript · JavaScript Hours / timez · remote  
+- **[AI-Native Game Developer or Artist](https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=142821)** — (Digipreneur) · fal Full Time Pay not disclosed Skills · Python Via fal · Dec 8 · remote  
   score 9 · resume: *Software*
-- **[[8GS] DevOps Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_id=161735)** — (Digipreneur) · Software Mind Full Time Pay not disclosed Skills · Microsoft Azure · Python Via Software M · remote  
+- **[Site Reliability Engineer II](https://digipreneur.network/jobs/field/software-and-it/?dj_id=163930)** — (Digipreneur) · Backblaze External Website Pay not disclosed 1–2 years Skills · AWS · Python · Kubernetes  · remote  
   score 8 · resume: *Automation / IT*
-- **[IBM Maximo Developer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=162334)** — (Digipreneur) · Inabia Software & Consulting Inc. Other Pay not disclosed Skills · SAP · SQL Via Inabia So · remote  
-  score 8 · resume: *Software*
-- **[DevOps / Site Reliability Engineer](https://somniosoftware.recruitee.com/o/devops-site-reliability-engineer)** — Somnio Software · Remote job · 2026-12-15 · remote  
-  score 8 · resume: *Automation / IT*
-- **[Data & AI Engineer (Mid)](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=161649)** — (Digipreneur) · Digital Forms Contract Pay not disclosed 1–2 years Skills · SaaS · Python · SQL Via Digita · remote  
-  score 7 · resume: *Data*
-- **[AWS Engineer (Systems Engineer)](https://digipreneur.network/jobs/field/software-and-it/?dj_id=162425)** — (Digipreneur) · Workana Full Time Pay not disclosed 3–5 years Skills · AWS · Microsoft Azure · SQL Hours / · remote  
-  score 6 · resume: *Automation / IT*
-- **[Information, Communication and Technology (ICT) Technician](https://jobstt.com/job/information-communication-and-technology-ict-technician)** — (various) · Information Technology Permanent Full Time Trinidad and Tobago 12/14/2026 Undisclosed Feat  
-  score 5 · resume: *Automation / IT*
-- **[Security Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=161639)** — (Digipreneur) · Digital Forms Contract Pay not disclosed 3–5 years Skills · SaaS · AWS · ChatGPT Via Digit · remote  
-  score 5 · resume: *Software*
+- **[Junior DevOps Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_id=163196)** — (Digipreneur) · Miratech Full Time Entry-level Paid 1–2 years Skills · AWS · Kubernetes · Python Hours / t · remote  
+  score 7 · resume: *Automation / IT*
 
 <details><summary>⚠️ Sources that failed today</summary>
 
