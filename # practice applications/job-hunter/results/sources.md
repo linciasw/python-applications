@@ -1,11 +1,11 @@
-# Source status — 2026-12-16
+# Source status — 2026-12-17
 
 | Source | Type | Jobs read | Matches | Status |
 |---|---|---|---|---|
-| CaribbeanJobs - IT (Trinidad) | links | 8 | 4 | ✅ |
+| CaribbeanJobs - IT (Trinidad) | links | 7 | 4 | ✅ |
 | Google Jobs (Trinidad) | google_jobs | 0 | 0 | ❌ RuntimeError: SERPAPI_KEY not set - add it as a repo secret (test pushes skip this on purpose) |
 | First Citizens - ICT | successfactors | 0 | 0 | ✅ |
-| ANSA McAL | successfactors | 20 | 1 | ✅ |
+| ANSA McAL | successfactors | 20 | 0 | ✅ |
 | Digicel | successfactors | 10 | 0 | ✅ |
 | Guardian Group | oracle_hcm | 36 | 0 | ✅ |
 | EmployTT (Government) | links | 20 | 1 | ✅ |
@@ -49,28 +49,28 @@
 | Energy Chamber job board | links | 0 | 0 | ✅ |
 | NES Fircroft (T&T) | links | 0 | 0 | ✅ |
 | Airswift (T&T) | links | 17 | 0 | ✅ |
-| Digipreneur - Software & IT (remote) | links | 100 | 28 | ✅ |
+| Digipreneur - Software & IT (remote) | links | 100 | 25 | ✅ |
 | Aleph | ashby | 22 | 2 | ✅ |
 | Empirical | ashby | 8 | 0 | ✅ |
 | Aptura AI | ashby | 47 | 23 | ✅ |
 | Polygon Labs | ashby | 7 | 0 | ✅ |
 | Winona | ashby | 7 | 0 | ✅ |
 | RevenueCat | ashby | 9 | 1 | ✅ |
-| Kraken | ashby | 45 | 0 | ✅ |
+| Kraken | ashby | 44 | 0 | ✅ |
 | Truelogic | ashby | 75 | 12 | ✅ |
-| Pragmatike | ashby | 73 | 0 | ✅ |
+| Pragmatike | ashby | 76 | 0 | ✅ |
 | WeMatch | ashby | 10 | 0 | ✅ |
-| Wing Assistant | lever | 409 | 7 | ✅ |
-| Nortal | greenhouse | 22 | 0 | ✅ |
-| Gramian Consulting Group | workable | 120 | 66 | ✅ |
+| Wing Assistant | lever | 410 | 7 | ✅ |
+| Nortal | greenhouse | 21 | 0 | ✅ |
+| Gramian Consulting Group | workable | 116 | 67 | ✅ |
 | World Business Lenders | workable | 39 | 0 | ✅ |
 | Decentralized Masters | workable | 49 | 0 | ✅ |
-| SupportYourApp | workable | 432 | 30 | ✅ |
-| WorkMotion | workable | 32 | 0 | ✅ |
-| Novakid School | recruitee | 14 | 2 | ✅ |
-| Somnio Software | recruitee | 11 | 1 | ✅ |
-| 20four7VA | breezy | 109 | 6 | ✅ |
-| Miratech | smartrecruiters | 378 | 5 | ✅ |
+| SupportYourApp | workable | 409 | 30 | ✅ |
+| WorkMotion | workable | 45 | 3 | ✅ |
+| Novakid School | recruitee | 13 | 1 | ✅ |
+| Somnio Software | recruitee | 10 | 1 | ✅ |
+| 20four7VA | breezy | 108 | 6 | ✅ |
+| Miratech | smartrecruiters | 377 | 5 | ✅ |
 
 ## Check these by hand
 
