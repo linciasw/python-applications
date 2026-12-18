@@ -5,7 +5,7 @@ page_watch  - unstructured careers pages: report links that look like vacancies
               (PDF adverts, "vacancy"/"career opportunity" posts, ICT job titles).
 headings    - every job is a heading on one page with no link of its own (e.g. TRINRE).
               `title_selector` picks the headings (default "h4"); the job URL is the
-              page plus #job-title, and the text after the heading is the description.
+              page plus ?job_id=job-title, and the text after the heading is the description.
 """
 from __future__ import annotations
 
@@ -145,8 +145,6 @@ def parse_headings(html: str, page_url: str, cfg: dict) -> list[Job]:
     soup = BeautifulSoup(html, "html.parser")
     heads = [h for h in soup.select(cfg.get("title_selector", "h4"))
              if not h.find_parent(["footer", "header", "nav", "aside"])]
-    print(f"  [debug] {cfg['name']}: {len(html)} bytes, headings: "
-          f"{[_clean(h.get_text(' '))[:40] for h in heads]}", flush=True)
     jobs, seen = [], set()
     for i, h in enumerate(heads):
         title = _clean(h.get_text(" "))
@@ -164,7 +162,8 @@ def parse_headings(html: str, page_url: str, cfg: dict) -> list[Job]:
                 break
         desc = _clean(" ".join(parts))[len(title):]
         jobs.append(Job(title=title.title() if title.isupper() else title,
-                        url=f"{page_url.split('#')[0]}#{_slug(title)}",
+                        # job_id= keeps each job's ID distinct (IDs ignore #fragments)
+                        url=f"{page_url.split('#')[0]}?job_id={_slug(title)}#{_slug(title)}",
                         company=cfg.get("company", ""), source=cfg["name"], description=desc))
     return jobs
 

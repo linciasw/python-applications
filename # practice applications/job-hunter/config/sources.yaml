@@ -185,12 +185,14 @@ sources:
     location_search: Trinidad
 
   - name: American Airlines
-    type: successfactors
+    type: manual            # switch back to "successfactors" to retry; the settings below are ready
     design: unify           # newer SuccessFactors site; jobs come from a JSON API
     company: American Airlines
     base_url: https://jobs.aa.com
     location: filter
     location_search: Trinidad
+    url: https://jobs.aa.com/search/?q=&locationsearch=Trinidad
+    why: blocks automated access from GitHub's servers (403) - check by hand or set a job alert on the site
 
   - name: Liberty Latin America (Flow / C&W Business)
     type: manual

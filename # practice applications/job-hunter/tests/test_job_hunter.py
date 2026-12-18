@@ -121,7 +121,9 @@ def test_headings_parse_trinre():
     cfg = {"name": "TRINRE", "company": "TRINRE Insurance"}
     jobs = links.parse_headings(html, "https://www.trinre.com/job-opportunities/", cfg)
     assert [j.title for j in jobs] == ["Claims Analyst", "Systems Administrator"]
-    assert jobs[1].url == "https://www.trinre.com/job-opportunities/#systems-administrator"
+    assert jobs[1].url == ("https://www.trinre.com/job-opportunities/?job_id=systems-administrator"
+                           "#systems-administrator")
+    assert jobs[0].id != jobs[1].id
     assert "PowerShell" in jobs[1].description and "Windows" not in jobs[0].description
     assert S.score(jobs[1]) >= PROFILE["min_score"] and S.score(jobs[0]) < PROFILE["min_score"]
 

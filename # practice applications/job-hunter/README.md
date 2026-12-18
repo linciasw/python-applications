@@ -44,10 +44,11 @@ Add an entry to `config/sources.yaml`. Supported platforms:
 |---|---|---|
 | `workday` | `*.myworkdayjobs.com` | Shell, TransUnion |
 | `oracle_hcm` | `fa-*.oraclecloud.com/hcmUI/CandidateExperience` | Guardian Group |
-| `successfactors` | `careers.x.com/go/...` or `/search/?q=` | First Citizens, ANSA, Digicel, Scotiabank |
+| `successfactors` | `careers.x.com/go/...` or `/search/?q=` (newer sites where jobs load by JavaScript: add `design: unify`) | First Citizens, ANSA, Digicel, Scotiabank |
 | `icims` | `*.icims.com` | Liberty Latin America |
 | `links` | any page where each job is a link with a recognisable URL | CaribbeanJobs, EmployTT, JobsTT |
 | `page_watch` | plain careers page or PDF adverts | NGC, Republic, JMMB |
+| `headings` | every job is a heading on one page, with no link of its own (`title_selector`, default `h4`) | TRINRE |
 | `ashby` | `jobs.ashbyhq.com/{board}/...` | Aleph, RevenueCat, Kraken |
 | `lever` | `jobs.lever.co/{board}/...` | Wing Assistant |
 | `greenhouse` | `job-boards.greenhouse.io/{board}/jobs/...` | Nortal |
