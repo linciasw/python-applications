@@ -3,6 +3,9 @@
 links       - every job on the page is an <a> whose absolute URL matches `link_regex`.
 page_watch  - unstructured careers pages: report links that look like vacancies
               (PDF adverts, "vacancy"/"career opportunity" posts, ICT job titles).
+headings    - every job is a heading on one page with no link of its own (e.g. TRINRE).
+              `title_selector` picks the headings (default "h4"); the job URL is the
+              page plus #job-title, and the text after the heading is the description.
 """
 from __future__ import annotations
 
@@ -130,5 +133,42 @@ def fetch_page_watch(cfg: dict) -> list[Job]:
     out: dict[str, Job] = {}
     for url in cfg["urls"]:
         for j in parse_page_watch(http.get(url).text, url, cfg):
+            out.setdefault(j.id, j)
+    return list(out.values())
+
+
+def _slug(text: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+
+def parse_headings(html: str, page_url: str, cfg: dict) -> list[Job]:
+    soup = BeautifulSoup(html, "html.parser")
+    heads = soup.select(cfg.get("title_selector", "h4"))
+    jobs, seen = [], set()
+    for i, h in enumerate(heads):
+        title = _clean(h.get_text(" "))
+        if not title or len(title) > 120 or NAV_JUNK.match(title) or title.lower() in seen:
+            continue
+        seen.add(title.lower())
+        # Description: the text between this heading and the next one.
+        stop = heads[i + 1] if i + 1 < len(heads) else None
+        parts = []
+        for el in h.find_all_next(string=True):
+            if stop is not None and el in stop.descendants:
+                break
+            parts.append(el)
+            if sum(map(len, parts)) > 6000:
+                break
+        desc = _clean(" ".join(parts))[len(title):]
+        jobs.append(Job(title=title.title() if title.isupper() else title,
+                        url=f"{page_url.split('#')[0]}#{_slug(title)}",
+                        company=cfg.get("company", ""), source=cfg["name"], description=desc))
+    return jobs
+
+
+def fetch_headings(cfg: dict) -> list[Job]:
+    out: dict[str, Job] = {}
+    for url in cfg["urls"]:
+        for j in parse_headings(http.get(url).text, url, cfg):
             out.setdefault(j.id, j)
     return list(out.values())

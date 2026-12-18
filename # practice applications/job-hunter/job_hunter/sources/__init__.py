@@ -9,5 +9,6 @@ FETCHERS = {
     "google_jobs": google_jobs.fetch,
     "links": links.fetch_links,
     "page_watch": links.fetch_page_watch,
+    "headings": links.fetch_headings,
     **ats.FETCHERS,
 }

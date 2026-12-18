@@ -99,6 +99,34 @@ def test_successfactors_parse():
     assert jobs[0].location == "Port of Spain, TT"
 
 
+def test_successfactors_unify_parse():
+    data = {"totalJobs": 1, "jobSearchResult": [{"response": {
+        "id": 89663, "unifiedStandardTitle": "Representative, Reservations Sales - Trinidad and Tobago POS",
+        "urlTitle": "Representative%2C-Reservations-Sales-Trinidad-and-Tobago-POS",
+        "jobLocationShort": ["Port Of Spain, Trinidad and Tobago"], "unifiedStandardStart": "2026-11-25"}}]}
+    cfg = {"name": "American Airlines", "company": "American Airlines", "base_url": "https://jobs.aa.com"}
+    jobs, total = successfactors.parse_unify(data, cfg)
+    assert total == 1 and len(jobs) == 1
+    assert jobs[0].url == ("https://jobs.aa.com/job/Representative%2C-Reservations-Sales-"
+                           "Trinidad-and-Tobago-POS/89663-en_US/")
+    assert jobs[0].location == "Port Of Spain, Trinidad and Tobago"
+    assert successfactors._looks_unify('<script src="/services/recruiting/v1/x.js"></script>')
+    assert not successfactors._looks_unify('<tr class="data-row"></tr>')
+
+
+def test_headings_parse_trinre():
+    html = """<h3>Jobs</h3>
+    <div><h4><strong>CLAIMS ANALYST</strong></h4><p>Processes insurance claims.</p></div>
+    <div><h4><strong>Systems Administrator</strong></h4><p>Windows Server, Active Directory,
+      Microsoft 365 and PowerShell scripts.</p><form><option>Claims Analyst</option></form></div>"""
+    cfg = {"name": "TRINRE", "company": "TRINRE Insurance"}
+    jobs = links.parse_headings(html, "https://www.trinre.com/job-opportunities/", cfg)
+    assert [j.title for j in jobs] == ["Claims Analyst", "Systems Administrator"]
+    assert jobs[1].url == "https://www.trinre.com/job-opportunities/#systems-administrator"
+    assert "PowerShell" in jobs[1].description and "Windows" not in jobs[0].description
+    assert S.score(jobs[1]) >= PROFILE["min_score"] and S.score(jobs[0]) < PROFILE["min_score"]
+
+
 def test_icims_parse():
     html = """<div class="row"><a href="https://careers-lla.icims.com/jobs/7001/data-analyst/job?in_iframe=1">
       <span>Title</span> Data Analyst</a><span>TT-Trincity</span></div>"""

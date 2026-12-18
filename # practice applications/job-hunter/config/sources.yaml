@@ -7,6 +7,7 @@
 #   icims           - *.icims.com sites
 #   links           - any page where every job is a link matching `link_regex`
 #   page_watch      - a careers page with no structure; reports new links that look like vacancies
+#   headings        - every job is a heading on one page, no links (set `title_selector`, default h4)
 #   ashby, lever, greenhouse, workable, recruitee, breezy, smartrecruiters
 #                   - hosted job boards (JSON feeds); set `board` to the company's slug from
 #                     its job URL. See job_hunter/sources/ats.py for the URL each one uses.
@@ -183,6 +184,14 @@ sources:
     location: filter
     location_search: Trinidad
 
+  - name: American Airlines
+    type: successfactors
+    design: unify           # newer SuccessFactors site; jobs come from a JSON API
+    company: American Airlines
+    base_url: https://jobs.aa.com
+    location: filter
+    location_search: Trinidad
+
   - name: Liberty Latin America (Flow / C&W Business)
     type: manual
     company: Liberty Latin America
@@ -200,6 +209,12 @@ sources:
     company: Central Bank of T&T
     location: tt
     urls: [https://www.central-bank.org.tt/category/careers]
+
+  - name: TRINRE Insurance
+    type: headings          # all jobs on one page, each title is an <h4>
+    company: TRINRE Insurance
+    location: tt
+    urls: [https://www.trinre.com/job-opportunities/]
 
   - name: TTSEC
     type: page_watch
