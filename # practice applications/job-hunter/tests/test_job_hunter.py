@@ -110,15 +110,14 @@ def test_successfactors_unify_parse():
     assert jobs[0].url == ("https://jobs.aa.com/job/Representative%2C-Reservations-Sales-"
                            "Trinidad-and-Tobago-POS/89663-en_US/")
     assert jobs[0].location == "Port Of Spain, Trinidad and Tobago"
-    assert successfactors._looks_unify('<script src="/services/recruiting/v1/x.js"></script>')
-    assert not successfactors._looks_unify('<tr class="data-row"></tr>')
 
 
 def test_headings_parse_trinre():
     html = """<h3>Jobs</h3>
     <div><h4><strong>CLAIMS ANALYST</strong></h4><p>Processes insurance claims.</p></div>
     <div><h4><strong>Systems Administrator</strong></h4><p>Windows Server, Active Directory,
-      Microsoft 365 and PowerShell scripts.</p><form><option>Claims Analyst</option></form></div>"""
+      Microsoft 365 and PowerShell scripts.</p><form><option>Claims Analyst</option></form></div>
+    <footer><h4>INSURANCE</h4><h4>OUR COMPANY</h4></footer>"""
     cfg = {"name": "TRINRE", "company": "TRINRE Insurance"}
     jobs = links.parse_headings(html, "https://www.trinre.com/job-opportunities/", cfg)
     assert [j.title for j in jobs] == ["Claims Analyst", "Systems Administrator"]

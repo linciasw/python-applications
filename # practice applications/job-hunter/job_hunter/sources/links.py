@@ -143,7 +143,10 @@ def _slug(text: str) -> str:
 
 def parse_headings(html: str, page_url: str, cfg: dict) -> list[Job]:
     soup = BeautifulSoup(html, "html.parser")
-    heads = soup.select(cfg.get("title_selector", "h4"))
+    heads = [h for h in soup.select(cfg.get("title_selector", "h4"))
+             if not h.find_parent(["footer", "header", "nav", "aside"])]
+    print(f"  [debug] {cfg['name']}: {len(html)} bytes, headings: "
+          f"{[_clean(h.get_text(' '))[:40] for h in heads]}", flush=True)
     jobs, seen = [], set()
     for i, h in enumerate(heads):
         title = _clean(h.get_text(" "))

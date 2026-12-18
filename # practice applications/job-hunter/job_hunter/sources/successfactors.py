@@ -6,7 +6,7 @@ These are the careers.<company>.com sites with /go/<Category>/<id>/ and
 * Classic: the search page is plain HTML with one <tr class="data-row"> per job.
 * Unify (newer, e.g. jobs.aa.com): the page is an empty shell and JavaScript
   loads the jobs from POST /services/recruiting/v1/jobs. Set `design: unify`
-  in sources.yaml, or leave it out and it is detected automatically.
+  in sources.yaml. (Not auto-detected: classic sites mention that API too.)
 """
 from __future__ import annotations
 
@@ -72,10 +72,7 @@ def fetch(cfg: dict) -> list[Job]:
     for page in range(cfg.get("max_pages", MAX_PAGES)):
         url = (f"{base}/search/?q={q}&locationsearch={loc}&sortColumn=referencedate"
                f"&sortDirection=desc&startrow={page * PAGE_SIZE}")
-        html = http.get(url).text
-        jobs, total = parse(html, cfg)
-        if page == 0 and not jobs and _looks_unify(html):
-            return fetch_unify(cfg)
+        jobs, total = parse(http.get(url).text, cfg)
         new = [j for j in jobs if j.id not in out]
         for j in new:
             out[j.id] = j
@@ -88,10 +85,6 @@ def fetch(cfg: dict) -> list[Job]:
 
 UNIFY_PAGE_SIZE = 10
 _CSRF = re.compile(r"""(?:CSRFToken|csrfToken|csrf_token)["']?\s*[:=]\s*["']([^"']+)["']""")
-
-
-def _looks_unify(html: str) -> bool:
-    return "data-row" not in html and ("services/recruiting" in html or "rmkcdn" in html.lower())
 
 
 def _first(d: dict, *keys, default=""):
@@ -130,12 +123,15 @@ def parse_unify(data: dict, cfg: dict) -> tuple[list[Job], int]:
 def fetch_unify(cfg: dict) -> list[Job]:
     base = cfg["base_url"].rstrip("/")
     location = cfg.get("location_search", "")
-    # The search page sets a session cookie and a CSRF token the API wants back.
-    page_html = http.get(f"{base}/search/?q=&locationsearch={quote_plus(location)}").text
-    headers = {"Origin": base, "Referer": f"{base}/search/"}
-    m = _CSRF.search(page_html)
-    if m:
-        headers["x-csrf-token"] = m.group(1)
+    headers = {"Origin": base, "Referer": f"{base}/search/?q=&locationsearch={quote_plus(location)}"}
+    # Some sites want the search page's session cookie and CSRF token sent back;
+    # others block plain page loads, so try the API without them if the page fails.
+    try:
+        m = _CSRF.search(http.get(headers["Referer"]).text)
+        if m:
+            headers["x-csrf-token"] = m.group(1)
+    except Exception:
+        pass
     out: dict[str, Job] = {}
     for page in range(cfg.get("max_pages", MAX_PAGES)):
         payload = {
