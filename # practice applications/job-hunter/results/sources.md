@@ -1,4 +1,4 @@
-# Source status — 2026-12-18
+# Source status — 2026-12-19
 
 | Source | Type | Jobs read | Matches | Status |
 |---|---|---|---|---|
@@ -7,8 +7,8 @@
 | First Citizens - ICT | successfactors | 0 | 0 | ✅ |
 | ANSA McAL | successfactors | 20 | 0 | ✅ |
 | Digicel | successfactors | 10 | 0 | ✅ |
-| Guardian Group | oracle_hcm | 35 | 0 | ✅ |
-| EmployTT (Government) | links | 19 | 1 | ✅ |
+| Guardian Group | oracle_hcm | 34 | 0 | ✅ |
+| EmployTT (Government) | links | 10 | 0 | ✅ |
 | JobsTT | links | 10 | 1 | ✅ |
 | NGC | page_watch | 5 | 0 | ✅ |
 | JMMB | page_watch | 0 | 0 | ✅ |
@@ -55,12 +55,12 @@
 | Aptura AI | ashby | 47 | 23 | ✅ |
 | Polygon Labs | ashby | 7 | 0 | ✅ |
 | Winona | ashby | 7 | 0 | ✅ |
-| RevenueCat | ashby | 8 | 1 | ✅ |
-| Kraken | ashby | 44 | 0 | ✅ |
-| Truelogic | ashby | 82 | 12 | ✅ |
+| RevenueCat | ashby | 9 | 1 | ✅ |
+| Kraken | ashby | 43 | 0 | ✅ |
+| Truelogic | ashby | 74 | 11 | ✅ |
 | Pragmatike | ashby | 79 | 0 | ✅ |
 | WeMatch | ashby | 10 | 0 | ✅ |
-| Wing Assistant | lever | 411 | 7 | ✅ |
+| Wing Assistant | lever | 425 | 7 | ✅ |
 | Nortal | greenhouse | 21 | 0 | ✅ |
 | Gramian Consulting Group | workable | 113 | 66 | ✅ |
 | World Business Lenders | workable | 39 | 0 | ✅ |
@@ -69,7 +69,7 @@
 | WorkMotion | workable | 45 | 3 | ✅ |
 | Novakid School | recruitee | 13 | 1 | ✅ |
 | Somnio Software | recruitee | 10 | 1 | ✅ |
-| 20four7VA | breezy | 107 | 6 | ✅ |
+| 20four7VA | breezy | 108 | 6 | ✅ |
 | Miratech | smartrecruiters | 377 | 5 | ✅ |
 
 ## Check these by hand
