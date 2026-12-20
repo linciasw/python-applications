@@ -1,8 +1,8 @@
-# Source status — 2026-12-19
+# Source status — 2026-12-20
 
 | Source | Type | Jobs read | Matches | Status |
 |---|---|---|---|---|
-| CaribbeanJobs - IT (Trinidad) | links | 8 | 4 | ✅ |
+| CaribbeanJobs - IT (Trinidad) | links | 7 | 3 | ✅ |
 | Google Jobs (Trinidad) | google_jobs | 0 | 0 | ❌ RuntimeError: SERPAPI_KEY not set - add it as a repo secret (test pushes skip this on purpose) |
 | First Citizens - ICT | successfactors | 0 | 0 | ✅ |
 | ANSA McAL | successfactors | 20 | 0 | ✅ |
@@ -49,7 +49,7 @@
 | Energy Chamber job board | links | 0 | 0 | ✅ |
 | NES Fircroft (T&T) | links | 0 | 0 | ✅ |
 | Airswift (T&T) | links | 17 | 0 | ✅ |
-| Digipreneur - Software & IT (remote) | links | 100 | 28 | ✅ |
+| Digipreneur - Software & IT (remote) | links | 100 | 26 | ✅ |
 | Aleph | ashby | 22 | 2 | ✅ |
 | Empirical | ashby | 8 | 0 | ✅ |
 | Aptura AI | ashby | 47 | 23 | ✅ |
@@ -65,8 +65,8 @@
 | Gramian Consulting Group | workable | 113 | 66 | ✅ |
 | World Business Lenders | workable | 39 | 0 | ✅ |
 | Decentralized Masters | workable | 49 | 0 | ✅ |
-| SupportYourApp | workable | 413 | 47 | ✅ |
-| WorkMotion | workable | 45 | 3 | ✅ |
+| SupportYourApp | workable | 403 | 47 | ✅ |
+| WorkMotion | workable | 45 | 0 | ✅ |
 | Novakid School | recruitee | 13 | 1 | ✅ |
 | Somnio Software | recruitee | 10 | 1 | ✅ |
 | 20four7VA | breezy | 108 | 6 | ✅ |

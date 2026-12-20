@@ -1,11 +1,7 @@
-**3 new ICT job(s) found** on 2026-12-19.
+**1 new ICT job(s) found** on 2026-12-20.
 
-- **[Software Developer, E-Commerce Systems (Python/Django)](https://digipreneur.network/jobs/field/software-and-it/?dj_id=167599)** — (Digipreneur) · Lago Full Time Pay not disclosed Skills · Python · React · Shopify Hours / timezone: Emplo · remote  
-  score 10 · resume: *Software*
-- **[[8SN] Software Engineer HRSD L3 Support](https://digipreneur.network/jobs/field/software-and-it/?dj_id=166104)** — (Digipreneur) · Software Mind Full Time Pay not disclosed Skills · JavaScript · Java Hours / timezone: Tim · remote  
+- **[Software Engineer, Full-stack (React / TypeScript + Java)](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=158329)** — (Digipreneur) · WorkMotion Full Time €55,000 per annum Paid Skills · React · TypeScript · Java Via WorkMot · remote  
   score 9 · resume: *Software*
-- **[Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu](https://digipreneur.network/jobs/field/software-and-it/?dj_id=167065)** — (Digipreneur) · Canonical Pay not disclosed Skills · Python · JavaScript · Kubernetes Hours / timezone: We · remote  
-  score 8 · resume: *Software*
 
 <details><summary>⚠️ Sources that failed today</summary>
 
