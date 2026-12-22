@@ -45,7 +45,7 @@ be read automatically, so open it yourself about once a week.
 | Employer | Why | Careers site | Check |
 |---|---|---|---|
 | iGovTT and ministries | Government ICT agency; posts through EmployTT | [employtt.gov.tt](https://employtt.gov.tt/jobs) | Auto |
-| UWI St. Augustine | Your fallback plan for part-time work; also tech roles | [PeopleSoft portal](https://careers.sta.uwi.edu/psc/careers/EMPLOYEE/HRMS/c/HRS_HRAM.HRS_CE.GBL?Page=HRS_CE_HM_POST&Action=U) | Hand |
+| UWI St. Augustine | Your fallback plan for part-time work; also tech roles | [Current vacancies](https://sta.uwi.edu/jobs/) | Auto |
 | Deloitte Caribbean | Tech consulting and risk advisory | [talentsourcing.deloitte.com](https://talentsourcing.deloitte.com/cbcapply/SearchJobs) | Hand |
 | UNDP / UNV talent pools | Recently advertised software, AI and digital transformation pools that include Port of Spain | via CaribbeanJobs | Auto |
 
