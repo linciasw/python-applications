@@ -152,10 +152,12 @@ sources:
     why: LinkedIn forbids scraping - set up LinkedIn job alerts instead
 
   - name: UWI St. Augustine
-    type: manual
+    type: links
     company: UWI
-    url: https://careers.sta.uwi.edu/psc/careers/EMPLOYEE/HRMS/c/HRS_HRAM.HRS_CE.GBL?Page=HRS_CE_HM_POST&Action=U
-    why: PeopleSoft portal that needs a browser session
+    location: tt
+    urls: [https://sta.uwi.edu/jobs/]
+    link_regex: '^https?://sta\.uwi\.edu/jobs/details\.asp\?(?:[^#]*&)?id=\d+'
+    skip_if_context: '\b(Cave Hill|Mona|Five Islands) Campus'   # the page also lists other campuses' posts
 
   - name: Deloitte Caribbean
     type: manual

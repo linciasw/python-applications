@@ -56,7 +56,7 @@ Add an entry to `config/sources.yaml`. Supported platforms:
 | `breezy` | `{board}.breezy.hr/p/...` | 20four7VA |
 | `smartrecruiters` | `jobs.smartrecruiters.com/{board}/...` | Miratech |
 | `google_jobs` | Google's Jobs tab (via SerpApi, needs the `SERPAPI_KEY` secret) | Google Jobs (Trinidad) |
-| `manual` | needs a login or a browser | LinkedIn, UWI, Sagicor |
+| `manual` | needs a login or a browser | LinkedIn, RBC, Sagicor |
 
 For the hosted boards (`ashby` to `smartrecruiters`), `board` is the company's slug from a job URL,
 e.g. `jobs.ashbyhq.com/revenuecat/5f45...` → `board: revenuecat`. Use `location: filter` so only Trinidad

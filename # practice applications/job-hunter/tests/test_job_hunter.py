@@ -253,3 +253,16 @@ def test_related_software_titles_are_kept():
         j = job(t)
         assert S.keep(j, "tt"), t
         assert j.score >= 7, (t, j.score)
+
+
+def test_uwi_vacancies_page():
+    sources = yaml.safe_load((ROOT / "config" / "sources.yaml").read_text(encoding="utf-8"))["sources"]
+    [cfg] = [s for s in sources if s["name"] == "UWI St. Augustine"]
+    html = """<ul>
+      <li><a href="details.asp?view=&id=1">IT Officer</a><br>Cave Hill Campus<br>Deadline Date: Friday</li>
+      <li><a href="details.asp?view=&id=2">Systems Analyst [REF# 1]</a><br>Department: CITS</li>
+      <li><a href="details.asp?view=&id=3">Web Developer</a><br>Deadline Date: Sunday</li>
+    </ul><a href="index.asp">Current Vacancies</a><a href="procedure.asp">Application Procedure</a>"""
+    jobs = links.parse_links(html, cfg["urls"][0], cfg)
+    assert [j.title for j in jobs] == ["Systems Analyst [REF# 1]", "Web Developer"]
+    assert len({j.id for j in jobs}) == 2
