@@ -1,4 +1,4 @@
-# Source status — 2026-12-23
+# Source status — 2026-12-24
 
 | Source | Type | Jobs read | Matches | Status |
 |---|---|---|---|---|
@@ -7,8 +7,8 @@
 | First Citizens - ICT | successfactors | 0 | 0 | ✅ |
 | ANSA McAL | successfactors | 20 | 1 | ✅ |
 | Digicel | successfactors | 10 | 0 | ✅ |
-| Guardian Group | oracle_hcm | 34 | 0 | ✅ |
-| EmployTT (Government) | links | 11 | 1 | ✅ |
+| Guardian Group | oracle_hcm | 35 | 1 | ✅ |
+| EmployTT (Government) | links | 13 | 1 | ✅ |
 | JobsTT | links | 10 | 1 | ✅ |
 | NGC | page_watch | 5 | 0 | ✅ |
 | JMMB | page_watch | 0 | 0 | ✅ |
@@ -49,7 +49,7 @@
 | Energy Chamber job board | links | 4 | 0 | ✅ |
 | NES Fircroft (T&T) | links | 0 | 0 | ✅ |
 | Airswift (T&T) | links | 21 | 0 | ✅ |
-| Digipreneur - Software & IT (remote) | links | 100 | 25 | ✅ |
+| Digipreneur - Software & IT (remote) | links | 0 | 0 | ❌ HTTPError: 403 Client Error: Forbidden for url: https://digipreneur.network/jobs/field/software-and-it/?dj_page=2 |
 | Aleph | ashby | 23 | 2 | ✅ |
 | Empirical | ashby | 8 | 0 | ✅ |
 | Aptura AI | ashby | 49 | 23 | ✅ |
@@ -61,15 +61,15 @@
 | Pragmatike | ashby | 77 | 0 | ✅ |
 | WeMatch | ashby | 10 | 0 | ✅ |
 | Wing Assistant | lever | 432 | 7 | ✅ |
-| Nortal | greenhouse | 21 | 0 | ✅ |
+| Nortal | greenhouse | 20 | 0 | ✅ |
 | Gramian Consulting Group | workable | 104 | 62 | ✅ |
 | World Business Lenders | workable | 42 | 0 | ✅ |
 | Decentralized Masters | workable | 45 | 0 | ✅ |
-| SupportYourApp | workable | 412 | 30 | ✅ |
+| SupportYourApp | workable | 372 | 6 | ✅ |
 | WorkMotion | workable | 43 | 0 | ✅ |
 | Novakid School | recruitee | 12 | 1 | ✅ |
 | Somnio Software | recruitee | 9 | 1 | ✅ |
-| 20four7VA | breezy | 102 | 5 | ✅ |
+| 20four7VA | breezy | 96 | 5 | ✅ |
 | Miratech | smartrecruiters | 406 | 4 | ✅ |
 
 ## Check these by hand

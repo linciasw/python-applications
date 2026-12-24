@@ -1,17 +1,12 @@
-**4 new ICT job(s) found** on 2026-12-23.
+**1 new ICT job(s) found** on 2026-12-24.
 
-- **[Software Engineer, Runtime (JIT/VM)](https://digipreneur.network/jobs/field/software-and-it/?dj_id=172177)** — (Digipreneur) · Anza Full Time Pay not disclosed Via Anza · Dec 22 · remote  
-  score 9 · resume: *Software*
-- **[IT Support Analyst](https://careers.ansamcal.com/job/Chandernagore-Settlement-IT-Support-Analyst-CHA/1460802200/)** — ANSA McAL Group · CHA, TT  
-  score 6 · resume: *Automation / IT*
-- **[2199 Cloud Security Engineer - Azure / DevSecOps](https://digipreneur.network/jobs/field/software-and-it/?dj_id=171526)** — (Digipreneur) · In All Media Inc Full Time Pay not disclosed 3–5 years Skills · Kubernetes · Python Hours  · remote  
-  score 6 · resume: *Automation / IT*
-- **[Security Engineer - Incident Response](https://digipreneur.network/jobs/field/software-and-it/?dj_id=171874)** — (Digipreneur) · Asymmetric Research Full Time Paid Skills · Stripe · Google Workspace Via Asymmetric Resea · remote  
-  score 5 · resume: *Software*
+- **[Finance Business Solution Analyst](https://fa-eqnr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1020/job/2073)** — Guardian Group · Trinidad and Tobago · 2026-12-23  
+  score 9 · resume: *Automation / IT*
 
 <details><summary>⚠️ Sources that failed today</summary>
 
 - Google Jobs (Trinidad): RuntimeError: SERPAPI_KEY not set - add it as a repo secret (test pushes skip this on purpose)
+- Digipreneur - Software & IT (remote): HTTPError: 403 Client Error: Forbidden for url: https://digipreneur.network/jobs/field/software-and-it/?dj_page=2
 
 </details>
 
