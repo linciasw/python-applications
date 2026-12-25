@@ -1,7 +1,5 @@
-**1 new ICT job(s) found** on 2026-12-24.
+**0 new ICT job(s) found** on 2026-12-25.
 
-- **[Finance Business Solution Analyst](https://fa-eqnr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1020/job/2073)** — Guardian Group · Trinidad and Tobago · 2026-12-23  
-  score 9 · resume: *Automation / IT*
 
 <details><summary>⚠️ Sources that failed today</summary>
 

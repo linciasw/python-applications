@@ -1,4 +1,4 @@
-# Source status — 2026-12-24
+# Source status — 2026-12-25
 
 | Source | Type | Jobs read | Matches | Status |
 |---|---|---|---|---|
@@ -8,7 +8,7 @@
 | ANSA McAL | successfactors | 20 | 1 | ✅ |
 | Digicel | successfactors | 10 | 0 | ✅ |
 | Guardian Group | oracle_hcm | 35 | 1 | ✅ |
-| EmployTT (Government) | links | 13 | 1 | ✅ |
+| EmployTT (Government) | links | 11 | 1 | ✅ |
 | JobsTT | links | 10 | 1 | ✅ |
 | NGC | page_watch | 5 | 0 | ✅ |
 | JMMB | page_watch | 0 | 0 | ✅ |
@@ -63,7 +63,7 @@
 | Wing Assistant | lever | 432 | 7 | ✅ |
 | Nortal | greenhouse | 20 | 0 | ✅ |
 | Gramian Consulting Group | workable | 104 | 62 | ✅ |
-| World Business Lenders | workable | 42 | 0 | ✅ |
+| World Business Lenders | workable | 43 | 0 | ✅ |
 | Decentralized Masters | workable | 45 | 0 | ✅ |
 | SupportYourApp | workable | 372 | 6 | ✅ |
 | WorkMotion | workable | 43 | 0 | ✅ |

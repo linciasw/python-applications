@@ -1,4 +1,4 @@
-# Open ICT jobs — 2026-12-24
+# Open ICT jobs — 2026-12-25
 
 211 matching jobs open right now, best first. 🆕 = first seen today.
 
@@ -362,7 +362,7 @@
   score 9 · resume: *Automation / IT*
 - **[(1638) Senior Site Reliability Engineering](https://digipreneur.network/jobs/field/software-and-it/?dj_page=3&dj_id=112450)** — (Digipreneur) · Nortal Latin America Via Nortal · Nov 24 · remote  
   score 9 · resume: *Automation / IT*
-- 🆕 **[Finance Business Solution Analyst](https://fa-eqnr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1020/job/2073)** — Guardian Group · Trinidad and Tobago · 2026-12-23  
+- **[Finance Business Solution Analyst](https://fa-eqnr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1020/job/2073)** — Guardian Group · Trinidad and Tobago · 2026-12-23  
   score 9 · resume: *Automation / IT*
 - **[Site Reliability Engineer II](https://digipreneur.network/jobs/field/software-and-it/?dj_page=3&dj_id=163930)** — (Digipreneur) · Backblaze External Website Pay not disclosed 1–2 years Skills · AWS · Python · Kubernetes  · remote  
   score 8 · resume: *Automation / IT*
