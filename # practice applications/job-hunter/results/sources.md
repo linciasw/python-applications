@@ -1,4 +1,4 @@
-# Source status — 2026-12-25
+# Source status — 2026-12-26
 
 | Source | Type | Jobs read | Matches | Status |
 |---|---|---|---|---|
@@ -49,7 +49,7 @@
 | Energy Chamber job board | links | 4 | 0 | ✅ |
 | NES Fircroft (T&T) | links | 0 | 0 | ✅ |
 | Airswift (T&T) | links | 21 | 0 | ✅ |
-| Digipreneur - Software & IT (remote) | links | 0 | 0 | ❌ HTTPError: 403 Client Error: Forbidden for url: https://digipreneur.network/jobs/field/software-and-it/?dj_page=2 |
+| Digipreneur - Software & IT (remote) | links | 0 | 0 | ❌ HTTPError: 404 Client Error: Not Found for url: https://digipreneur.network/jobs/field/software-and-it/ |
 | Aleph | ashby | 23 | 2 | ✅ |
 | Empirical | ashby | 8 | 0 | ✅ |
 | Aptura AI | ashby | 49 | 23 | ✅ |
@@ -58,7 +58,7 @@
 | RevenueCat | ashby | 7 | 1 | ✅ |
 | Kraken | ashby | 46 | 0 | ✅ |
 | Truelogic | ashby | 60 | 11 | ✅ |
-| Pragmatike | ashby | 77 | 0 | ✅ |
+| Pragmatike | ashby | 76 | 0 | ✅ |
 | WeMatch | ashby | 10 | 0 | ✅ |
 | Wing Assistant | lever | 432 | 7 | ✅ |
 | Nortal | greenhouse | 20 | 0 | ✅ |

@@ -1,10 +1,10 @@
-**0 new ICT job(s) found** on 2026-12-25.
+**0 new ICT job(s) found** on 2026-12-26.
 
 
 <details><summary>⚠️ Sources that failed today</summary>
 
 - Google Jobs (Trinidad): RuntimeError: SERPAPI_KEY not set - add it as a repo secret (test pushes skip this on purpose)
-- Digipreneur - Software & IT (remote): HTTPError: 403 Client Error: Forbidden for url: https://digipreneur.network/jobs/field/software-and-it/?dj_page=2
+- Digipreneur - Software & IT (remote): HTTPError: 404 Client Error: Not Found for url: https://digipreneur.network/jobs/field/software-and-it/
 
 </details>
 
