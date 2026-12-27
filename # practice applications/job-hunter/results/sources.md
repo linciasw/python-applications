@@ -1,4 +1,4 @@
-# Source status — 2026-12-26
+# Source status — 2026-12-27
 
 | Source | Type | Jobs read | Matches | Status |
 |---|---|---|---|---|
@@ -65,7 +65,7 @@
 | Gramian Consulting Group | workable | 104 | 62 | ✅ |
 | World Business Lenders | workable | 43 | 0 | ✅ |
 | Decentralized Masters | workable | 45 | 0 | ✅ |
-| SupportYourApp | workable | 372 | 6 | ✅ |
+| SupportYourApp | workable | 366 | 6 | ✅ |
 | WorkMotion | workable | 43 | 0 | ✅ |
 | Novakid School | recruitee | 12 | 1 | ✅ |
 | Somnio Software | recruitee | 9 | 1 | ✅ |

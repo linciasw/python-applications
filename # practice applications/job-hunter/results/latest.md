@@ -1,4 +1,4 @@
-# Open ICT jobs — 2026-12-26
+# Open ICT jobs — 2026-12-27
 
 211 matching jobs open right now, best first. 🆕 = first seen today.
 
