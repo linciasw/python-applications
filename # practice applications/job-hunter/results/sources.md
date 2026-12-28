@@ -2,17 +2,17 @@
 
 | Source | Type | Jobs read | Matches | Status |
 |---|---|---|---|---|
-| CaribbeanJobs - IT (Trinidad) | links | 8 | 3 | ✅ |
+| CaribbeanJobs - IT (Trinidad) | links | 9 | 3 | ✅ |
 | Google Jobs (Trinidad) | google_jobs | 0 | 0 | ❌ RuntimeError: SERPAPI_KEY not set - add it as a repo secret (test pushes skip this on purpose) |
 | First Citizens - ICT | successfactors | 0 | 0 | ✅ |
 | ANSA McAL | successfactors | 20 | 1 | ✅ |
-| Digicel | successfactors | 10 | 0 | ✅ |
+| Digicel | successfactors | 1 | 0 | ✅ |
 | Guardian Group | oracle_hcm | 35 | 1 | ✅ |
 | EmployTT (Government) | links | 11 | 1 | ✅ |
 | JobsTT | links | 10 | 0 | ✅ |
 | NGC | page_watch | 5 | 0 | ✅ |
 | JMMB | page_watch | 0 | 0 | ✅ |
-| Scotiabank | successfactors | 1 | 0 | ✅ |
+| Scotiabank | successfactors | 2 | 0 | ✅ |
 | Central Bank of T&T | page_watch | 0 | 0 | ✅ |
 | TTSEC | page_watch | 1 | 0 | ✅ |
 | Atlantic LNG | page_watch | 1 | 0 | ✅ |
@@ -40,7 +40,7 @@
 | PBS Technologies (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | EY Caribbean | successfactors | 100 | 0 | ✅ |
 | KPMG T&T | page_watch | 3 | 0 | ✅ |
-| UN jobs in Port of Spain | links | 0 | 0 | ❌ ConnectionError: HTTPSConnectionPool(host='untalent.org', port=443): Max retries exceeded with url: /jobs/in-anything/co |
+| UN jobs in Port of Spain | links | 30 | 4 | ✅ |
 | CARPHA | page_watch | 0 | 0 | ✅ |
 | CARPHA (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | Caribbean Court of Justice (RJLSC) | page_watch | 0 | 0 | ✅ |
@@ -53,23 +53,23 @@
 | Aleph | ashby | 23 | 2 | ✅ |
 | Empirical | ashby | 8 | 0 | ✅ |
 | Aptura AI | ashby | 49 | 23 | ✅ |
-| Polygon Labs | ashby | 7 | 0 | ✅ |
+| Polygon Labs | ashby | 5 | 0 | ✅ |
 | Winona | ashby | 7 | 0 | ✅ |
 | RevenueCat | ashby | 7 | 1 | ✅ |
 | Kraken | ashby | 47 | 0 | ✅ |
 | Truelogic | ashby | 60 | 11 | ✅ |
 | Pragmatike | ashby | 76 | 0 | ✅ |
 | WeMatch | ashby | 10 | 0 | ✅ |
-| Wing Assistant | lever | 432 | 7 | ✅ |
-| Nortal | greenhouse | 20 | 0 | ✅ |
-| Gramian Consulting Group | workable | 104 | 62 | ✅ |
+| Wing Assistant | lever | 433 | 7 | ✅ |
+| Nortal | greenhouse | 19 | 0 | ✅ |
+| Gramian Consulting Group | workable | 106 | 62 | ✅ |
 | World Business Lenders | workable | 43 | 0 | ✅ |
 | Decentralized Masters | workable | 45 | 0 | ✅ |
 | SupportYourApp | workable | 353 | 6 | ✅ |
 | WorkMotion | workable | 43 | 0 | ✅ |
 | Novakid School | recruitee | 12 | 1 | ✅ |
 | Somnio Software | recruitee | 9 | 1 | ✅ |
-| 20four7VA | breezy | 96 | 5 | ✅ |
+| 20four7VA | breezy | 97 | 5 | ✅ |
 | Miratech | smartrecruiters | 337 | 4 | ✅ |
 
 ## Check these by hand
