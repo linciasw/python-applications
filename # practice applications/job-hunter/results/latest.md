@@ -1,4 +1,4 @@
-# Open ICT jobs — 2026-12-27
+# Open ICT jobs — 2026-12-28
 
 211 matching jobs open right now, best first. 🆕 = first seen today.
 
@@ -392,6 +392,8 @@
   score 8 · resume: *Automation / IT*
 - **[Junior DevOps Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=163196)** — (Digipreneur) · Miratech Full Time Entry-level Paid 1–2 years Skills · AWS · Kubernetes · Python Hours / t · remote  
   score 7 · resume: *Automation / IT*
+- **[SENIOR INFORMATION SYSTEMS ASSISTANT](https://untalent.org/jobs/senior-information-systems-assistant-47)** — (UN agencies) · UNCTAD - United Nations Conference on Trade and Development Port of Spain ( Trinidad & Tob  
+  score 6 · resume: *Automation / IT*
 - **[(1641) Senior Adobe Workfront Integration Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=113956)** — (Digipreneur) · Nortal Latin America Hours / timezone: Availability to collaborate with US-based stakehold · remote  
   score 6 · resume: *Automation / IT*
 - **[IT SYSTEMS ADMINISTRATOR](https://employtt.gov.tt/jobs/view/2974)** — (Government of T&T) · The Vehicle Management Corporation of Trinidad and Tobago Limited (VMCOTT)  
@@ -421,8 +423,6 @@
 - **[IT Support Specialist](https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=132136)** — (Digipreneur) · Carrot Full Time $75,000 – $85,000 Paid 3–5 years Skills · SaaS · Google Workspace · Slack · remote  
   score 5 · resume: *Automation / IT*
 - **[Azure Incident Response Room Builder (Contract paid per room - Full remote)](https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=153935)** — (Digipreneur) · TryHackMe $1,600 to $2,400 a month Paid Via TryHackMe · Dec 11 · remote  
-  score 5 · resume: *Automation / IT*
-- **[Information, Communication and Technology (ICT) Technician](https://jobstt.com/job/information-communication-and-technology-ict-technician)** — (various) · Information Technology Permanent Full Time Trinidad and Tobago 12/14/2026 Undisclosed Feat  
   score 5 · resume: *Automation / IT*
 - **[INFORMATION SYSTEMS OFFICER](https://untalent.org/jobs/information-systems-officer-386)** — (UN agencies) · UNCTAD - United Nations Conference on Trade and Development Port of Spain ( Trinidad & Tob  
   score 5 · resume: *Automation / IT*

@@ -1,4 +1,4 @@
-# Source status — 2026-12-27
+# Source status — 2026-12-28
 
 | Source | Type | Jobs read | Matches | Status |
 |---|---|---|---|---|
@@ -9,7 +9,7 @@
 | Digicel | successfactors | 10 | 0 | ✅ |
 | Guardian Group | oracle_hcm | 35 | 1 | ✅ |
 | EmployTT (Government) | links | 11 | 1 | ✅ |
-| JobsTT | links | 10 | 1 | ✅ |
+| JobsTT | links | 10 | 0 | ✅ |
 | NGC | page_watch | 5 | 0 | ✅ |
 | JMMB | page_watch | 0 | 0 | ✅ |
 | Scotiabank | successfactors | 1 | 0 | ✅ |
@@ -40,7 +40,7 @@
 | PBS Technologies (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | EY Caribbean | successfactors | 100 | 0 | ✅ |
 | KPMG T&T | page_watch | 3 | 0 | ✅ |
-| UN jobs in Port of Spain | links | 30 | 4 | ✅ |
+| UN jobs in Port of Spain | links | 0 | 0 | ❌ ConnectionError: HTTPSConnectionPool(host='untalent.org', port=443): Max retries exceeded with url: /jobs/in-anything/co |
 | CARPHA | page_watch | 0 | 0 | ✅ |
 | CARPHA (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | Caribbean Court of Justice (RJLSC) | page_watch | 0 | 0 | ✅ |
@@ -56,7 +56,7 @@
 | Polygon Labs | ashby | 7 | 0 | ✅ |
 | Winona | ashby | 7 | 0 | ✅ |
 | RevenueCat | ashby | 7 | 1 | ✅ |
-| Kraken | ashby | 46 | 0 | ✅ |
+| Kraken | ashby | 47 | 0 | ✅ |
 | Truelogic | ashby | 60 | 11 | ✅ |
 | Pragmatike | ashby | 76 | 0 | ✅ |
 | WeMatch | ashby | 10 | 0 | ✅ |
@@ -65,12 +65,12 @@
 | Gramian Consulting Group | workable | 104 | 62 | ✅ |
 | World Business Lenders | workable | 43 | 0 | ✅ |
 | Decentralized Masters | workable | 45 | 0 | ✅ |
-| SupportYourApp | workable | 366 | 6 | ✅ |
+| SupportYourApp | workable | 353 | 6 | ✅ |
 | WorkMotion | workable | 43 | 0 | ✅ |
 | Novakid School | recruitee | 12 | 1 | ✅ |
 | Somnio Software | recruitee | 9 | 1 | ✅ |
 | 20four7VA | breezy | 96 | 5 | ✅ |
-| Miratech | smartrecruiters | 406 | 4 | ✅ |
+| Miratech | smartrecruiters | 337 | 4 | ✅ |
 
 ## Check these by hand
 
