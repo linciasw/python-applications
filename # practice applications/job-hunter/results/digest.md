@@ -1,5 +1,7 @@
-**0 new ICT job(s) found** on 2026-12-29.
+**1 new ICT job(s) found** on 2026-12-29.
 
+- **[Data Analytics](https://www.caribbeanjobs.com/Data-Analytics-Job-243550.aspx)** — (various) · Jo-Anne Mouttet & Associates  
+  score 11 · resume: *Data*
 
 <details><summary>⚠️ Sources that failed today</summary>
 

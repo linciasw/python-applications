@@ -1,8 +1,8 @@
 # Open ICT jobs — 2026-12-29
 
-210 matching jobs open right now, best first. 🆕 = first seen today.
+212 matching jobs open right now, best first. 🆕 = first seen today.
 
-## Software (108)
+## Software (109)
 
 - **[Junior Back-End Engineer - Management Solutions (LATAM)](https://jobs.ashbyhq.com/truelogic/06d0e38f-ae47-4e98-a821-69cd591c2719)** — Truelogic · LatAm (Remote) · 2026-12-14 · remote  
   score 14 · resume: *Software*
@@ -154,6 +154,8 @@
   score 8 · resume: *Software*
 - **[Deployment Engineer, Developer Support](https://digipreneur.network/jobs/field/software-and-it/?dj_page=3&dj_id=166040)** — (Digipreneur) · Sur $5500-$7000 USD/month Paid Skills · SaaS · Python · Docker Via Sur · Dec 17 · remote  
   score 8 · resume: *Software*
+- **[Salesforce Developer](https://apply.workable.com/j/9D41783697)** — WorkMotion · Egypt (Remote) · 2026-12-29 · remote  
+  score 8 · resume: *Software*
 - **[Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=167065)** — (Digipreneur) · Canonical Pay not disclosed Skills · Python · JavaScript · Kubernetes Hours / timezone: We · remote  
   score 8 · resume: *Software*
 - **[Guidewire Developer /Remote LATAM](https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=150059)** — (Digipreneur) · Switch Software Pay not disclosed 3–5 years Skills · Java Via Switch Software · Dec 8 · remote  
@@ -221,10 +223,12 @@
 - **[Security Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=110857)** — (Digipreneur) · Chess.com Worldwide Full Time Via Chess.com · Nov 23 · remote  
   score 5 · resume: *Software*
 
-## Data (54)
+## Data (55)
 
 - **[Data Engineer - Open Application](https://jobs.ashbyhq.com/truelogic/89b43c11-b3aa-4e21-be12-6286fab7e0d8)** — Truelogic · LatAm (Remote) · 2025-01-15 · remote  
   score 14 · resume: *Data*
+- 🆕 **[Data Analytics](https://www.caribbeanjobs.com/Data-Analytics-Job-243550.aspx)** — (various) · Jo-Anne Mouttet & Associates  
+  score 11 · resume: *Data*
 - **[Junior Data Engineer (Azure Databricks)](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=124226)** — (Digipreneur) · Miratech Location unverified Full Time Via Miratech · Dec 1 · remote  
   score 9 · resume: *Data*
 - **[AI & Digital Transformation Specialists – UNV Talent Pool](https://www.caribbeanjobs.com/AI-Digital-Transformation-Specialists-UNV-Job-242033.aspx)** — (various) · United Nations Development Programme – United Nations  

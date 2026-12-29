@@ -2637,9 +2637,9 @@
   "company": "WorkMotion",
   "first_seen": "2026-11-29",
   "id": "51a700bb60bf",
-  "last_seen": "2026-12-10",
+  "last_seen": "2026-12-29",
   "location": "Egypt (Remote)",
-  "posted": "2026-11-19",
+  "posted": "2026-12-29",
   "reasons": [
    "title: Developer",
    "remote"
@@ -5532,6 +5532,23 @@
   "title": "(EG0076) Senior Python Engineer",
   "track": "software",
   "url": "https://job-boards.greenhouse.io/nortal/jobs/5286444007"
+ },
+ "b420537fa897": {
+  "company": "(various)",
+  "first_seen": "2026-12-29",
+  "id": "b420537fa897",
+  "last_seen": "2026-12-29",
+  "location": "Jo-Anne Mouttet & Associates",
+  "posted": "",
+  "reasons": [
+   "title: Data Analytics"
+  ],
+  "remote": false,
+  "score": 11,
+  "source": "CaribbeanJobs - IT (Trinidad)",
+  "title": "Data Analytics",
+  "track": "data",
+  "url": "https://www.caribbeanjobs.com/Data-Analytics-Job-243550.aspx"
  },
  "b50d5bb4d385": {
   "company": "Gramian Consulting Group",
