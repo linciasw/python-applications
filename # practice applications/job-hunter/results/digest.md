@@ -1,4 +1,4 @@
-**0 new ICT job(s) found** on 2026-12-28.
+**0 new ICT job(s) found** on 2026-12-29.
 
 
 <details><summary>⚠️ Sources that failed today</summary>

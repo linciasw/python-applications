@@ -1,6 +1,6 @@
-# Open ICT jobs — 2026-12-28
+# Open ICT jobs — 2026-12-29
 
-211 matching jobs open right now, best first. 🆕 = first seen today.
+210 matching jobs open right now, best first. 🆕 = first seen today.
 
 ## Software (108)
 
@@ -332,7 +332,7 @@
 - **[Microsoft SQL Server Consultant](https://apply.workable.com/j/F6909FF319)** — Gramian Consulting Group · Nyon, Switzerland (Remote) · 2026-12-16 · remote  
   score 6 · resume: *Data*
 
-## Automation / IT (49)
+## Automation / IT (48)
 
 - **[GTM Automation Engineer, Outbound Marketing](https://jobs.lever.co/getwingapp/00efefe7-2a86-4b1c-8d67-986e2d74c151)** — Wing Assistant · Belgrade (Remote) · 2025-12-07 · remote  
   score 11 · resume: *Automation / IT*
@@ -392,8 +392,6 @@
   score 8 · resume: *Automation / IT*
 - **[Junior DevOps Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=163196)** — (Digipreneur) · Miratech Full Time Entry-level Paid 1–2 years Skills · AWS · Kubernetes · Python Hours / t · remote  
   score 7 · resume: *Automation / IT*
-- **[SENIOR INFORMATION SYSTEMS ASSISTANT](https://untalent.org/jobs/senior-information-systems-assistant-47)** — (UN agencies) · UNCTAD - United Nations Conference on Trade and Development Port of Spain ( Trinidad & Tob  
-  score 6 · resume: *Automation / IT*
 - **[(1641) Senior Adobe Workfront Integration Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=113956)** — (Digipreneur) · Nortal Latin America Hours / timezone: Availability to collaborate with US-based stakehold · remote  
   score 6 · resume: *Automation / IT*
 - **[IT SYSTEMS ADMINISTRATOR](https://employtt.gov.tt/jobs/view/2974)** — (Government of T&T) · The Vehicle Management Corporation of Trinidad and Tobago Limited (VMCOTT)  

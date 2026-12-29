@@ -1,4 +1,4 @@
-# Source status — 2026-12-28
+# Source status — 2026-12-29
 
 | Source | Type | Jobs read | Matches | Status |
 |---|---|---|---|---|
@@ -8,7 +8,7 @@
 | ANSA McAL | successfactors | 20 | 1 | ✅ |
 | Digicel | successfactors | 1 | 0 | ✅ |
 | Guardian Group | oracle_hcm | 35 | 1 | ✅ |
-| EmployTT (Government) | links | 11 | 1 | ✅ |
+| EmployTT (Government) | links | 10 | 1 | ✅ |
 | JobsTT | links | 10 | 0 | ✅ |
 | NGC | page_watch | 5 | 0 | ✅ |
 | JMMB | page_watch | 0 | 0 | ✅ |
@@ -48,7 +48,7 @@
 | COSTAATT (CaribbeanJobs) | links | 0 | 0 | ✅ |
 | Energy Chamber job board | links | 4 | 0 | ✅ |
 | NES Fircroft (T&T) | links | 0 | 0 | ✅ |
-| Airswift (T&T) | links | 21 | 0 | ✅ |
+| Airswift (T&T) | links | 19 | 0 | ✅ |
 | Digipreneur - Software & IT (remote) | links | 0 | 0 | ❌ HTTPError: 404 Client Error: Not Found for url: https://digipreneur.network/jobs/field/software-and-it/ |
 | Aleph | ashby | 23 | 2 | ✅ |
 | Empirical | ashby | 8 | 0 | ✅ |
@@ -64,13 +64,13 @@
 | Nortal | greenhouse | 19 | 0 | ✅ |
 | Gramian Consulting Group | workable | 106 | 62 | ✅ |
 | World Business Lenders | workable | 43 | 0 | ✅ |
-| Decentralized Masters | workable | 45 | 0 | ✅ |
-| SupportYourApp | workable | 353 | 6 | ✅ |
-| WorkMotion | workable | 43 | 0 | ✅ |
+| Decentralized Masters | workable | 40 | 0 | ✅ |
+| SupportYourApp | workable | 365 | 6 | ✅ |
+| WorkMotion | workable | 44 | 0 | ✅ |
 | Novakid School | recruitee | 12 | 1 | ✅ |
 | Somnio Software | recruitee | 9 | 1 | ✅ |
 | 20four7VA | breezy | 97 | 5 | ✅ |
-| Miratech | smartrecruiters | 337 | 4 | ✅ |
+| Miratech | smartrecruiters | 339 | 4 | ✅ |
 
 ## Check these by hand
 
