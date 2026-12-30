@@ -1,8 +1,8 @@
-# Open ICT jobs — 2026-12-29
+# Open ICT jobs — 2026-12-30
 
-212 matching jobs open right now, best first. 🆕 = first seen today.
+213 matching jobs open right now, best first. 🆕 = first seen today.
 
-## Software (109)
+## Software (108)
 
 - **[Junior Back-End Engineer - Management Solutions (LATAM)](https://jobs.ashbyhq.com/truelogic/06d0e38f-ae47-4e98-a821-69cd591c2719)** — Truelogic · LatAm (Remote) · 2026-12-14 · remote  
   score 14 · resume: *Software*
@@ -154,8 +154,6 @@
   score 8 · resume: *Software*
 - **[Deployment Engineer, Developer Support](https://digipreneur.network/jobs/field/software-and-it/?dj_page=3&dj_id=166040)** — (Digipreneur) · Sur $5500-$7000 USD/month Paid Skills · SaaS · Python · Docker Via Sur · Dec 17 · remote  
   score 8 · resume: *Software*
-- **[Salesforce Developer](https://apply.workable.com/j/9D41783697)** — WorkMotion · Egypt (Remote) · 2026-12-29 · remote  
-  score 8 · resume: *Software*
 - **[Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=167065)** — (Digipreneur) · Canonical Pay not disclosed Skills · Python · JavaScript · Kubernetes Hours / timezone: We · remote  
   score 8 · resume: *Software*
 - **[Guidewire Developer /Remote LATAM](https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=150059)** — (Digipreneur) · Switch Software Pay not disclosed 3–5 years Skills · Java Via Switch Software · Dec 8 · remote  
@@ -223,11 +221,11 @@
 - **[Security Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=110857)** — (Digipreneur) · Chess.com Worldwide Full Time Via Chess.com · Nov 23 · remote  
   score 5 · resume: *Software*
 
-## Data (55)
+## Data (56)
 
 - **[Data Engineer - Open Application](https://jobs.ashbyhq.com/truelogic/89b43c11-b3aa-4e21-be12-6286fab7e0d8)** — Truelogic · LatAm (Remote) · 2025-01-15 · remote  
   score 14 · resume: *Data*
-- 🆕 **[Data Analytics](https://www.caribbeanjobs.com/Data-Analytics-Job-243550.aspx)** — (various) · Jo-Anne Mouttet & Associates  
+- **[Data Analytics](https://www.caribbeanjobs.com/Data-Analytics-Job-243550.aspx)** — (various) · Jo-Anne Mouttet & Associates  
   score 11 · resume: *Data*
 - **[Junior Data Engineer (Azure Databricks)](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=124226)** — (Digipreneur) · Miratech Location unverified Full Time Via Miratech · Dec 1 · remote  
   score 9 · resume: *Data*
@@ -331,12 +329,14 @@
   score 7 · resume: *Data*
 - **[S-CPT-0046 AI Search (SO) & Organic Growth Strategist (SEO / AEO / GEO)](https://20four7va.breezy.hr/p/a2be60e388c1-s-cpt-0046-ai-search-so-organic-growth-strategist-seo-aeo-geo)** — 20four7VA · Worldwide (Remote) · 2026-11-10 · remote  
   score 7 · resume: *Data*
+- 🆕 **[AI UX/UI Designer](https://somniosoftware.recruitee.com/o/ai-uxui-designer)** — Somnio Software · Remote job · 2026-12-30 · remote  
+  score 7 · resume: *Data*
 - **[CPT-11852 Administrative & Database Support Virtual Assistant](https://20four7va.breezy.hr/p/5b2b70e698fc-cpt-11852-administrative-database-support-virtual-assistant)** — 20four7VA · Worldwide (Remote) · 2026-11-24 · remote  
   score 6 · resume: *Data*
 - **[Microsoft SQL Server Consultant](https://apply.workable.com/j/F6909FF319)** — Gramian Consulting Group · Nyon, Switzerland (Remote) · 2026-12-16 · remote  
   score 6 · resume: *Data*
 
-## Automation / IT (48)
+## Automation / IT (49)
 
 - **[GTM Automation Engineer, Outbound Marketing](https://jobs.lever.co/getwingapp/00efefe7-2a86-4b1c-8d67-986e2d74c151)** — Wing Assistant · Belgrade (Remote) · 2025-12-07 · remote  
   score 11 · resume: *Automation / IT*
@@ -386,13 +386,15 @@
   score 8 · resume: *Automation / IT*
 - **[(fluent Ukrainian) DevOps Engineer (Global)](https://apply.workable.com/j/5A26654FD2)** — SupportYourApp · Ukraine (Remote) · 2026-12-09 · remote  
   score 8 · resume: *Automation / IT*
-- **[T-CPT-11654 Kajabi Website Development & Automation Virtual Assistant](https://20four7va.breezy.hr/p/044e891ae66d-t-cpt-11654-kajabi-website-development-automation-virtual-assistant)** — 20four7VA · Worldwide (Remote) · 2026-12-14 · remote  
+- **[T-CPT-11654 Kajabi Website Development & Automation Virtual Assistant](https://20four7va.breezy.hr/p/044e891ae66d-t-cpt-11654-kajabi-website-development-automation-virtual-assistant)** — 20four7VA · Worldwide (Remote) · 2026-12-30 · remote  
   score 8 · resume: *Automation / IT*
 - **[Site Reliability Engineer [IC3]](https://digipreneur.network/jobs/field/software-and-it/?dj_page=3&dj_id=139193)** — (Digipreneur) · Sourcegraph Pay not disclosed Skills · Stripe · SaaS · Kubernetes Hours / timezone: No mat · remote  
   score 8 · resume: *Automation / IT*
 - **[Quality Engineer (Automation JS/TS) - Software Industry](https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=112582)** — (Digipreneur) · Truelogic Latin America Full Time Via Truelogic · Nov 24 · remote  
   score 8 · resume: *Automation / IT*
 - **[L3 SRE](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=141825)** — (Digipreneur) · Virtasant Pay not disclosed Skills · Kubernetes · Docker Via Virtasant · Dec 8 · remote  
+  score 8 · resume: *Automation / IT*
+- 🆕 **[GTM Engineer (Revenue Systems & Automation)](https://apply.workable.com/j/BEA05C1ACB)** — WorkMotion · Portugal (Remote) · 2026-12-30 · remote  
   score 8 · resume: *Automation / IT*
 - **[Junior DevOps Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=163196)** — (Digipreneur) · Miratech Full Time Entry-level Paid 1–2 years Skills · AWS · Kubernetes · Python Hours / t · remote  
   score 7 · resume: *Automation / IT*

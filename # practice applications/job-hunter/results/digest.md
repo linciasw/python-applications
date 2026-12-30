@@ -1,12 +1,14 @@
-**1 new ICT job(s) found** on 2026-12-29.
+**2 new ICT job(s) found** on 2026-12-30.
 
-- **[Data Analytics](https://www.caribbeanjobs.com/Data-Analytics-Job-243550.aspx)** — (various) · Jo-Anne Mouttet & Associates  
-  score 11 · resume: *Data*
+- **[GTM Engineer (Revenue Systems & Automation)](https://apply.workable.com/j/BEA05C1ACB)** — WorkMotion · Portugal (Remote) · 2026-12-30 · remote  
+  score 8 · resume: *Automation / IT*
+- **[AI UX/UI Designer](https://somniosoftware.recruitee.com/o/ai-uxui-designer)** — Somnio Software · Remote job · 2026-12-30 · remote  
+  score 7 · resume: *Data*
 
 <details><summary>⚠️ Sources that failed today</summary>
 
 - Google Jobs (Trinidad): RuntimeError: SERPAPI_KEY not set - add it as a repo secret (test pushes skip this on purpose)
-- Digipreneur - Software & IT (remote): HTTPError: 404 Client Error: Not Found for url: https://digipreneur.network/jobs/field/software-and-it/
+- Digipreneur - Software & IT (remote): HTTPError: 526 Server Error: <none> for url: https://digipreneur.network/jobs/field/software-and-it/
 
 </details>
 
