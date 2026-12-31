@@ -1,6 +1,6 @@
-# Open ICT jobs — 2026-12-30
+# Open ICT jobs — 2026-12-31
 
-213 matching jobs open right now, best first. 🆕 = first seen today.
+214 matching jobs open right now, best first. 🆕 = first seen today.
 
 ## Software (108)
 
@@ -299,6 +299,8 @@
   score 7 · resume: *Data*
 - **[AI Loop Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=146996)** — (Digipreneur) · SearchApi Full Time Pay not disclosed Skills · Python · TypeScript · Intercom Via SearchAp · remote  
   score 7 · resume: *Data*
+- **[AI UX/UI Designer](https://somniosoftware.recruitee.com/o/ai-uxui-designer)** — Somnio Software · Remote job · 2026-12-30 · remote  
+  score 7 · resume: *Data*
 - **[Accounting AI Research Contributor](https://jobs.ashbyhq.com/aptura/a23db406-e891-40f6-b013-2cbfb4b704df)** — Aptura AI · Global (Remote) · 2026-10-19 · remote  
   score 7 · resume: *Data*
 - **[Audit & Internal Controls AI Research Contributor](https://jobs.ashbyhq.com/aptura/ba96a636-88d4-4f5f-8514-0f02b49bb4e8)** — Aptura AI · Global (Remote) · 2026-11-27 · remote  
@@ -329,14 +331,12 @@
   score 7 · resume: *Data*
 - **[S-CPT-0046 AI Search (SO) & Organic Growth Strategist (SEO / AEO / GEO)](https://20four7va.breezy.hr/p/a2be60e388c1-s-cpt-0046-ai-search-so-organic-growth-strategist-seo-aeo-geo)** — 20four7VA · Worldwide (Remote) · 2026-11-10 · remote  
   score 7 · resume: *Data*
-- 🆕 **[AI UX/UI Designer](https://somniosoftware.recruitee.com/o/ai-uxui-designer)** — Somnio Software · Remote job · 2026-12-30 · remote  
-  score 7 · resume: *Data*
 - **[CPT-11852 Administrative & Database Support Virtual Assistant](https://20four7va.breezy.hr/p/5b2b70e698fc-cpt-11852-administrative-database-support-virtual-assistant)** — 20four7VA · Worldwide (Remote) · 2026-11-24 · remote  
   score 6 · resume: *Data*
 - **[Microsoft SQL Server Consultant](https://apply.workable.com/j/F6909FF319)** — Gramian Consulting Group · Nyon, Switzerland (Remote) · 2026-12-16 · remote  
   score 6 · resume: *Data*
 
-## Automation / IT (49)
+## Automation / IT (50)
 
 - **[GTM Automation Engineer, Outbound Marketing](https://jobs.lever.co/getwingapp/00efefe7-2a86-4b1c-8d67-986e2d74c151)** — Wing Assistant · Belgrade (Remote) · 2025-12-07 · remote  
   score 11 · resume: *Automation / IT*
@@ -384,7 +384,9 @@
   score 8 · resume: *Automation / IT*
 - **[Sr. People Systems Analyst, Advanced Comp](https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=107976)** — (Digipreneur) · Harvey Worldwide Full Time Pay listed Via Harvey · Nov 21 · remote  
   score 8 · resume: *Automation / IT*
-- **[(fluent Ukrainian) DevOps Engineer (Global)](https://apply.workable.com/j/5A26654FD2)** — SupportYourApp · Ukraine (Remote) · 2026-12-09 · remote  
+- **[GTM Engineer (Revenue Systems & Automation)](https://apply.workable.com/j/BEA05C1ACB)** — WorkMotion · Portugal (Remote) · 2026-12-30 · remote  
+  score 8 · resume: *Automation / IT*
+- **[(fluent Ukrainian) DevOps Engineer (Global)](https://apply.workable.com/j/5A26654FD2)** — SupportYourApp · Lutsk, Ukraine (Remote) · 2026-12-09 · remote  
   score 8 · resume: *Automation / IT*
 - **[T-CPT-11654 Kajabi Website Development & Automation Virtual Assistant](https://20four7va.breezy.hr/p/044e891ae66d-t-cpt-11654-kajabi-website-development-automation-virtual-assistant)** — 20four7VA · Worldwide (Remote) · 2026-12-30 · remote  
   score 8 · resume: *Automation / IT*
@@ -394,7 +396,7 @@
   score 8 · resume: *Automation / IT*
 - **[L3 SRE](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=141825)** — (Digipreneur) · Virtasant Pay not disclosed Skills · Kubernetes · Docker Via Virtasant · Dec 8 · remote  
   score 8 · resume: *Automation / IT*
-- 🆕 **[GTM Engineer (Revenue Systems & Automation)](https://apply.workable.com/j/BEA05C1ACB)** — WorkMotion · Portugal (Remote) · 2026-12-30 · remote  
+- 🆕 **[(fluent Ukrainian) DevOps Engineer (Portugal, remote)](https://apply.workable.com/j/783A5B645E)** — SupportYourApp · Portugal (Remote) · 2026-12-31 · remote  
   score 8 · resume: *Automation / IT*
 - **[Junior DevOps Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=163196)** — (Digipreneur) · Miratech Full Time Entry-level Paid 1–2 years Skills · AWS · Kubernetes · Python Hours / t · remote  
   score 7 · resume: *Automation / IT*
