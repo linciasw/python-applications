@@ -1,4 +1,4 @@
-# Open ICT jobs — 2026-12-31
+# Open ICT jobs — 2027-01-01
 
 214 matching jobs open right now, best first. 🆕 = first seen today.
 
@@ -382,6 +382,8 @@
   score 8 · resume: *Automation / IT*
 - **[DevOps & Operations Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=3&dj_id=165724)** — (Digipreneur) · Zipdev Contract Pay not disclosed 3–5 years Skills · Google Workspace · Looker Studio · SQ · remote  
   score 8 · resume: *Automation / IT*
+- **[(fluent Ukrainian) DevOps Engineer (Portugal, remote)](https://apply.workable.com/j/783A5B645E)** — SupportYourApp · Portugal (Remote) · 2026-12-31 · remote  
+  score 8 · resume: *Automation / IT*
 - **[Sr. People Systems Analyst, Advanced Comp](https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=107976)** — (Digipreneur) · Harvey Worldwide Full Time Pay listed Via Harvey · Nov 21 · remote  
   score 8 · resume: *Automation / IT*
 - **[GTM Engineer (Revenue Systems & Automation)](https://apply.workable.com/j/BEA05C1ACB)** — WorkMotion · Portugal (Remote) · 2026-12-30 · remote  
@@ -395,8 +397,6 @@
 - **[Quality Engineer (Automation JS/TS) - Software Industry](https://digipreneur.network/jobs/field/software-and-it/?dj_page=4&dj_id=112582)** — (Digipreneur) · Truelogic Latin America Full Time Via Truelogic · Nov 24 · remote  
   score 8 · resume: *Automation / IT*
 - **[L3 SRE](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=141825)** — (Digipreneur) · Virtasant Pay not disclosed Skills · Kubernetes · Docker Via Virtasant · Dec 8 · remote  
-  score 8 · resume: *Automation / IT*
-- 🆕 **[(fluent Ukrainian) DevOps Engineer (Portugal, remote)](https://apply.workable.com/j/783A5B645E)** — SupportYourApp · Portugal (Remote) · 2026-12-31 · remote  
   score 8 · resume: *Automation / IT*
 - **[Junior DevOps Engineer](https://digipreneur.network/jobs/field/software-and-it/?dj_page=2&dj_id=163196)** — (Digipreneur) · Miratech Full Time Entry-level Paid 1–2 years Skills · AWS · Kubernetes · Python Hours / t · remote  
   score 7 · resume: *Automation / IT*

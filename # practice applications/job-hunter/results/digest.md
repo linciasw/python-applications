@@ -1,7 +1,5 @@
-**1 new ICT job(s) found** on 2026-12-31.
+**0 new ICT job(s) found** on 2027-01-01.
 
-- **[(fluent Ukrainian) DevOps Engineer (Portugal, remote)](https://apply.workable.com/j/783A5B645E)** — SupportYourApp · Portugal (Remote) · 2026-12-31 · remote  
-  score 8 · resume: *Automation / IT*
 
 <details><summary>⚠️ Sources that failed today</summary>
 
